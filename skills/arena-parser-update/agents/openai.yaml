@@ -1,0 +1,4 @@
+interface:
+  display_name: "暗区解析器更新"
+  short_description: "维护暗区网络解密、字段解析、已有映射与雷达回放，排除 PAK 密钥任务"
+  default_prompt: "使用 $arena-parser-update 检查这次游戏更新后的解析缺口，修复并验证网络解密、字段和雷达回放。"

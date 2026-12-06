@@ -2,6 +2,8 @@
 
 中文说明：[完整运行流程](docs/使用说明.md)。前期 TCP/TGCP 和 UDP 解密模块均已包含。
 
+维护技能：[arena-parser-update](skills/arena-parser-update/SKILL.md)。用于后续网络解密、字段/映射与雷达更新；按用户要求不处理 PAK 密钥或解包。将整个技能目录安装到 Codex skills 目录后，可用 `$arena-parser-update` 调用。
+
 Offline protocol research tools and the associated RadarWindows web server/client sources. The parser works from a user-supplied PCAP; it does not attach to the game or require a live driver.
 
 ## What is included
