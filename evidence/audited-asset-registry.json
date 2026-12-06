@@ -1,0 +1,516 @@
+{
+  "schema_version": 2,
+  "audited_capture_sha256": [
+    "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+    "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b"
+  ],
+  "minimum_direct_anchors": 3,
+  "entries": [
+    {
+      "fingerprint": {
+        "outer": 205315,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121659,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4410,
+          "item_id": 201080009,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201080009
+    },
+    {
+      "fingerprint": {
+        "outer": 209927,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 123961,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 2029805049
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4354,
+          "item_id": 101060001,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 101060001
+    },
+    {
+      "fingerprint": {
+        "outer": 204953,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121478,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4456,
+          "item_id": 201110010,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201110010
+    },
+    {
+      "fingerprint": {
+        "outer": 193689,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 116003,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4358,
+          "item_id": 301040009,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 301040009
+    },
+    {
+      "fingerprint": {
+        "outer": 207471,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122738,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4462,
+          "item_id": 201040119,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201040119
+    },
+    {
+      "fingerprint": {
+        "outer": 193901,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 116109,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4360,
+          "item_id": 301060008,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 301060008
+    },
+    {
+      "fingerprint": {
+        "outer": 205477,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121740,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4458,
+          "item_id": 201050010,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201050010
+    },
+    {
+      "fingerprint": {
+        "outer": 207069,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122537,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4460,
+          "item_id": 201030603,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201030603
+    },
+    {
+      "fingerprint": {
+        "outer": 207739,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122872,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 4764,
+          "item_id": 202050008,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 202050008
+    },
+    {
+      "fingerprint": {
+        "outer": 193677,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 115997,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "e2e153322ff1ff1a1800b8cf6ac8b6d5c1bd2028d0d95cba92d9ff30c4eed62b",
+          "actor_guid": 13552,
+          "item_id": 301040015,
+          "identity_source": "death_hit_id_and_equipped_armor_slot"
+        }
+      ],
+      "item_id": 301040015
+    },
+    {
+      "fingerprint": {
+        "outer": 206961,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122482,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 4980,
+          "item_id": 201100046,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201100046
+    },
+    {
+      "fingerprint": {
+        "outer": 207161,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122583,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5040,
+          "item_id": 201030103,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201030103
+    },
+    {
+      "fingerprint": {
+        "outer": 206159,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122081,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5070,
+          "item_id": 201070202,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201070202
+    },
+    {
+      "fingerprint": {
+        "outer": 206843,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122423,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5164,
+          "item_id": 201020033,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201020033
+    },
+    {
+      "fingerprint": {
+        "outer": 205107,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121555,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5192,
+          "item_id": 201150012,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201150012
+    },
+    {
+      "fingerprint": {
+        "outer": 205613,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121808,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5220,
+          "item_id": 201050140,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201050140
+    },
+    {
+      "fingerprint": {
+        "outer": 205023,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121513,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5082,
+          "item_id": 201110071,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201110071
+    },
+    {
+      "fingerprint": {
+        "outer": 210991,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 124491,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 2029805049
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 4972,
+          "item_id": 101010018,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 101010018
+    },
+    {
+      "fingerprint": {
+        "outer": 207023,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122513,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5304,
+          "item_id": 201030660,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201030660
+    },
+    {
+      "fingerprint": {
+        "outer": 207579,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122792,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5026,
+          "item_id": 201040208,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201040208
+    },
+    {
+      "fingerprint": {
+        "outer": 207091,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122548,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5298,
+          "item_id": 201030661,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201030661
+    },
+    {
+      "fingerprint": {
+        "outer": 206009,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 122006,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5300,
+          "item_id": 201060345,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201060345
+    },
+    {
+      "fingerprint": {
+        "outer": 205139,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 121571,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 5302,
+          "item_id": 201010010,
+          "identity_source": "persistent_instance_tcp_join"
+        }
+      ],
+      "item_id": 201010010
+    },
+    {
+      "fingerprint": {
+        "outer": 193799,
+        "path_source": "short_name_index",
+        "path": null,
+        "path_mode": 1,
+        "short_name_index": 116058,
+        "suffix": null,
+        "lookup_guid": null,
+        "checksum": 1080249767
+      },
+      "evidence": [
+        {
+          "capture_sha256": "7da340cb88f29458b43a674898ff1c1c8048223ba16b569ea04a379be628ace2",
+          "actor_guid": 12366,
+          "item_id": 301040021,
+          "identity_source": "death_hit_id_and_equipped_armor_slot"
+        }
+      ],
+      "item_id": 301040021
+    }
+  ],
+  "conflicts": [],
+  "qualification": "Complete exported fingerprint match; new captures require at least three distinct direct catalog anchors with no known-asset conflicts. Anchor compatibility is not proof that every asset index survived a build update."
+}

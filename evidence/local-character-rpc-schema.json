@@ -1,0 +1,565 @@
+{
+  "class": "UACharacter",
+  "field_bound": 94,
+  "fields": [
+    {
+      "index": 0,
+      "class": "Actor",
+      "name": "bReplicateMovement",
+      "kind": "property"
+    },
+    {
+      "index": 1,
+      "class": "Actor",
+      "name": "bHidden",
+      "kind": "property"
+    },
+    {
+      "index": 2,
+      "class": "Actor",
+      "name": "bTearOff",
+      "kind": "property"
+    },
+    {
+      "index": 3,
+      "class": "Actor",
+      "name": "bCanBeDamaged",
+      "kind": "property"
+    },
+    {
+      "index": 4,
+      "class": "Actor",
+      "name": "RemoteRole",
+      "kind": "property"
+    },
+    {
+      "index": 5,
+      "class": "Actor",
+      "name": "ReplicatedMovement_ACE",
+      "kind": "property"
+    },
+    {
+      "index": 6,
+      "class": "Actor",
+      "name": "AttachmentReplication",
+      "kind": "property"
+    },
+    {
+      "index": 7,
+      "class": "Actor",
+      "name": "Owner",
+      "kind": "property"
+    },
+    {
+      "index": 8,
+      "class": "Actor",
+      "name": "Role",
+      "kind": "property"
+    },
+    {
+      "index": 9,
+      "class": "Actor",
+      "name": "Instigator",
+      "kind": "property"
+    },
+    {
+      "index": 10,
+      "class": "Pawn",
+      "name": "RemoteViewPitch",
+      "kind": "property"
+    },
+    {
+      "index": 11,
+      "class": "Pawn",
+      "name": "PlayerState",
+      "kind": "property"
+    },
+    {
+      "index": 12,
+      "class": "Pawn",
+      "name": "Controller",
+      "kind": "property"
+    },
+    {
+      "index": 13,
+      "class": "Character",
+      "name": "ReplicatedBasedMovement",
+      "kind": "property"
+    },
+    {
+      "index": 14,
+      "class": "Character",
+      "name": "AnimRootMotionTranslationScale",
+      "kind": "property"
+    },
+    {
+      "index": 15,
+      "class": "Character",
+      "name": "ReplicatedServerLastTransformUpdateTimeStamp",
+      "kind": "property"
+    },
+    {
+      "index": 16,
+      "class": "Character",
+      "name": "ReplayLastTransformUpdateTimeStamp",
+      "kind": "property"
+    },
+    {
+      "index": 17,
+      "class": "Character",
+      "name": "ReplicatedMovementMode",
+      "kind": "property"
+    },
+    {
+      "index": 18,
+      "class": "Character",
+      "name": "bIsCrouched",
+      "kind": "property"
+    },
+    {
+      "index": 19,
+      "class": "Character",
+      "name": "bProxyIsJumpForceApplied",
+      "kind": "property"
+    },
+    {
+      "index": 20,
+      "class": "Character",
+      "name": "JumpMaxHoldTime",
+      "kind": "property"
+    },
+    {
+      "index": 21,
+      "class": "Character",
+      "name": "JumpMaxCount",
+      "kind": "property"
+    },
+    {
+      "index": 22,
+      "class": "Character",
+      "name": "RepRootMotion",
+      "kind": "property"
+    },
+    {
+      "index": 23,
+      "class": "Character",
+      "name": "ClientAckGoodMove",
+      "kind": "rpc"
+    },
+    {
+      "index": 24,
+      "class": "Character",
+      "name": "ClientAdjustPosition",
+      "kind": "rpc"
+    },
+    {
+      "index": 25,
+      "class": "Character",
+      "name": "ClientAdjustRootMotionPosition",
+      "kind": "rpc"
+    },
+    {
+      "index": 26,
+      "class": "Character",
+      "name": "ClientAdjustRootMotionSourcePosition",
+      "kind": "rpc"
+    },
+    {
+      "index": 27,
+      "class": "Character",
+      "name": "ClientCheatFly",
+      "kind": "rpc"
+    },
+    {
+      "index": 28,
+      "class": "Character",
+      "name": "ClientCheatGhost",
+      "kind": "rpc"
+    },
+    {
+      "index": 29,
+      "class": "Character",
+      "name": "ClientCheatWalk",
+      "kind": "rpc"
+    },
+    {
+      "index": 30,
+      "class": "Character",
+      "name": "ClientMoveResponsePacked",
+      "kind": "rpc"
+    },
+    {
+      "index": 31,
+      "class": "Character",
+      "name": "ClientVeryShortAdjustPosition",
+      "kind": "rpc"
+    },
+    {
+      "index": 32,
+      "class": "Character",
+      "name": "RootMotionDebugClientPrintOnScreen",
+      "kind": "rpc"
+    },
+    {
+      "index": 33,
+      "class": "Character",
+      "name": "ServerMove",
+      "kind": "rpc"
+    },
+    {
+      "index": 34,
+      "class": "Character",
+      "name": "ServerMoveDual",
+      "kind": "rpc"
+    },
+    {
+      "index": 35,
+      "class": "Character",
+      "name": "ServerMoveDualHybridRootMotion",
+      "kind": "rpc"
+    },
+    {
+      "index": 36,
+      "class": "Character",
+      "name": "ServerMoveDualNoBase",
+      "kind": "rpc"
+    },
+    {
+      "index": 37,
+      "class": "Character",
+      "name": "ServerMoveNoBase",
+      "kind": "rpc"
+    },
+    {
+      "index": 38,
+      "class": "Character",
+      "name": "ServerMoveOld",
+      "kind": "rpc"
+    },
+    {
+      "index": 39,
+      "class": "Character",
+      "name": "ServerMovePacked",
+      "kind": "rpc"
+    },
+    {
+      "index": 40,
+      "class": "SGCharacter",
+      "name": "PlayerViewInfo",
+      "kind": "property"
+    },
+    {
+      "index": 41,
+      "class": "SGCharacter",
+      "name": "PlayerViewPitch",
+      "kind": "property"
+    },
+    {
+      "index": 42,
+      "class": "SGCharacter",
+      "name": "PlayerViewYaw",
+      "kind": "property"
+    },
+    {
+      "index": 43,
+      "class": "SGCharacter",
+      "name": "PlayerTurnInfo",
+      "kind": "property"
+    },
+    {
+      "index": 44,
+      "class": "SGCharacter",
+      "name": "CachedCharacterType",
+      "kind": "property"
+    },
+    {
+      "index": 45,
+      "class": "SGCharacter",
+      "name": "gid",
+      "kind": "property"
+    },
+    {
+      "index": 46,
+      "class": "SGCharacter",
+      "name": "FactionType",
+      "kind": "property"
+    },
+    {
+      "index": 47,
+      "class": "SGCharacter",
+      "name": "CharacterSex",
+      "kind": "property"
+    },
+    {
+      "index": 48,
+      "class": "SGCharacter",
+      "name": "LastPossessedController",
+      "kind": "property"
+    },
+    {
+      "index": 49,
+      "class": "SGCharacter",
+      "name": "RepVaultInfo",
+      "kind": "property"
+    },
+    {
+      "index": 50,
+      "class": "SGCharacter",
+      "name": "bInPerkShield",
+      "kind": "property"
+    },
+    {
+      "index": 51,
+      "class": "SGCharacter",
+      "name": "CurrentViewingInventory",
+      "kind": "property"
+    },
+    {
+      "index": 52,
+      "class": "SGCharacter",
+      "name": "bEnterSmoke",
+      "kind": "property"
+    },
+    {
+      "index": 53,
+      "class": "SGCharacter",
+      "name": "ProxyCharacterCounter",
+      "kind": "property"
+    },
+    {
+      "index": 54,
+      "class": "SGCharacter",
+      "name": "bReadyToPlay",
+      "kind": "property"
+    },
+    {
+      "index": 55,
+      "class": "SGCharacter",
+      "name": "bIsPresentingGift",
+      "kind": "property"
+    },
+    {
+      "index": 56,
+      "class": "SGCharacter",
+      "name": "bTickingOnDeath",
+      "kind": "property"
+    },
+    {
+      "index": 57,
+      "class": "SGCharacter",
+      "name": "Acceleration",
+      "kind": "property"
+    },
+    {
+      "index": 58,
+      "class": "SGCharacter",
+      "name": "PredictStopLocation_ACE",
+      "kind": "property"
+    },
+    {
+      "index": 59,
+      "class": "SGCharacter",
+      "name": "ViewPointOffset",
+      "kind": "property"
+    },
+    {
+      "index": 60,
+      "class": "SGCharacter",
+      "name": "DesiredFOV",
+      "kind": "property"
+    },
+    {
+      "index": 61,
+      "class": "SGCharacter",
+      "name": "HeadLocation",
+      "kind": "property"
+    },
+    {
+      "index": 62,
+      "class": "SGCharacter",
+      "name": "CameraLocation",
+      "kind": "property"
+    },
+    {
+      "index": 63,
+      "class": "SGCharacter",
+      "name": "Health",
+      "kind": "property"
+    },
+    {
+      "index": 64,
+      "class": "SGCharacter",
+      "name": "GameDuration",
+      "kind": "property"
+    },
+    {
+      "index": 65,
+      "class": "SGCharacter",
+      "name": "CurrentTotalValue",
+      "kind": "property"
+    },
+    {
+      "index": 66,
+      "class": "SGCharacter",
+      "name": "BodyBounds",
+      "kind": "property"
+    },
+    {
+      "index": 67,
+      "class": "SGCharacter",
+      "name": "CharacterFastRepProxy",
+      "kind": "property"
+    },
+    {
+      "index": 68,
+      "class": "SGCharacter",
+      "name": "CharacterProxy",
+      "kind": "property"
+    },
+    {
+      "index": 69,
+      "class": "SGCharacter",
+      "name": "bBlendCameraBoneWhenEnableDualFov",
+      "kind": "property"
+    },
+    {
+      "index": 70,
+      "class": "SGCharacter",
+      "name": "RandomSeed",
+      "kind": "property"
+    },
+    {
+      "index": 71,
+      "class": "SGCharacter",
+      "name": "ClientBroadcastAchievement",
+      "kind": "rpc"
+    },
+    {
+      "index": 72,
+      "class": "SGCharacter",
+      "name": "ClientHideCharacter",
+      "kind": "rpc"
+    },
+    {
+      "index": 73,
+      "class": "SGCharacter",
+      "name": "ClientReceiveDoorUnlockEvent",
+      "kind": "rpc"
+    },
+    {
+      "index": 74,
+      "class": "SGCharacter",
+      "name": "ClientReceiveForMultiNet",
+      "kind": "rpc"
+    },
+    {
+      "index": 75,
+      "class": "SGCharacter",
+      "name": "ClientToastGiftAcceptFailure",
+      "kind": "rpc"
+    },
+    {
+      "index": 76,
+      "class": "SGCharacter",
+      "name": "MulticastHelpMe",
+      "kind": "rpc"
+    },
+    {
+      "index": 77,
+      "class": "SGCharacter",
+      "name": "MulticastPlayGiftPresentMontage",
+      "kind": "rpc"
+    },
+    {
+      "index": 78,
+      "class": "SGCharacter",
+      "name": "MulticastPlayGiftReceiveMontage",
+      "kind": "rpc"
+    },
+    {
+      "index": 79,
+      "class": "SGCharacter",
+      "name": "MulticastPlayWeaponTakeUpMontage",
+      "kind": "rpc"
+    },
+    {
+      "index": 80,
+      "class": "SGCharacter",
+      "name": "MulticastSetCharacterLocation",
+      "kind": "rpc"
+    },
+    {
+      "index": 81,
+      "class": "SGCharacter",
+      "name": "MulticastStopGiftPresentMontage",
+      "kind": "rpc"
+    },
+    {
+      "index": 82,
+      "class": "SGCharacter",
+      "name": "NetMulticastUpdateReplicationInfo",
+      "kind": "rpc"
+    },
+    {
+      "index": 83,
+      "class": "SGCharacter",
+      "name": "ServerAcceptGift",
+      "kind": "rpc"
+    },
+    {
+      "index": 84,
+      "class": "SGCharacter",
+      "name": "ServerCancelGiftWithWeaponSwitch",
+      "kind": "rpc"
+    },
+    {
+      "index": 85,
+      "class": "SGCharacter",
+      "name": "ServerCancelViewMonitor",
+      "kind": "rpc"
+    },
+    {
+      "index": 86,
+      "class": "SGCharacter",
+      "name": "ServerNotifyInteractEvent",
+      "kind": "rpc"
+    },
+    {
+      "index": 87,
+      "class": "SGCharacter",
+      "name": "ServerNotifyInteractParamEvent",
+      "kind": "rpc"
+    },
+    {
+      "index": 88,
+      "class": "SGCharacter",
+      "name": "ServerPredictStopLocation",
+      "kind": "rpc"
+    },
+    {
+      "index": 89,
+      "class": "SGCharacter",
+      "name": "ServerSetEnterSmokeStatus",
+      "kind": "rpc"
+    },
+    {
+      "index": 90,
+      "class": "SGCharacter",
+      "name": "ServerSetPresentingGift",
+      "kind": "rpc"
+    },
+    {
+      "index": 91,
+      "class": "SGCharacter",
+      "name": "ServerSetTurnInfo",
+      "kind": "rpc"
+    },
+    {
+      "index": 92,
+      "class": "SGCharacter",
+      "name": "ServerSwitchSecurityCamera",
+      "kind": "rpc"
+    }
+  ],
+  "qualification": "Native 0xC794A8: inherited class cache, then owned ClassReps, then owned NetFields (RPCs). Property order follows SDK declaration; RPCs case-insensitive name order. Build-specific SDK; verify dispatch and payload separately."
+}

@@ -1,0 +1,734 @@
+{
+  "SGCharacterWeaponManagerComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "EmptyHand",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 4,
+      "name": "LeftHandWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 5,
+      "name": "CurrentWeaponChangeInfo.DestWeapon",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 6,
+      "name": "CurrentWeaponChangeInfo.LastWeapon",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 7,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.MontagePath",
+      "kind": "SoftObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.Montage",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 9,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.MontageHardPtr",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 10,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.SectionName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 11,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.PlayRate",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 12,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.StartTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 13,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.bImmediatelyUpdate",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 14,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.MontagePath",
+      "kind": "SoftObjectProperty"
+    },
+    {
+      "handle": 15,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.Montage",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.MontageHardPtr",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 17,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.SectionName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 18,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.PlayRate",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 19,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.StartTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 20,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.bImmediatelyUpdate",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 21,
+      "name": "CurrentWeaponChangeInfo.BlendOutTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 22,
+      "name": "CurrentWeaponChangeInfo.BlendInTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 23,
+      "name": "CurrentWeaponChangeInfo.PlayMontageFirst",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 24,
+      "name": "CurrentWeaponChangeInfo.bDisableBlendIn",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 25,
+      "name": "CurrentWeaponChangeInfo.bDisableBlendOut",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 26,
+      "name": "CurrentWeaponChangeInfo.bUseTacticalTrans",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 27,
+      "name": "CurrentThrowWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 28,
+      "name": "CurrentSpecialWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 29,
+      "name": "LastUsedWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 30,
+      "name": "LastUsedWeaponWhenUseInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 31,
+      "name": "bInfiniteAmmo",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 32,
+      "name": "bInfiniteReload",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 33,
+      "name": "bEnableAutoGive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 34,
+      "name": "BioShowSpecificAmmoInfo",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 35,
+      "name": "BioInfiniteAmmoForAssist",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 36,
+      "name": "BioDashUnfillMagazine",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 37,
+      "name": "AutoReload",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 38,
+      "name": "bReloadAutoFillBullet",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 39,
+      "name": "BlindPlayerByFlashLight",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 40,
+      "name": "ReplicatedSwitchWeaponIntent.PredKey",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 41,
+      "name": "ReplicatedSwitchWeaponIntent.bConfirmedByServer",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 42,
+      "name": "ReplicatedSwitchWeaponIntent.bTakeUpWeapon",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 43,
+      "name": "ReplicatedSwitchWeaponIntent.DestWeap",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 44,
+      "name": "ReplicatedSwitchWeaponIntent.DestLeftHandWeap",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 45,
+      "name": "ReplicatedSwitchWeaponIntent.bLastWeaponDropped",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 46,
+      "name": "ReplicatedSwitchWeaponIntent.FinishTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 47,
+      "name": "ReplicatedSwitchWeaponIntent.bKillSwitchWeapon",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 48,
+      "name": "ReplicatedSwitchWeaponIntent.RejectReason",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "ESwitchWeaponIntentRejectReason",
+      "values": {
+        "0": "None",
+        "1": "BlockByTags",
+        "2": "DestWeaponInvalid",
+        "3": "DestWeaponNotInWeaponList",
+        "4": "ESwitchWeaponIntentRejectReason_MAX"
+      }
+    },
+    {
+      "handle": 49,
+      "name": "ReplicatedSwitchWeaponIntent.Type",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ESwitchWeaponIntentType",
+      "values": {
+        "0": "Normal",
+        "1": "Instant",
+        "2": "WithoutPutDownAnim",
+        "3": "ESwitchWeaponIntentType_MAX"
+      }
+    },
+    {
+      "handle": 50,
+      "name": "ReplicatedHandState",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ESGHandState",
+      "values": {
+        "0": "PuttingDown",
+        "1": "Down",
+        "2": "TakingUp",
+        "3": "Up",
+        "4": "RifleToTactical",
+        "5": "Tactical",
+        "6": "TacticalToRifle",
+        "7": "TacticalLeftHandUp",
+        "8": "TacticalPutDown",
+        "9": "TacticalTakeUp",
+        "10": "TacticalToPistol",
+        "11": "TacticalPistolUp",
+        "12": "ESGHandState_MAX"
+      }
+    },
+    {
+      "handle": 51,
+      "name": "RepHoldingInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 52,
+      "name": "KillHistoryData.Items",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.KillerGID",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.KilledGID",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.WeaponId",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.WeaponType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGWeaponType",
+          "values": {
+            "0": "None",
+            "1": "EWeaponType_MainWeapon",
+            "2": "EWeaponType_AssistWeapon",
+            "3": "EWeaponType_MeleeWeapon",
+            "4": "EWeaponType_ThrowingWeapon",
+            "5": "EWeaponType_SpecialWeapon",
+            "6": "EWeaponType_EmptyHand",
+            "7": "EWeaponType_Max",
+            "8": "ESGWeaponType_MAX"
+          }
+        }
+      ]
+    }
+  ],
+  "SGPlayerState3PRelevancyComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "CharSyncRepInfos_Move",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.Rotation",
+          "kind": "rotator"
+        }
+      ]
+    },
+    {
+      "handle": 4,
+      "name": "CharSyncRepInfos_Team",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.TeamIndex",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.IsTeammate",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.FactionType",
+          "kind": "enum",
+          "bits": 5,
+          "enum": "EFactionType",
+          "values": {
+            "0": "None",
+            "1": "NormalPMC",
+            "2": "NormalScav",
+            "3": "PlayerScav",
+            "4": "RebelFaction",
+            "5": "LakeFaction",
+            "6": "GangsterFaction",
+            "7": "KurtTeam",
+            "8": "NavyFaction",
+            "9": "Blackgold",
+            "10": "Gnesk",
+            "11": "MadDog",
+            "12": "RoleplayA",
+            "13": "RoleplayB",
+            "14": "Cleaner",
+            "15": "Kamona",
+            "16": "Abyss",
+            "17": "Zombie",
+            "18": "NUM_FactionType_MAX",
+            "19": "EFactionType_MAX"
+          }
+        },
+        {
+          "name": "value.FactionRelationType",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "EFactionRelationType",
+          "values": {
+            "0": "None",
+            "1": "Friendly",
+            "2": "Neutral",
+            "3": "hostile",
+            "4": "EFactionRelationType_MAX"
+          }
+        }
+      ]
+    },
+    {
+      "handle": 5,
+      "name": "CharSyncRepInfos_Pose",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.MovePose",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ESGCharRelevancyMovePose",
+          "values": {
+            "0": "Stand",
+            "1": "Crouch",
+            "2": "Sprint",
+            "3": "Prone",
+            "4": "ESGCharRelevancyMovePose_MAX"
+          }
+        },
+        {
+          "name": "value.bSilentWalk",
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    {
+      "handle": 6,
+      "name": "CharSyncRepInfos_Behavior",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.BehaviorCount",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Behavior",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGCharRelevancyBehavior",
+          "values": {
+            "0": "None",
+            "1": "Jump",
+            "2": "Landed",
+            "3": "TidyUpBag",
+            "4": "UsingInventory",
+            "5": "BeHit",
+            "6": "PickUpItem",
+            "7": "TurnInPlace",
+            "8": "Speak",
+            "9": "ESGCharRelevancyBehavior_MAX"
+          }
+        },
+        {
+          "name": "value.Content",
+          "kind": "StrProperty"
+        },
+        {
+          "name": "value.Param1",
+          "kind": "ByteProperty"
+        },
+        {
+          "name": "value.Param2",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 7,
+      "name": "CharSyncRepInfos_FireInfos",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.FireInfos",
+          "kind": "array",
+          "fields": [
+            {
+              "name": "value.FireID",
+              "kind": "Int64Property"
+            },
+            {
+              "name": "value.Shots.LaunchLocation",
+              "kind": "vector"
+            },
+            {
+              "name": "value.Shots.ShotLocation",
+              "kind": "vector"
+            },
+            {
+              "name": "value.Shots.BulletPaths",
+              "kind": "array",
+              "fields": [
+                {
+                  "name": "value.InitDirection",
+                  "kind": "vector"
+                }
+              ]
+            },
+            {
+              "name": "value.AmmoID",
+              "kind": "UInt64Property"
+            },
+            {
+              "name": "value.bFireEnd",
+              "kind": "BoolProperty"
+            },
+            {
+              "name": "value.bIsReadyForNextFire",
+              "kind": "BoolProperty"
+            },
+            {
+              "name": "value.ShootingMode",
+              "kind": "enum",
+              "bits": 3,
+              "enum": "ESGWeaponShootingMode",
+              "values": {
+                "0": "EShootingMode_None",
+                "1": "EShootingMode_Semi",
+                "2": "EShootingMode_Auto",
+                "3": "EShootingMode_Burst",
+                "4": "EShootingMode_MAX"
+              }
+            },
+            {
+              "name": "value.FireIntervalShotNum",
+              "kind": "ByteProperty"
+            },
+            {
+              "name": "value.ProjectileID",
+              "kind": "UInt64Property"
+            },
+            {
+              "name": "value.AmmoCount",
+              "kind": "ByteProperty"
+            }
+          ]
+        },
+        {
+          "name": "value.CurrWeap",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.Count",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 8,
+      "name": "CharSyncRepInfos_Weapon",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.WeaponId",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.MuzzleId",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.WeaponType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGWeaponType",
+          "values": {
+            "0": "None",
+            "1": "EWeaponType_MainWeapon",
+            "2": "EWeaponType_AssistWeapon",
+            "3": "EWeaponType_MeleeWeapon",
+            "4": "EWeaponType_ThrowingWeapon",
+            "5": "EWeaponType_SpecialWeapon",
+            "6": "EWeaponType_EmptyHand",
+            "7": "EWeaponType_Max",
+            "8": "ESGWeaponType_MAX"
+          }
+        },
+        {
+          "name": "value.GunSilencerType",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ESGGunSilencerType",
+          "values": {
+            "0": "ESilencerNone",
+            "1": "ESilencerLow",
+            "2": "ESilencerMiddle",
+            "3": "ESilencerHigh",
+            "4": "ESilencerMax",
+            "5": "ESGGunSilencerType_MAX"
+          }
+        },
+        {
+          "name": "value.SilencerScale",
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "value.bAmplifierState",
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    {
+      "handle": 9,
+      "name": "CharSyncRepInfos_WeaponTactic",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.bSwitchOpen",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.TacticInvIds",
+          "kind": "array",
+          "fields": [
+            {
+              "name": "value",
+              "kind": "UInt64Property"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "handle": 10,
+      "name": "CharSyncRepInfos_Status",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.HealthType",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ECharacterHealthConditionType",
+          "values": {
+            "0": "Normal",
+            "1": "Injured",
+            "2": "NearlyDying",
+            "3": "Dying",
+            "4": "ECharacterHealthConditionType_MAX"
+          }
+        },
+        {
+          "name": "value.IsDBNO",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.IsLegOutOfEndurance",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.IsOverWeight",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.IsCompleteOverWeight",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.IsLacked",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.CoughState",
+          "kind": "ByteProperty"
+        }
+      ]
+    },
+    {
+      "handle": 11,
+      "name": "CharSyncRepInfos_Net",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.IsRepPaused",
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    {
+      "handle": 12,
+      "name": "CharSyncRepInfos_Debug",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.PVSVisibility",
+          "kind": "FloatProperty"
+        }
+      ]
+    }
+  ]
+}

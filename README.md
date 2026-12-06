@@ -1,0 +1,84 @@
+# Arena Breakout PCAP Parser and Radar
+
+中文说明：[完整运行流程](docs/使用说明.md)。前期 TCP/TGCP 和 UDP 解密模块均已包含。
+
+Offline protocol research tools and the associated RadarWindows web server/client sources. The parser works from a user-supplied PCAP; it does not attach to the game or require a live driver.
+
+## What is included
+
+- **Capture and decryption:** Npcap capture utility, classic PCAP reader, TCP stream reassembly, TGCP session decryption, UE4 AES-GCM datagram decryption, UDP bitstream reader, and replay entry point.
+- **Game protocol parsing:** Unreal exports and replication fields; session identity and teams; character type (player/AI), movement, health, weapons, ammunition, equipment and armor, thermal-device observations, inventory ownership, containers, ground drops, corpse classification, catalog/asset identity joins, and coverage reports.
+- **Radar:** RadarWindows Node/uWebSockets server, its browser client bundles, and the offline PCAP replay page/bridge used to draw parsed frames in the radar renderer.
+- **Support data:** item/container catalogs, armor references, schemas/checksums, reusable asset fingerprints and the full 151,611-row PAK asset map (JSON whitespace removed, no rows removed).
+- **Tests and regeneration tools:** unit tests, PAK table and asset mapping builders, SDK/schema auditors, and a Playwright browser replay test.
+
+## Quick start
+
+Python 3.11+ is recommended. On Windows, install Npcap only if using the live capture GUI. Offline PCAP parsing does not require Npcap.
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pytest -q
+```
+
+Run the offline parser with a capture you are authorized to inspect:
+
+```powershell
+python .\uagame_state_replay.py `
+  --pcap "C:\path\to\capture.pcap" `
+  --output-dir .\output\match
+```
+
+For cross-protocol inventory/catalog identity joins, supply a catalog JSON:
+
+```powershell
+python .\uagame_state_replay.py `
+  --pcap "C:\path\to\capture.pcap" `
+  --catalog .\evidence\items.json `
+  --output-dir .\output\match
+```
+
+When a TGCP PCAP is unavailable, an already authenticated UDP JSONL can be supplied with `--udp`; catalog joins requiring TCP evidence are then unavailable. The output directory contains separate JSON/JSONL observations (for example `summary.json`, `coverage.json`, `entities.json`, `character-state.json`, `ammo.json`, `equipment.json`, `ground-items.json`, and `catalog-bindings.json`). Unknown or unobserved fields remain unknown; successful packet decoding is not a claim that every game property has been recovered.
+
+## Replay in RadarWindows
+
+The replay server uses the RadarWindows renderer and the private capture reports created by the parser. Keep captures and generated player reports local; this repository deliberately does not publish them.
+
+```powershell
+python .\uagame_radar_replay.py `
+  --www .\radar\RadarServer\www `
+  --capture 1233=.\output\match `
+  --port 27418
+```
+
+Open <http://127.0.0.1:27418/replay.html>. The standard RadarWindows Node server source is under `radar/RadarServer`; its native `uWebSockets.js` dependency is installed from the upstream package reference in `package.json`. Map/model archives and game art are not redistributed. Configure your own lawful map assets when using the full radar client.
+
+The browser integration test `tools/test_radar_replay.cjs` expects local replay reports and Playwright with Microsoft Edge; it is intentionally not part of the default public-fixture pytest run.
+
+## PAK/catalog mapping
+
+Network object names/NetGUIDs are not catalog item IDs. The parser performs conservative identity joins and keeps runtime actor IDs distinct from persistent instance IDs and catalog IDs. The committed `evidence/pak-asset-mapping/assets.json` retains the full index including unresolved asset names and provenance. To rebuild a mapping for another game build:
+
+1. Generate a PAK index with `tools/inspect_abi_pak.py` using locally available PAKs and a local key configuration.
+2. Extract item tables with `tools/extract_abi_tables.py`.
+3. Run `tools/build_pak_asset_mapping.py` against those local inputs.
+
+Raw archive directory indices, PAK files and per-match reports are gitignored. The ready-to-use asset mapping and catalogs are included. The game build must match the capture; do not infer identities from names alone or reuse match-local NetGUIDs across games.
+
+## Decoder boundaries
+
+The schema files under `evidence/` document the signatures and checksum evidence accepted by the decoders. Public armor levels are explicitly labelled as external reference data and are not confused with item rarity or captured durability. AI team relationships are not guessed. A field absent from captured traffic cannot be reconstructed by the parser; consult each output's `coverage.json` and evidence/qualification fields before using it.
+
+## Privacy and security
+
+Never commit PCAPs, decrypted packet dumps, player names/positions, AES/session keys, local key JSON files, TLS CA private keys, CodeGuard credentials, game PAKs, or generated full asset indexes. `.gitignore` blocks common examples, but review `git status` before every push. `tools/test_abi_pak_keys.py` requires an explicit local `--keys` JSON file; no real key values are included here.
+
+## Radar source scope
+
+The exported RadarWindows JavaScript bundles are shipped as the operational client source available in this workspace; original Vue/TypeScript project sources and package build metadata were not present. The offline replay page and bridge are editable source files in `radar/RadarServer/www/`.
+
+## License and third-party data
+
+No new license grant is made by this export. Existing third-party notices and ownership remain applicable; see `THIRD-PARTY-NOTICES.md`.

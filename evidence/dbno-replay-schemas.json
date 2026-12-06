@@ -1,0 +1,46 @@
+{
+  "SGCharacterDBNOComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bCanRescueSelfInDBNO",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bHasDBNOGrenade",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "bIsDBNO",
+      "kind": "BoolProperty"
+    }
+  ],
+  "SGCharacterMovementDBNOComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bIsDBNOMove",
+      "kind": "BoolProperty"
+    }
+  ]
+}

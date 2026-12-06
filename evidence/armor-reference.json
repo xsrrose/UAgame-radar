@@ -1,0 +1,1010 @@
+{
+  "schema_version": 1,
+  "retrieved_date": "2026-12-06",
+  "source_type": "public_equipment_reference",
+  "qualification": "Public Arena Breakout Infinite model specifications joined to supplied catalog IDs and exact English names. Not recovered game configuration or wire armor levels; captured-build compatibility is not established.",
+  "catalog_sha256": "4d796a700bf9cb48d20d5651c50cc324da26ddd0c94b2775fb10f661b3902cc5",
+  "sources": {
+    "helmets": {
+      "url": "https://gl.ali213.net/html/2025-4/1651575.html",
+      "snapshot": "evidence/armor-reference-ali213-helmets.html",
+      "sha256": "3c1567f93eb83c6da9c70487140f2bcbbacd4a3fd2b495a504f0875d0f43cd43"
+    },
+    "body": {
+      "url": "https://gl.ali213.net/html/2025-4/1651575_4.html",
+      "snapshot": "evidence/armor-reference-ali213-body.html",
+      "sha256": "065ab6ce8b00f7c5b2e52ab5757379793f961c2c27b24f783141198bc5a73a07"
+    },
+    "masks": {
+      "url": "https://gl.ali213.net/html/2025-4/1651575_2.html",
+      "snapshot": "evidence/armor-reference-ali213-masks.html",
+      "sha256": "476df0064f3b91cb77cd7e8a9f66946885f66d8f7bbb3e087d53512c8bc00401"
+    },
+    "rigs": {
+      "url": "https://gl.ali213.net/html/2025-4/1651575_5.html",
+      "snapshot": "evidence/armor-reference-ali213-rigs.html",
+      "sha256": "e6b1409aa93fc370e8cd9b93caf42afff6839efe070efa01e17c005eb588185b"
+    },
+    "qrts": {
+      "url": "https://qrts.ru/en/games/arena-breakout-infinite/armor/",
+      "snapshot": "evidence/armor-reference-qrts.html",
+      "sha256": "ce599372a4973d6c6d06aac0d0fc1085326f7baefce47862ddf524aa33248936"
+    },
+    "rxckstar": {
+      "url": "https://rxckstar.net/armor-lab/",
+      "snapshot": "evidence/armor-reference-rxckstar.html",
+      "sha256": "4bad8200cbbfc228192c5b47c5045c576c9af3e4221b8f9b45a542eecc2ccd01"
+    }
+  },
+  "counts": {
+    "头盔": 39,
+    "防弹衣": 30,
+    "有甲弹挂": 13,
+    "面罩": 12
+  },
+  "rows": [
+    {
+      "item_id": 301010201,
+      "english": "spartaccarrier",
+      "name": "斯巴达C重装弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 6,
+      "source_key": "rigs",
+      "source_name": "斯巴达C重装弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010202,
+      "english": "926carrier",
+      "name": "926安保胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 3,
+      "source_key": "rigs",
+      "source_name": "926安保胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010203,
+      "english": "warriorcarrier",
+      "name": "勇士重型胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 5,
+      "source_key": "rigs",
+      "source_name": "勇士重型胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010204,
+      "english": "sentinel3carrier",
+      "name": "哨兵3型胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 3,
+      "source_key": "rigs",
+      "source_name": "哨兵3型胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010205,
+      "english": "6b5carrier",
+      "name": "6B5弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 3,
+      "source_key": "rigs",
+      "source_name": "6B5弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010206,
+      "english": "tm1carrier",
+      "name": "TM1胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 4,
+      "source_key": "rigs",
+      "source_name": "TM1胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010207,
+      "english": "tm2carrier",
+      "name": "TM2胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 4,
+      "source_key": "rigs",
+      "source_name": "TM2胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010208,
+      "english": "sentinel305carrier",
+      "name": "哨兵305胸挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 4,
+      "source_key": "rigs",
+      "source_name": "哨兵305胸挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010209,
+      "english": "htaca8carrier",
+      "name": "H-Tac A8弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 5,
+      "source_key": "rigs",
+      "source_name": "H-TacA8弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010210,
+      "english": "htaca9carrier",
+      "name": "H-Tac A9弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 5,
+      "source_key": "rigs",
+      "source_name": "H-TacA9弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010211,
+      "english": "avscarrier",
+      "name": "AVS重装弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 6,
+      "source_key": "rigs",
+      "source_name": "AVS重装弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010212,
+      "english": "m1955carrier",
+      "name": "M1955战斗马甲",
+      "category": "有甲弹挂",
+      "armor_level": 2,
+      "source_key": "rigs",
+      "source_name": "M1955战斗马甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301010213,
+      "english": "m4defendcarrier",
+      "name": "防卫者M4重装弹挂甲",
+      "category": "有甲弹挂",
+      "armor_level": 5,
+      "source_key": "rigs",
+      "source_name": "防卫者M4重装弹挂甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040001,
+      "english": "riothelmet",
+      "name": "安保防暴头盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "安保防爆头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040002,
+      "english": "pilothelmet",
+      "name": "飞行员头盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "飞行员头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040003,
+      "english": "pas2helmet",
+      "name": "PAS2型头盔",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "PAS2型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040004,
+      "english": "f80helmet",
+      "name": "F80战术头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "F80战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040005,
+      "english": "6bnthelmet",
+      "name": "6BNT型头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "6BNT型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040006,
+      "english": "hg84helmet",
+      "name": "HG84特攻型头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "HG84特攻型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040007,
+      "english": "6b4helmet",
+      "name": "6B4型头盔",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "6B4型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040008,
+      "english": "d0d9helmet",
+      "name": "D0D9型防爆头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "DOD9型防爆头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040009,
+      "english": "f70helmet",
+      "name": "F70战术头盔",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "F70战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040010,
+      "english": "fahelmet",
+      "name": "FA突击战术头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "FA突击战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040011,
+      "english": "ind50helmet",
+      "name": "IND50重型战术头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "IND50重型战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040012,
+      "english": "indhelmet",
+      "name": "IND战术头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "IND战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040013,
+      "english": "sh18helmet",
+      "name": "SH18军用头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "SH18军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040014,
+      "english": "as200helmet",
+      "name": "AS200重型战术头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "AS200重型战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040015,
+      "english": "securityhelmet",
+      "name": "安保头盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "安保头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040016,
+      "english": "6b5helmet",
+      "name": "6B5型头盔",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "6B5型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040017,
+      "english": "pashelmet",
+      "name": "PAS标准头盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "PAS标准头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040018,
+      "english": "ksshelmet",
+      "name": "KSS战术头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "KSS战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040019,
+      "english": "motorhelmet",
+      "name": "摩托车头盔",
+      "category": "头盔",
+      "armor_level": 1,
+      "source_key": "helmets",
+      "source_name": "摩托车头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040020,
+      "english": "tankhelmet",
+      "name": "坦克兵防护帽",
+      "category": "头盔",
+      "armor_level": 1,
+      "source_key": "helmets",
+      "source_name": "坦克兵防护帽",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040021,
+      "english": "steelhelmet",
+      "name": "老式钢盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "老式钢盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040022,
+      "english": "sh12helmet",
+      "name": "SH12军用头盔",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "SH12军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040023,
+      "english": "sh40helmet",
+      "name": "SH40军用头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "SH40军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040024,
+      "english": "kss2helmet",
+      "name": "KSS2型头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "KSS2型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040025,
+      "english": "ind200helmet",
+      "name": "IND200头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "IND200头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040026,
+      "english": "heavyhelmet03",
+      "name": "03重型战术头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "03重型战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040027,
+      "english": "rsphelmet",
+      "name": "RSP重装战术头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "RSP重装战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040028,
+      "english": "sh50helmet",
+      "name": "SH50军用头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "SH50军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040029,
+      "english": "maska2helmet",
+      "name": "SH马斯卡2型头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "SH马斯卡2型头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040030,
+      "english": "squad6b4helmet",
+      "name": "6B4型头盔小队涂装",
+      "category": "头盔",
+      "armor_level": 3,
+      "source_key": "helmets",
+      "source_name": "6B4型头盔小队涂装",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040031,
+      "english": "safetyhelmet",
+      "name": "轻型安全头盔",
+      "category": "头盔",
+      "armor_level": 1,
+      "source_key": "helmets",
+      "source_name": "轻型安全头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040032,
+      "english": "sh65helmet",
+      "name": "SH65军用头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "SH65军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040033,
+      "english": "sh60helmet",
+      "name": "SH60军用头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "SH60军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040034,
+      "english": "rsthelmet",
+      "name": "RST特种部队头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "RST特种部队头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040035,
+      "english": "ind70helmet",
+      "name": "IND70战术头盔",
+      "category": "头盔",
+      "armor_level": 6,
+      "source_key": "helmets",
+      "source_name": "IND70战术头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040036,
+      "english": "an95helmet",
+      "name": "AN95重型防爆头盔",
+      "category": "头盔",
+      "armor_level": 5,
+      "source_key": "helmets",
+      "source_name": "AN95重型防爆头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040037,
+      "english": "firehelmet",
+      "name": "凯尔斯消防头盔",
+      "category": "头盔",
+      "armor_level": 1,
+      "source_key": "helmets",
+      "source_name": "凯尔斯消防头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040038,
+      "english": "56khelihelmet",
+      "name": "56K型直升机头盔",
+      "category": "头盔",
+      "armor_level": 4,
+      "source_key": "helmets",
+      "source_name": "56K型直升机头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301040040,
+      "english": "vintagemilhelmet",
+      "name": "老式军用头盔",
+      "category": "头盔",
+      "armor_level": 2,
+      "source_key": "helmets",
+      "source_name": "老式军用头盔",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050001,
+      "english": "dk6facemask",
+      "name": "DK6安保防弹面罩",
+      "category": "面罩",
+      "armor_level": 3,
+      "source_key": "masks",
+      "source_name": "DK6安保防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050002,
+      "english": "dk5facemask",
+      "name": "DK5通用防弹面罩",
+      "category": "面罩",
+      "armor_level": 2,
+      "source_key": "masks",
+      "source_name": "DK5通用防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050005,
+      "english": "dk7facemask",
+      "name": "DK7高级防弹面罩",
+      "category": "面罩",
+      "armor_level": 4,
+      "source_key": "masks",
+      "source_name": "DK7高级防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050006,
+      "english": "6bntfacemask",
+      "name": "6BNT防爆面罩",
+      "category": "面罩",
+      "armor_level": 6,
+      "source_key": "masks",
+      "source_name": "6BNT防爆面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050007,
+      "english": "maskafacemask",
+      "name": "SH马斯卡面罩",
+      "category": "面罩",
+      "armor_level": 5,
+      "source_key": "masks",
+      "source_name": "SH马斯卡面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050008,
+      "english": "sh60facemask",
+      "name": "SH60面罩",
+      "category": "面罩",
+      "armor_level": 4,
+      "source_key": "masks",
+      "source_name": "SH60面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050009,
+      "english": "sh65afacemask",
+      "name": "SH65军用面罩A型",
+      "category": "面罩",
+      "armor_level": 5,
+      "source_key": "masks",
+      "source_name": "SH65军用面罩A型",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050010,
+      "english": "shfacemask",
+      "name": "SH通用防弹面罩",
+      "category": "面罩",
+      "armor_level": 3,
+      "source_key": "masks",
+      "source_name": "SH通用防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050011,
+      "english": "sh65bfacemask",
+      "name": "SH65军用面罩B型",
+      "category": "面罩",
+      "armor_level": 6,
+      "source_key": "rxckstar",
+      "source_name": "SH65 Military Mask B",
+      "conflicts_or_corrections": [
+        {
+          "source": "masks",
+          "reported_levels": [
+            5
+          ],
+          "reason": "older guide lists 5; ABI Tracker-derived 2026-09 equipment entry lists 6"
+        }
+      ]
+    },
+    {
+      "item_id": 301050012,
+      "english": "an95facemask",
+      "name": "AN95军用防弹面罩",
+      "category": "面罩",
+      "armor_level": 4,
+      "source_key": "masks",
+      "source_name": "AN95军用防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050013,
+      "english": "rstfacemask",
+      "name": "RST特种部队面罩",
+      "category": "面罩",
+      "armor_level": 6,
+      "source_key": "masks",
+      "source_name": "RST特种部队面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301050014,
+      "english": "dk8facemask",
+      "name": "DK8军用防弹面罩",
+      "category": "面罩",
+      "armor_level": 4,
+      "source_key": "masks",
+      "source_name": "DK8军用防弹面罩",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060001,
+      "english": "220vest",
+      "name": "220防弹衣",
+      "category": "防弹衣",
+      "armor_level": 2,
+      "source_key": "body",
+      "source_name": "220防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060003,
+      "english": "sekvest",
+      "name": "SEK堡垒防弹衣",
+      "category": "防弹衣",
+      "armor_level": 4,
+      "source_key": "body",
+      "source_name": "SEK堡垒防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060004,
+      "english": "hlctacticalvest",
+      "name": "H-LC战术防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "H-LC战术防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060006,
+      "english": "sheriffvest",
+      "name": "治安官重型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 6,
+      "source_key": "body",
+      "source_name": "治安官重型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060007,
+      "english": "htacvest",
+      "name": "H-Tac特勤防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "H-Tac特勤防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060008,
+      "english": "knstandardvest",
+      "name": "KN制式防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "KN制式防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060009,
+      "english": "hlcvest",
+      "name": "H-LC轻型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "H-LC轻型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060010,
+      "english": "bt6vest",
+      "name": "BT6重型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "BT6重型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060011,
+      "english": "bt101vest",
+      "name": "BT101战术防弹衣",
+      "category": "防弹衣",
+      "armor_level": 6,
+      "source_key": "body",
+      "source_name": "BT101战术防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060012,
+      "english": "dutyvest",
+      "name": "标准特勤防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "标准特勤防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060013,
+      "english": "6b23vest",
+      "name": "6B23防弹衣",
+      "category": "防弹衣",
+      "armor_level": 4,
+      "source_key": "body",
+      "source_name": "6B23防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060014,
+      "english": "imtvvest",
+      "name": "IMTV 武士标准防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "IMTV武士标准防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060015,
+      "english": "imtvattackvest",
+      "name": "IMTV 武士攻击型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "IMTV武士攻击型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060016,
+      "english": "imtvfullvest",
+      "name": "IMTV 武士全面防护防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "IMTV武士全面防护防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060017,
+      "english": "926vest",
+      "name": "926复合防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "926复合防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060018,
+      "english": "spartavest",
+      "name": "斯巴达B型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 4,
+      "source_key": "body",
+      "source_name": "斯巴达B型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060019,
+      "english": "oldsecurityvest",
+      "name": "旧安保防弹衣",
+      "category": "防弹衣",
+      "armor_level": 1,
+      "source_key": "body",
+      "source_name": "旧安保防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060020,
+      "english": "m4defendervest",
+      "name": "防卫者M4重装型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "body",
+      "source_name": "防卫者M4重装型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060021,
+      "english": "bulletproofvest",
+      "name": "老式防弹马甲",
+      "category": "防弹衣",
+      "armor_level": 1,
+      "source_key": "body",
+      "source_name": "老式防弹马甲",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060022,
+      "english": "m4officervest",
+      "name": "防卫者M4重装型防弹衣士官涂装",
+      "category": "防弹衣",
+      "armor_level": 5,
+      "source_key": "qrts",
+      "source_name": "Defender M4 Heavy Armor (Officer Skin)",
+      "conflicts_or_corrections": [
+        {
+          "source": "body",
+          "reason": "duplicate or incorrect name in source table; exact alternate model selected"
+        }
+      ]
+    },
+    {
+      "item_id": 301060023,
+      "english": "securityvest",
+      "name": "安保防弹衣",
+      "category": "防弹衣",
+      "armor_level": 2,
+      "source_key": "body",
+      "source_name": "安保防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060024,
+      "english": "6b13vest",
+      "name": "6B13防弹衣",
+      "category": "防弹衣",
+      "armor_level": 4,
+      "source_key": "body",
+      "source_name": "6B13防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060025,
+      "english": "knassaultvest",
+      "name": "KN突击防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "KN突击防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060026,
+      "english": "knvest",
+      "name": "KN复合防弹衣",
+      "category": "防弹衣",
+      "armor_level": 6,
+      "source_key": "body",
+      "source_name": "KN复合防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060027,
+      "english": "6b45vest",
+      "name": "6B45重装型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 6,
+      "source_key": "body",
+      "source_name": "6B45重装型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060028,
+      "english": "pca350vest",
+      "name": "PCA350型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 3,
+      "source_key": "body",
+      "source_name": "PCA350型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060029,
+      "english": "ind401vest",
+      "name": "IND401型防弹衣",
+      "category": "防弹衣",
+      "armor_level": 4,
+      "source_key": "body",
+      "source_name": "IND401型防弹衣",
+      "conflicts_or_corrections": []
+    },
+    {
+      "item_id": 301060030,
+      "english": "engineervest",
+      "name": "老式工兵防弹胸甲",
+      "category": "防弹衣",
+      "armor_level": 1,
+      "source_key": "qrts",
+      "source_name": "Retro Sapper Bulletproof Chest Armor",
+      "conflicts_or_corrections": [
+        {
+          "source": "body",
+          "reason": "duplicate or incorrect name in source table; exact alternate model selected"
+        }
+      ]
+    },
+    {
+      "item_id": 301060031,
+      "english": "infantryvest",
+      "name": "老式步兵防弹背心",
+      "category": "防弹衣",
+      "armor_level": 2,
+      "source_key": "qrts",
+      "source_name": "Retro Infantry Bulletproof Vest",
+      "conflicts_or_corrections": [
+        {
+          "source": "body",
+          "reason": "duplicate or incorrect name in source table; exact alternate model selected"
+        }
+      ]
+    },
+    {
+      "item_id": 301060032,
+      "english": "bt201vest",
+      "name": "BT201全护甲防弹衣",
+      "category": "防弹衣",
+      "armor_level": 6,
+      "source_key": "body",
+      "source_name": "BT201全护甲防弹衣",
+      "conflicts_or_corrections": []
+    }
+  ]
+}

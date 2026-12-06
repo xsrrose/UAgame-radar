@@ -1,0 +1,987 @@
+{
+  "class": "SGPlayerStateStatisComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0xF351F19D",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "KillerName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "KillCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "StatisEventPairArray",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "StatisEventPairArray",
+          "cpp_type": "FStatisEventPair"
+        },
+        {
+          "owner": "StatisEventPair",
+          "field": "StatisEventID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "StatisEventPair",
+          "field": "Value",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "BattleTrailsDebugData",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "BattleTrailsDebugData",
+          "cpp_type": "FBattleTrailsInfo"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageUID",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerGID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerTeamId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerFactionId",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerTeamType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserGID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserTeamId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserFactionId",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserTeamType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bCauserIsAI",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bZombieInvolved",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerPosition",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserPosition",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "WeaponId",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BulletID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorReduceDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "RealDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AttackDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AttackDamageBeforeAIModify",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "IsCriticalHit",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageCauserType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageEnumType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageDeathType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "Timestamp",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TimeSeconds",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "FrameCount",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "Distance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ZeroDropDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AdapterAdjustingDamage",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BeforeEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CurrentEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "MaxEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BuffList",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BuffList",
+          "cpp_type": "FBodyPartBuffInfo"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "EnduranceType",
+          "cpp_type": "ECharacterEnduranceType"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "BuffList",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "BuffList",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BodyDamageInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BodyDamageInfos",
+          "cpp_type": "FBattleBodyDamageInfo"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "BodyPart",
+          "cpp_type": "EHitGroupType"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "HeadSubGroupPart",
+          "cpp_type": "EHeadHitSubGroupType"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "ChestSubGroupPart",
+          "cpp_type": "EChestHitSubGroupType"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorDamageInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorDamageInfos",
+          "cpp_type": "FBattleArmorDamageInfo"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "ArmorId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "CurrentArmorDurability",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "BeforeArmorDurability",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "CurrentArmorDurabilityMax",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "PenetrateArmorProbability",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "AntiPenetrateLevel",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "AntiPenetrateLevel_Original",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "bPenetrateArmor",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "bBulletDeflected",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bBodyHitThrough",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "FireCounter",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserHeadPicID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserHeadBoxID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "avatarUrl",
+          "cpp_type": "FString"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0xF351F19D",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "KillerName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "KillCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "StatisEventPairArray",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "StatisEventPairArray",
+          "cpp_type": "FStatisEventPair"
+        },
+        {
+          "owner": "StatisEventPair",
+          "field": "StatisEventID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "StatisEventPair",
+          "field": "Value",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "BattleTrailsDebugData",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerStateStatisComponent",
+          "field": "BattleTrailsDebugData",
+          "cpp_type": "FBattleTrailsInfo"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageUID",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerGID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerTeamId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerFactionId",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerTeamType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserGID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserName",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserTeamId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserFactionId",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserTeamType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bCauserIsAI",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bZombieInvolved",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TakerPosition",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserPosition",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "WeaponId",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BulletID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorReduceDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "RealDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AttackDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AttackDamageBeforeAIModify",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "IsCriticalHit",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageCauserType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageEnumType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "DamageDeathType",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "Timestamp",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "TimeSeconds",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "FrameCount",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "Distance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ZeroDropDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "AdapterAdjustingDamage",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BeforeEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CurrentEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "MaxEndurance",
+          "cpp_type": "FBodyPartEndurance"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "HeadEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "ChestEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "StomachEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightArmEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "LeftLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BodyPartEndurance",
+          "field": "RightLegEndurance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BuffList",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BuffList",
+          "cpp_type": "FBodyPartBuffInfo"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "EnduranceType",
+          "cpp_type": "ECharacterEnduranceType"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "BuffList",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BodyPartBuffInfo",
+          "field": "BuffList",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BodyDamageInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "BodyDamageInfos",
+          "cpp_type": "FBattleBodyDamageInfo"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "BodyPart",
+          "cpp_type": "EHitGroupType"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "HeadSubGroupPart",
+          "cpp_type": "EHeadHitSubGroupType"
+        },
+        {
+          "owner": "BattleBodyDamageInfo",
+          "field": "ChestSubGroupPart",
+          "cpp_type": "EChestHitSubGroupType"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorDamageInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "ArmorDamageInfos",
+          "cpp_type": "FBattleArmorDamageInfo"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "ArmorId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "CurrentArmorDurability",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "BeforeArmorDurability",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "CurrentArmorDurabilityMax",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "PenetrateArmorProbability",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "AntiPenetrateLevel",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "AntiPenetrateLevel_Original",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "bPenetrateArmor",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleArmorDamageInfo",
+          "field": "bBulletDeflected",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "bBodyHitThrough",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "FireCounter",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserHeadPicID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "CauserHeadBoxID",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "BattleTrailsInfo",
+          "field": "avatarUrl",
+          "cpp_type": "FString"
+        }
+      ]
+    }
+  ]
+}

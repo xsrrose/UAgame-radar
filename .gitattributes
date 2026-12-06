@@ -1,0 +1,4 @@
+* text=auto
+evidence/armor-reference-*.html -text -whitespace
+tools/vendor/** -text -whitespace
+radar/RadarServer/ABServerV5.js -whitespace

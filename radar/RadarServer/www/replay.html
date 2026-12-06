@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>抓包回放 · 农场</title>
+  <link rel="stylesheet" href="/replay.css">
+  <script defer src="/replay.js"></script>
+</head>
+<body>
+  <header><strong>农场 · 离线回放</strong><select id="capture" aria-label="对局"><option value="1233">1233 · M870</option><option value="scar">暗区123 · SCAR-L</option></select><span id="status" role="status">正在读取</span></header>
+  <main><section class="map"><iframe id="radar" title="原版雷达绘制" src="/?fwAAAWq0&offline&replay=1"></iframe><span class="badge">PCAP 离线数据</span></section>
+    <aside><div class="aside-title"><strong>观测明细</strong><span id="counts"></span></div><div id="details"></div></aside></main>
+  <footer>
+    <div class="controls"><button id="play" title="播放" aria-label="播放">▶</button><button id="fit" title="适应目标范围" aria-label="适应目标范围">⊞</button><select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select><input id="timeline" type="range" min="0" max="100" step="0.05" value="0" aria-label="回放时间"><output id="time">0:00</output></div>
+    <div id="markers"></div><p id="policy"></p><p id="error" role="alert"></p>
+  </footer>
+</body></html>

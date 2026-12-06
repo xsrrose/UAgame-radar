@@ -1,0 +1,687 @@
+{
+  "class": "SGWeaponFiringComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x5ABA1801",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "TrajectoryOBCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireRepInfos3P",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireRepInfos3P",
+          "cpp_type": "FSGFireRepInfo3P"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireRepInfos3PRepId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "Shots",
+          "cpp_type": "FSGFireShots"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "LaunchLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "ShotLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "FSGBulletPath"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "InitDirection",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "PathPoints",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "PathPoints",
+          "cpp_type": "FSGPointDamageEvent"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "DamageTypeEnum",
+          "cpp_type": "EDamageTypeEnum"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "BulletID",
+          "cpp_type": "FSGBulletID"
+        },
+        {
+          "owner": "SGBulletID",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGBulletID",
+          "field": "ShotIndex",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "Impulse",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitGroup",
+          "cpp_type": "EHitGroupType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "GrenadeDamageType",
+          "cpp_type": "ESGGrenadeDamageType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "AmmoClass",
+          "cpp_type": "TSubclassOf<AActor> "
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HeadHitSubGroup",
+          "cpp_type": "EHeadHitSubGroupType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "CaptureWeaponZoomType",
+          "cpp_type": "ESGZoomType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "FireModeNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitFlags",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bIsBestHit",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "ImportantLocations",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "ImportantLocations",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "BulletInfo",
+          "cpp_type": "FBulletInfo"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "CurSpeed",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "DropDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "SpawnLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "FlyDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "FlyTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "DamageScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitMovableArmor",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsCrouch",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsProne",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsDBNO",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "TakerMoveReceivedTimeDelta",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "AmmoClass",
+          "cpp_type": "TSubclassOf<AActor> "
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ExpiredTimeOnServer",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "bFireEnd",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "bIsReadyForNextFire",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ContinuousFireCounter",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ShootingMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireIntervalShotNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ProjcetileClass",
+          "cpp_type": "TSubclassOf<ASGThrowableProjectile> "
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireMode",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "RemainingAmmo",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "bIsHoldGreande",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingPenetration",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingArmorDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ReloadSpeedRatioByWeaponAccessory",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "EnergyCostPerFire",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "CurrentShootMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "bBipOn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "BulletZeroFlyDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "BipodHeight",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ImpactForceFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ImpactResistanceFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "WeaponBlockDamageFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireInfoLocationForReplay",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireInfoLocationForReplay",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0xA48D9BDB",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "TrajectoryOBCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireRepInfos3P",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireRepInfos3P",
+          "cpp_type": "FSGFireRepInfo3P"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireRepInfos3PRepId",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "Shots",
+          "cpp_type": "FSGFireShots"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "LaunchLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "ShotLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "FSGBulletPath"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "InitDirection",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "AmmoClass",
+          "cpp_type": "TSubclassOf<AActor> "
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "bFireEnd",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "bIsReadyForNextFire",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ContinuousFireCounter",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ShootingMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireIntervalShotNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "ProjcetileClass",
+          "cpp_type": "TSubclassOf<ASGThrowableProjectile> "
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "FireMode",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGFireRepInfo3P",
+          "field": "RemainingAmmo",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "bIsHoldGreande",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingPenetration",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "AdapterAdjustingArmorDamage",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ReloadSpeedRatioByWeaponAccessory",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "EnergyCostPerFire",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "CurrentShootMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "bBipOn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "BulletZeroFlyDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "BipodHeight",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ImpactForceFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "ImpactResistanceFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "WeaponBlockDamageFactor",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireInfoLocationForReplay",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGWeaponFiringComponent",
+          "field": "FireInfoLocationForReplay",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        }
+      ]
+    }
+  ]
+}

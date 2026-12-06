@@ -1,0 +1,211 @@
+{
+  "class": "SGWeaponFiringComponent",
+  "field_bound": 35,
+  "fields": [
+    {
+      "index": 0,
+      "class": "ActorComponent",
+      "name": "bReplicates",
+      "kind": "property"
+    },
+    {
+      "index": 1,
+      "class": "ActorComponent",
+      "name": "bIsActive",
+      "kind": "property"
+    },
+    {
+      "index": 2,
+      "class": "SGWeaponFiringComponent",
+      "name": "TrajectoryOBCount",
+      "kind": "property"
+    },
+    {
+      "index": 3,
+      "class": "SGWeaponFiringComponent",
+      "name": "FireRepInfos3P",
+      "kind": "property"
+    },
+    {
+      "index": 4,
+      "class": "SGWeaponFiringComponent",
+      "name": "bIsHoldGreande",
+      "kind": "property"
+    },
+    {
+      "index": 5,
+      "class": "SGWeaponFiringComponent",
+      "name": "AdapterAdjustingDamage",
+      "kind": "property"
+    },
+    {
+      "index": 6,
+      "class": "SGWeaponFiringComponent",
+      "name": "AdapterAdjustingPenetration",
+      "kind": "property"
+    },
+    {
+      "index": 7,
+      "class": "SGWeaponFiringComponent",
+      "name": "AdapterAdjustingArmorDamage",
+      "kind": "property"
+    },
+    {
+      "index": 8,
+      "class": "SGWeaponFiringComponent",
+      "name": "ReloadSpeedRatioByWeaponAccessory",
+      "kind": "property"
+    },
+    {
+      "index": 9,
+      "class": "SGWeaponFiringComponent",
+      "name": "EnergyCostPerFire",
+      "kind": "property"
+    },
+    {
+      "index": 10,
+      "class": "SGWeaponFiringComponent",
+      "name": "CurrentShootMode",
+      "kind": "property"
+    },
+    {
+      "index": 11,
+      "class": "SGWeaponFiringComponent",
+      "name": "bBipOn",
+      "kind": "property"
+    },
+    {
+      "index": 12,
+      "class": "SGWeaponFiringComponent",
+      "name": "BulletZeroFlyDistance",
+      "kind": "property"
+    },
+    {
+      "index": 13,
+      "class": "SGWeaponFiringComponent",
+      "name": "BipodHeight",
+      "kind": "property"
+    },
+    {
+      "index": 14,
+      "class": "SGWeaponFiringComponent",
+      "name": "ImpactForceFactor",
+      "kind": "property"
+    },
+    {
+      "index": 15,
+      "class": "SGWeaponFiringComponent",
+      "name": "ImpactResistanceFactor",
+      "kind": "property"
+    },
+    {
+      "index": 16,
+      "class": "SGWeaponFiringComponent",
+      "name": "WeaponBlockDamageFactor",
+      "kind": "property"
+    },
+    {
+      "index": 17,
+      "class": "SGWeaponFiringComponent",
+      "name": "FireInfoLocationForReplay",
+      "kind": "property"
+    },
+    {
+      "index": 18,
+      "class": "SGWeaponFiringComponent",
+      "name": "ClientNotifyFireFailed",
+      "kind": "rpc"
+    },
+    {
+      "index": 19,
+      "class": "SGWeaponFiringComponent",
+      "name": "ClientSendFireInfos3PFast",
+      "kind": "rpc"
+    },
+    {
+      "index": 20,
+      "class": "SGWeaponFiringComponent",
+      "name": "ClientTestFireResult",
+      "kind": "rpc"
+    },
+    {
+      "index": 21,
+      "class": "SGWeaponFiringComponent",
+      "name": "LogAndServerStartMeleeFire",
+      "kind": "rpc"
+    },
+    {
+      "index": 22,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerFireStickOnInterface",
+      "kind": "rpc"
+    },
+    {
+      "index": 23,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerPlayMeleeShowCase3P",
+      "kind": "rpc"
+    },
+    {
+      "index": 24,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSendFireEndInfo",
+      "kind": "rpc"
+    },
+    {
+      "index": 25,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSendFireInfos",
+      "kind": "rpc"
+    },
+    {
+      "index": 26,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSendHitInfos",
+      "kind": "rpc"
+    },
+    {
+      "index": 27,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSendProjectileSpawnLocation",
+      "kind": "rpc"
+    },
+    {
+      "index": 28,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSetFlagToAvoidValidation",
+      "kind": "rpc"
+    },
+    {
+      "index": 29,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerSetShootAiming",
+      "kind": "rpc"
+    },
+    {
+      "index": 30,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerStartFire",
+      "kind": "rpc"
+    },
+    {
+      "index": 31,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerStopReload",
+      "kind": "rpc"
+    },
+    {
+      "index": 32,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerStopReloadBoresOneByOne",
+      "kind": "rpc"
+    },
+    {
+      "index": 33,
+      "class": "SGWeaponFiringComponent",
+      "name": "ServerTestFireInServer",
+      "kind": "rpc"
+    }
+  ],
+  "qualification": "Native 0xC794A8: inherited class cache, then owned ClassReps, then owned NetFields (RPCs). Property order follows SDK declaration; RPCs case-insensitive name order. Build-specific SDK; verify dispatch and payload separately."
+}

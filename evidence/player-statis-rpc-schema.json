@@ -1,0 +1,79 @@
+{
+  "class": "SGPlayerStateStatisComponent",
+  "field_bound": 13,
+  "fields": [
+    {
+      "index": 0,
+      "class": "ActorComponent",
+      "name": "bReplicates",
+      "kind": "property"
+    },
+    {
+      "index": 1,
+      "class": "ActorComponent",
+      "name": "bIsActive",
+      "kind": "property"
+    },
+    {
+      "index": 2,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "KillerName",
+      "kind": "property"
+    },
+    {
+      "index": 3,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "KillCount",
+      "kind": "property"
+    },
+    {
+      "index": 4,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "StatisEventPairArray",
+      "kind": "property"
+    },
+    {
+      "index": 5,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "BattleTrailsDebugData",
+      "kind": "property"
+    },
+    {
+      "index": 6,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "SendLastSoundIndicatorInfoToServer",
+      "kind": "rpc"
+    },
+    {
+      "index": 7,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "ServerReportFireInfo3P",
+      "kind": "rpc"
+    },
+    {
+      "index": 8,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "ServerReportFrameRateJitter",
+      "kind": "rpc"
+    },
+    {
+      "index": 9,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "ServerReportLocationCorrection",
+      "kind": "rpc"
+    },
+    {
+      "index": 10,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "ServerReportMonitorInfo",
+      "kind": "rpc"
+    },
+    {
+      "index": 11,
+      "class": "SGPlayerStateStatisComponent",
+      "name": "ServerReportThermalViewState",
+      "kind": "rpc"
+    }
+  ],
+  "qualification": "Native 0xC794A8: inherited class cache, then owned ClassReps, then owned NetFields (RPCs). Property order follows SDK declaration; RPCs case-insensitive name order. Build-specific SDK; verify dispatch and payload separately."
+}

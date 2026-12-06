@@ -1,0 +1,2300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arena Breakout: Infinite Armor — class, durability and materials for every vest and helmet | QRTS</title>
+  <meta name="description" content="Complete Arena Breakout: Infinite armor database: armor class, durability, material, weight, ergonomics and speed penalties, protected zones for all 70 body armors and helmets. Sort, search, filter by class and material, compare armor.">
+  <link rel="canonical" href="https://qrts.ru/en/games/arena-breakout-infinite/armor/">
+  <link rel="alternate" hreflang="ru" href="https://qrts.ru/games/arena-breakout-infinite/armor/">
+  <link rel="alternate" hreflang="en" href="https://qrts.ru/en/games/arena-breakout-infinite/armor/">
+  <link rel="alternate" hreflang="x-default" href="https://qrts.ru/games/arena-breakout-infinite/armor/">
+  <meta name="theme-color" content="#0A0A0F">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QRTS">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="Arena Breakout: Infinite Armor — class, durability and materials for every vest and helmet | QRTS">
+  <meta property="og:description" content="Complete Arena Breakout: Infinite armor database: armor class, durability, material, weight, ergonomics and speed penalties, protected zones for all 70 body armors and helmets. Sort, search, filter by class and material, compare armor.">
+  <meta property="og:url" content="https://qrts.ru/en/games/arena-breakout-infinite/armor/">
+  <meta property="og:image" content="https://qrts.ru/assets/img/og-abi.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arena Breakout: Infinite Armor — class, durability and materials for every vest and helmet | QRTS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arena Breakout: Infinite Armor — class, durability and materials for every vest and helmet | QRTS">
+  <meta name="twitter:description" content="Complete Arena Breakout: Infinite armor database: armor class, durability, material, weight, ergonomics and speed penalties, protected zones for all 70 body armors and helmets. Sort, search, filter by class and material, compare armor.">
+  <meta name="twitter:image" content="https://qrts.ru/assets/img/og-abi.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/fonts.css?v=1784311736">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=1789681920">
+  <link rel="stylesheet" href="/assets/css/base.css?v=1784311736">
+  <link rel="stylesheet" href="/assets/css/layout.css?v=1792602781">
+  <link rel="stylesheet" href="/assets/css/components.css?v=1793131515">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://qrts.ru/#org","name":"QRTS","url":"https://qrts.ru/","logo":"https://qrts.ru/assets/img/logo.png"},
+    {"@type":"WebSite","@id":"https://qrts.ru/#website","url":"https://qrts.ru/","name":"QRTS","inLanguage":"en","publisher":{"@id":"https://qrts.ru/#org"}}
+  ]}
+  </script>
+</head>
+<body>
+<link rel="stylesheet" href="/assets/css/tool.css?v=1784311736">
+<link rel="stylesheet" href="/games/arena-breakout-infinite/abi.css?v=1795352199">
+<link rel="stylesheet" href="/games/arena-breakout-infinite/chrome/header.css?v=1789637494">
+<link rel="stylesheet" href="/games/arena-breakout-infinite/chrome/chrome.css?v=1795287893">
+<link rel="stylesheet" href="/games/arena-breakout-infinite/chrome/skin.css?v=1795395288">
+<link rel="stylesheet" href="/games/arena-breakout-infinite/armor/armor.css?v=1795287893">
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <div class="site-header__start">
+      <a class="brand" href="/en/" aria-label="QRTS — home">
+        <img class="brand__logo" src="/assets/img/logo-56.png" alt="" width="28" height="28">
+        <span class="brand__wordmark">QRTS</span>
+              </a>
+
+              <nav class="brand__crumbs" aria-label="Breadcrumbs">
+                                                <a href="/en/">Home</a>
+                                  <span class="brand__crumbs-sep" aria-hidden="true">›</span>                          <a href="/en/games/">Games</a>
+                                  <span class="brand__crumbs-sep" aria-hidden="true">›</span>                          <a href="/en/games/arena-breakout-infinite/">Arena Breakout: Infinite</a>
+                                  <span class="brand__crumbs-sep" aria-hidden="true">›</span>                          <span aria-current="page">Armor</span>
+                              </nav>
+          </div>
+
+    <div class="site-header__mid">
+              <a class="site-header__center" href="/en/games/arena-breakout-infinite/news/">
+          <em>S7</em>          <span class="site-header__center-t">News &amp; guides</span>
+        </a>
+          </div>
+
+    <div class="site-header__end">
+    <button class="hdr-lang" type="button" data-lang-open aria-haspopup="dialog" aria-controls="langDlg" title="Site language: English"
+            aria-label="Site language: English">
+      <img class="hdr-lang__flag" src="/assets/img/flags/gb.svg" alt="" width="26" height="26">
+    </button>
+                  <a class="hdr-acc hdr-acc--guest" href="/en/account/login/">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+          <span>Sign in</span>
+        </a>
+              <button class="menu-toggle" id="menuToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="smPanel">
+      <span class="menu-toggle__icon" aria-hidden="true">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </span>
+      <span class="menu-toggle__label">
+        <span class="menu-toggle__label-text menu-toggle__label-text--open">Menu</span>
+        <span class="menu-toggle__label-text menu-toggle__label-text--close">Close</span>
+      </span>
+    </button>
+    </div>
+  </div>
+</header>
+
+<dialog class="lang-dlg" id="langDlg" aria-labelledby="langDlgT" data-lang-dlg>
+  <div class="lang-dlg__box">
+    <div class="lang-dlg__head">
+      <h2 id="langDlgT">Site language</h2>
+      <button class="lang-dlg__x" type="button" data-lang-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <label class="lang-dlg__search">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" data-lang-search placeholder="Find a language" aria-label="Find a language" autocomplete="off" spellcheck="false" maxlength="40">
+    </label>
+    <ul class="lang-dlg__list" data-lang-list>
+              <li data-q="русский russian ru русский russian ru россия russia">
+                      <a class="lang-opt" href="/games/arena-breakout-infinite/armor/" hreflang="ru" lang="ru">
+                        <img class="lang-opt__flag" src="/assets/img/flags/ru.svg" alt="" width="36" height="36" loading="lazy">
+              <span class="lang-opt__t"><b>Русский</b><small>Russian</small></span>
+                        </a>        </li>
+              <li data-q="english english en english английский en англ великобритания uk gb">
+                      <a class="lang-opt is-current" href="/en/games/arena-breakout-infinite/armor/" hreflang="en" lang="en" aria-current="true" data-lang-current>
+                        <img class="lang-opt__flag" src="/assets/img/flags/gb.svg" alt="" width="36" height="36" loading="lazy">
+              <span class="lang-opt__t"><b>English</b><small>English</small></span>
+              <svg class="lang-opt__ok" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>          </a>        </li>
+          </ul>
+    <p class="lang-dlg__none" data-lang-none hidden>Nothing found</p>
+  </div>
+</dialog>
+
+<div class="sm-wrapper" id="smWrapper">
+  <div class="sm-backdrop" id="smBackdrop" aria-hidden="true"></div>
+  <div class="sm-prelayers" aria-hidden="true">
+    <div class="sm-prelayer sm-prelayer--1"></div>
+    <div class="sm-prelayer sm-prelayer--2"></div>
+  </div>
+  <nav class="sm-panel" id="smPanel" aria-label="Menu">
+    <ol class="sm-panel__list">
+                    <li class="sm-panel__item" style="--i:0">
+          <a href="/en/" data-index="01">Home</a>
+        </li>
+              <li class="sm-panel__item" style="--i:1">
+          <a href="/en/tools/" data-index="02">Tools</a>
+        </li>
+              <li class="sm-panel__item" style="--i:2">
+          <a href="/en/rankings/" data-index="03">Rankings</a>
+        </li>
+              <li class="sm-panel__item" style="--i:3">
+          <a href="/en/crypto/" data-index="04">Crypto Overview</a>
+        </li>
+              <li class="sm-panel__item" style="--i:4">
+          <a href="/en/games/" data-index="05">Games</a>
+        </li>
+          </ol>
+                <div class="sm-panel__acc">
+                  <div class="sm-acc__btns">
+            <a class="btn btn--primary" href="/en/account/register/"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7M19 8v6M16 11h6"/></svg>Sign up</a>
+            <a class="btn btn--ghost" href="/en/account/login/"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>Sign in</a>
+          </div>
+              </div>
+            </nav>
+</div>
+
+<main class="site-main">
+<link rel="stylesheet" href="/games/shell.css?v=1795395288">
+<link rel="stylesheet" href="/games/skin.css?v=1795367695">
+<div class="gsh gsh--mini gsh--sub" id="gsh" data-game="abi">
+<nav class="gsh-lib" aria-label="Games"><a class="gsh-lib__g gsh-lib__g--img is-on" data-game="abi" href="/en/games/arena-breakout-infinite/weapons/" title="Arena Breakout: Infinite" aria-label="Arena Breakout: Infinite" aria-current="true"><img class="gsh-lib__logo" src="/games/arena-breakout-infinite/img/app-icon.webp?v=1795287893" alt="" width="54" height="54" decoding="async"></a><a class="gsh-lib__g gsh-lib__g--img" data-game="wd" href="/en/games/wardogs/" title="WARDOGS" aria-label="WARDOGS"><img class="gsh-lib__logo" src="/games/wardogs/img/app-icon.webp?v=1795287893" alt="" width="54" height="54" decoding="async"></a><a class="gsh-lib__g gsh-lib__g--img" data-game="rr" href="/en/games/rob-run/heists/" title="ROB RUN" aria-label="ROB RUN"><img class="gsh-lib__logo" src="/games/rob-run/img/app-icon.webp?v=1795352199" alt="" width="54" height="54" decoding="async"></a><a class="gsh-lib__all" href="/en/games/" title="All games" aria-label="All games"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2"/></svg></a></nav>
+<div class="gsh-stage">
+<header class="gsh-hero gsh-hero--mini"><div class="gsh-hero__fx" aria-hidden="true"></div><span class="gsh-hero__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg></span><div class="gsh-hero__c"><p class="gsh-hero__k"><span class="gsh-tag">ABI</span><span>Season 7 · Utopia</span><span class="gsh-hero__fresh">Current as of Dec 6, 2026</span></p><h1 class="gsh-hero__t">Arena Breakout: Infinite Armor</h1></div></header>
+<nav class="gsh-tabs" aria-label="Game sections"><a class="gsh-tab" href="/en/games/arena-breakout-infinite/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="15.5" cy="10.5" r="1"/><circle cx="18" cy="13" r="1"/></svg><span>Overview</span></a><a class="gsh-tab" href="/en/games/arena-breakout-infinite/news/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="16" rx="2"/><path d="M17 8h4v10a2 2 0 0 1-2 2M7 8h6M7 12h6M7 16h4"/></svg><span>News</span></a><a class="gsh-tab" href="/en/games/arena-breakout-infinite/online/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Online</span></a><a class="gsh-tab" href="/en/games/arena-breakout-infinite/maps/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Maps</span></a><a class="gsh-tab is-on" href="/en/games/arena-breakout-infinite/weapons/" aria-current="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg><span>Database</span></a><a class="gsh-tab" href="/en/games/arena-breakout-infinite/tier/weapons/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10h4v10M10 20V4h4v16M16 20v-7h4v7"/></svg><span>Tier lists</span></a><a class="gsh-tab" href="/en/games/arena-breakout-infinite/builder/"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><span>Tools</span></a></nav>
+<nav class="gsh-sub" aria-label="Subsections"><a href="/en/games/arena-breakout-infinite/weapons/">Weapons</a><a href="/en/games/arena-breakout-infinite/ammo/">Ammo</a><a class="is-on" aria-current="page" href="/en/games/arena-breakout-infinite/armor/">Armor</a><a href="/en/games/arena-breakout-infinite/keys/">Keys</a></nav>
+<div class="gsh-pick"><label class="gsh-pick__f"><span class="visually-hidden">Game sections</span><select data-native data-gsh-go aria-label="Game sections"><option value="/en/games/arena-breakout-infinite/">Overview</option><option value="/en/games/arena-breakout-infinite/news/">News</option><option value="/en/games/arena-breakout-infinite/online/">Online</option><option value="/en/games/arena-breakout-infinite/maps/">Maps</option><option value="/en/games/arena-breakout-infinite/weapons/" selected>Database</option><option value="/en/games/arena-breakout-infinite/tier/weapons/">Tier lists</option><option value="/en/games/arena-breakout-infinite/builder/">Tools</option></select></label><label class="gsh-pick__f"><span class="visually-hidden">Subsections</span><select data-native data-gsh-go aria-label="Subsections"><option value="/en/games/arena-breakout-infinite/weapons/">Weapons</option><option value="/en/games/arena-breakout-infinite/ammo/">Ammo</option><option value="/en/games/arena-breakout-infinite/armor/" selected>Armor</option><option value="/en/games/arena-breakout-infinite/keys/">Keys</option></select></label></div>
+<div class="gsh-body">
+<script src="/games/shell.js?v=1795395288" defer></script>
+
+<section class="section--tight abi-page abi-chrome ac-skin">
+  <div class="container container--wide">
+    <p class="abi-s7note gw-note">Season 7: ricochet was removed from helmets and masks, so the ricochet column is gone. Class V–VI helmets and masks now wear down faster.</p>
+
+    <div class="gw-split">
+    <section class="ac-win ac-surface ac-work">
+      <div class="ac-win__bar"><p class="ac-win__title">Armor</p><span class="ac-win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="ac-work__body">
+    <div class="ar-controls">
+      <input type="search" id="arSearch" class="ar-search" placeholder="Search armor…" autocomplete="off">
+      <div class="ar-filter">
+        <span class="ar-filter__label">Material</span>
+        <select id="arMaterial" class="ar-select">
+          <option value="">All</option>
+                      <option value="aluminum">Aluminum</option>
+                      <option value="aramid">Aramid</option>
+                      <option value="ceramic">Ceramic</option>
+                      <option value="composite">Composite</option>
+                      <option value="polyethylene">Polyethylene</option>
+                      <option value="steel">Steel</option>
+                      <option value="titanium">Titanium</option>
+                  </select>
+      </div>
+      <div class="ar-filter">
+        <span class="ar-filter__label">Armor class</span>
+        <div class="ar-classes" id="arClasses" role="group">
+          <button type="button" class="ar-cbtn is-active" data-class="0">All</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--1" data-class="1">1</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--2" data-class="2">2</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--3" data-class="3">3</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--4" data-class="4">4</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--5" data-class="5">5</button>
+                      <button type="button" class="ar-cbtn ar-cbtn--6" data-class="6">6</button>
+                  </div>
+      </div>
+      <div class="ar-view" id="arView" role="group" aria-label="view">
+        <button type="button" class="ar-view__btn is-active" data-view="table">Table</button>
+        <button type="button" class="ar-view__btn" data-view="cards">Cards</button>
+      </div>
+    </div>
+
+    <div class="ar-slots" id="arSlots" role="group" aria-label="slot filter">
+      <button type="button" class="ar-chip is-active" data-slot="">All <span class="ar-chip__n">70</span></button>
+              <button type="button" class="ar-chip" data-slot="body">Body Armor <span class="ar-chip__n">30</span></button>
+              <button type="button" class="ar-chip" data-slot="helmet">Helmet <span class="ar-chip__n">40</span></button>
+          </div>
+
+    <div class="ar-comparebar" id="arCompareBar" hidden>
+      <span class="ar-comparebar__hint">Tick up to 3 items to compare their stats.</span>
+      <div class="ar-comparebar__actions">
+        <span class="ar-comparebar__count" id="arCompareCount">0 / 3</span>
+        <button type="button" class="ar-btn ar-btn--ghost" id="arCompareClear">Clear</button>
+        <button type="button" class="ar-btn ar-btn--primary" id="arCompareOpen" disabled>Compare</button>
+      </div>
+    </div>
+
+    <!-- ТАБЛИЦА (серверный рендер для SEO) -->
+    <div class="ar-tablewrap" id="arTableWrap">
+      <table class="ar-table" id="arTable">
+        <thead>
+          <tr>
+            <th class="ar-th ar-th--check" title="Comp."><span class="ar-th__ico">⇄</span></th>
+            <th class="ar-th is-sortable is-text" data-key="name">Armor</th>
+            <th class="ar-th is-sortable is-text" data-key="slot">Type</th>
+            <th class="ar-th is-sortable is-num is-sorted-desc" data-key="class" title="Armor class is the protection level from 1 to 6. Ammo penetrates armor when its penetration class is at least the armor class.">Class</th>
+            <th class="ar-th is-sortable is-num" data-key="dur">Durability</th>
+            <th class="ar-th is-sortable is-text" data-key="material">Material</th>
+            <th class="ar-th is-sortable is-num" data-key="weight">Weight</th>
+            <th class="ar-th is-sortable is-num" data-key="ergo">Ergonomics</th>
+            <th class="ar-th is-sortable is-num" data-key="speed">Speed</th>
+            <th class="ar-th is-text" data-key="zones">Coverage</th>
+          </tr>
+        </thead>
+        <tbody id="arBody">
+                    <tr class="ar-row"
+              data-slug="bt201-full-body-armor"
+              data-name="bt201 full body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="6"
+              data-dur="125"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="15" data-ergo="-10"
+              data-speed="-18"
+              data-ric="0" data-riclabel=""
+              data-title="BT201 Full Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="bt201-full-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/bt201-full-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">BT201 Full Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 100%"></span><span class="ar-barval">125</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">15</td>
+            <td class="ar-num">-10</td>
+            <td class="ar-num">-18%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen, Shoulders</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b45-heavy-body-armor"
+              data-name="6b45 heavy body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="6"
+              data-dur="120"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="14" data-ergo="-10"
+              data-speed="-18"
+              data-ric="0" data-riclabel=""
+              data-title="6B45 Heavy Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b45-heavy-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b45-heavy-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B45 Heavy Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 96%"></span><span class="ar-barval">120</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">14</td>
+            <td class="ar-num">-10</td>
+            <td class="ar-num">-18%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen, Shoulders</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="marshal-heavy-body-armor"
+              data-name="marshal heavy body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="6"
+              data-dur="115"
+              data-material="ceramic" data-materiallabel="Ceramic"
+              data-weight="7.8" data-ergo="-7"
+              data-speed="-12"
+              data-ric="0" data-riclabel=""
+              data-title="Marshal Heavy Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="marshal-heavy-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/marshal-heavy-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Marshal Heavy Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 92%"></span><span class="ar-barval">115</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--ceramic">Ceramic</span></td>
+            <td class="ar-num ar-dim">7.8</td>
+            <td class="ar-num">-7</td>
+            <td class="ar-num">-12%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Shoulders</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kn-composite-body-armor"
+              data-name="kn composite body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="6"
+              data-dur="110"
+              data-material="ceramic" data-materiallabel="Ceramic"
+              data-weight="6.9" data-ergo="-3"
+              data-speed="-7"
+              data-ric="0" data-riclabel=""
+              data-title="KN Composite Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kn-composite-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kn-composite-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">KN Composite Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 88%"></span><span class="ar-barval">110</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--ceramic">Ceramic</span></td>
+            <td class="ar-num ar-dim">6.9</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-7%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="bt101-tactical-body-armor"
+              data-name="bt101 tactical body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="6"
+              data-dur="100"
+              data-material="ceramic" data-materiallabel="Ceramic"
+              data-weight="5.5" data-ergo="0"
+              data-speed="-4"
+              data-ric="0" data-riclabel=""
+              data-title="BT101 Tactical Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="bt101-tactical-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/bt101-tactical-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">BT101 Tactical Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 80%"></span><span class="ar-barval">100</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--ceramic">Ceramic</span></td>
+            <td class="ar-num ar-dim">5.5</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind70-tactical-helmet"
+              data-name="ind70 tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="80"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="2.1" data-ergo="-5"
+              data-speed="-10"
+              data-ric="3" data-riclabel="High"
+              data-title="IND70 Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind70-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind70-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND70 Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 64%"></span><span class="ar-barval">80</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">2.1</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-10%</td>
+            <td class="ar-cell ar-zones">Head, Ears, Face</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6bnt-helmet"
+              data-name="6bnt helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="75"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="4.1" data-ergo="-9"
+              data-speed="-4"
+              data-ric="3" data-riclabel="High"
+              data-title="6BNT Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6bnt-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6bnt-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6BNT Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 60%"></span><span class="ar-barval">75</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">4.1</td>
+            <td class="ar-num">-9</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="dod9-blast-helmet"
+              data-name="dod9 blast helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="75"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="3.5" data-ergo="-10"
+              data-speed="-8"
+              data-ric="3" data-riclabel="High"
+              data-title="DOD9 Blast Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="dod9-blast-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/dod9-blast-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">DOD9 Blast Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 60%"></span><span class="ar-barval">75</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">3.5</td>
+            <td class="ar-num">-10</td>
+            <td class="ar-num">-8%</td>
+            <td class="ar-cell ar-zones">Head, Ears, Face</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="rst-special-forces-helmet"
+              data-name="rst special forces helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="75"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="2.6" data-ergo="-10"
+              data-speed="-6"
+              data-ric="3" data-riclabel="High"
+              data-title="RST Special Forces Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="rst-special-forces-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/rst-special-forces-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">RST Special Forces Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 60%"></span><span class="ar-barval">75</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">2.6</td>
+            <td class="ar-num">-10</td>
+            <td class="ar-num">-6%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="hg84-offensive-helmet"
+              data-name="hg84 offensive helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="70"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.7" data-ergo="-3"
+              data-speed="-4"
+              data-ric="1" data-riclabel="Low"
+              data-title="HG84 Offensive Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="hg84-offensive-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/hg84-offensive-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">HG84 Offensive Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 56%"></span><span class="ar-barval">70</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.7</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="as200-heavy-tactical-helmet"
+              data-name="as200 heavy tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="65"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="1.6" data-ergo="0"
+              data-speed="-7"
+              data-ric="2" data-riclabel="Medium"
+              data-title="AS200 Heavy Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="as200-heavy-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/as200-heavy-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">AS200 Heavy Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 52%"></span><span class="ar-barval">65</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">1.6</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-7%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh65-military-helmet"
+              data-name="sh65 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="65"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="3.7" data-ergo="-7"
+              data-speed="0"
+              data-ric="3" data-riclabel="High"
+              data-title="SH65 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh65-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh65-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH65 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 52%"></span><span class="ar-barval">65</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">3.7</td>
+            <td class="ar-num">-7</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind50-heavy-tactical-helmet"
+              data-name="ind50 heavy tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="6"
+              data-dur="60"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.3" data-ergo="-1"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="IND50 Heavy Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind50-heavy-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind50-heavy-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND50 Heavy Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--6">6</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 48%"></span><span class="ar-barval">60</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.3</td>
+            <td class="ar-num">-1</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="bt6-heavy-body-armor"
+              data-name="bt6 heavy body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="90"
+              data-material="titanium" data-materiallabel="Titanium"
+              data-weight="8.6" data-ergo="-4"
+              data-speed="-6"
+              data-ric="0" data-riclabel=""
+              data-title="BT6 Heavy Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="bt6-heavy-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/bt6-heavy-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">BT6 Heavy Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 72%"></span><span class="ar-barval">90</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--titanium">Titanium</span></td>
+            <td class="ar-num ar-dim">8.6</td>
+            <td class="ar-num">-4</td>
+            <td class="ar-num">-6%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="imtv-samurai-full-protection-body-armor"
+              data-name="imtv samurai full protection body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="90"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="11" data-ergo="-8"
+              data-speed="-14"
+              data-ric="0" data-riclabel=""
+              data-title="IMTV Samurai Full Protection Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="imtv-samurai-full-protection-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/imtv-samurai-full-protection-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IMTV Samurai Full Protection Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 72%"></span><span class="ar-barval">90</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">11</td>
+            <td class="ar-num">-8</td>
+            <td class="ar-num">-14%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen, Shoulders</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="defender-m4-heavy-body-armor"
+              data-name="defender m4 heavy body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="80"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="11.8" data-ergo="-5"
+              data-speed="-11"
+              data-ric="0" data-riclabel=""
+              data-title="Defender M4 Heavy Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="defender-m4-heavy-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/defender-m4-heavy-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Defender M4 Heavy Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 64%"></span><span class="ar-barval">80</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">11.8</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-11%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="defender-m4-heavy-armor-officer-skin"
+              data-name="defender m4 heavy armor (officer skin)"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="80"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="11.8" data-ergo="-5"
+              data-speed="-10"
+              data-ric="0" data-riclabel=""
+              data-title="Defender M4 Heavy Armor (Officer Skin)">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="defender-m4-heavy-armor-officer-skin"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/defender-m4-heavy-armor-officer-skin.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Defender M4 Heavy Armor (Officer Skin)</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 64%"></span><span class="ar-barval">80</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">11.8</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-10%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="imtv-samurai-assault-body-armor"
+              data-name="imtv samurai assault body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="80"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="10" data-ergo="-7"
+              data-speed="-10"
+              data-ric="0" data-riclabel=""
+              data-title="IMTV Samurai Assault Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="imtv-samurai-assault-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/imtv-samurai-assault-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IMTV Samurai Assault Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 64%"></span><span class="ar-barval">80</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">10</td>
+            <td class="ar-num">-7</td>
+            <td class="ar-num">-10%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Shoulders</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="926-composite-body-armor"
+              data-name="926 composite body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="70"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="6.2" data-ergo="-3"
+              data-speed="-4"
+              data-ric="0" data-riclabel=""
+              data-title="926 Composite Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="926-composite-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/926-composite-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">926 Composite Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 56%"></span><span class="ar-barval">70</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">6.2</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="h-lc-tactical-body-armor"
+              data-name="h-lc tactical body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="70"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="5.9" data-ergo="-1"
+              data-speed="-5"
+              data-ric="0" data-riclabel=""
+              data-title="H-LC Tactical Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="h-lc-tactical-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/h-lc-tactical-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">H-LC Tactical Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 56%"></span><span class="ar-barval">70</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">5.9</td>
+            <td class="ar-num">-1</td>
+            <td class="ar-num">-5%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="imtv-samurai-standard-body-armor"
+              data-name="imtv samurai standard body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="5"
+              data-dur="70"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="9.6" data-ergo="-3"
+              data-speed="-9"
+              data-ric="0" data-riclabel=""
+              data-title="IMTV Samurai Standard Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="imtv-samurai-standard-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/imtv-samurai-standard-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IMTV Samurai Standard Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 56%"></span><span class="ar-barval">70</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">9.6</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-9%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh-matzka-2-helmet"
+              data-name="sh matzka 2 helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="65"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="3.9" data-ergo="-10"
+              data-speed="-4"
+              data-ric="3" data-riclabel="High"
+              data-title="SH Matzka 2 Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh-matzka-2-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh-matzka-2-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH Matzka 2 Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 52%"></span><span class="ar-barval">65</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">3.9</td>
+            <td class="ar-num">-10</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh50-military-helmet"
+              data-name="sh50 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="60"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="3.2" data-ergo="-7"
+              data-speed="-4"
+              data-ric="3" data-riclabel="High"
+              data-title="SH50 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh50-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh50-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH50 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 48%"></span><span class="ar-barval">60</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">3.2</td>
+            <td class="ar-num">-7</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="an95-heavy-blast-helmet"
+              data-name="an95 heavy blast helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="55"
+              data-material="titanium" data-materiallabel="Titanium"
+              data-weight="3.1" data-ergo="-5"
+              data-speed="-5"
+              data-ric="2" data-riclabel="Medium"
+              data-title="AN95 Heavy Blast Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="an95-heavy-blast-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/an95-heavy-blast-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">AN95 Heavy Blast Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 44%"></span><span class="ar-barval">55</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--titanium">Titanium</span></td>
+            <td class="ar-num ar-dim">3.1</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-5%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="rsp-heavy-tactical-helmet"
+              data-name="rsp heavy tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="55"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.5" data-ergo="-2"
+              data-speed="-4"
+              data-ric="1" data-riclabel="Low"
+              data-title="RSP Heavy Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="rsp-heavy-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/rsp-heavy-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">RSP Heavy Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 44%"></span><span class="ar-barval">55</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.5</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="fa-assault-tactical-helmet"
+              data-name="fa assault tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="50"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.1" data-ergo="-2"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="FA Assault Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="fa-assault-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/fa-assault-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">FA Assault Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.1</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh60-military-helmet"
+              data-name="sh60 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="50"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="3.2" data-ergo="-9"
+              data-speed="-3"
+              data-ric="2" data-riclabel="Medium"
+              data-title="SH60 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh60-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh60-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH60 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">3.2</td>
+            <td class="ar-num">-9</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="03-heavy-tactical-helmet"
+              data-name="03 heavy tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="5"
+              data-dur="45"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.1" data-ergo="0"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="03 Heavy Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="03-heavy-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/03-heavy-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">03 Heavy Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--5">5</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 36%"></span><span class="ar-barval">45</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.1</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b23-body-armor"
+              data-name="6b23 body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="4"
+              data-dur="70"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="11.2" data-ergo="-6"
+              data-speed="-9"
+              data-ric="0" data-riclabel=""
+              data-title="6B23 Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b23-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b23-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B23 Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 56%"></span><span class="ar-barval">70</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">11.2</td>
+            <td class="ar-num">-6</td>
+            <td class="ar-num">-9%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b13-body-armor"
+              data-name="6b13 body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="4"
+              data-dur="65"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="7" data-ergo="-5"
+              data-speed="-5"
+              data-ric="0" data-riclabel=""
+              data-title="6B13 Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b13-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b13-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B13 Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 52%"></span><span class="ar-barval">65</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">7</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-5%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind401-body-armor"
+              data-name="ind401 body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="4"
+              data-dur="55"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="6.8" data-ergo="-2"
+              data-speed="-4"
+              data-ric="0" data-riclabel=""
+              data-title="IND401 Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind401-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind401-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND401 Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 44%"></span><span class="ar-barval">55</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">6.8</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sek-fortress-body-armor"
+              data-name="sek fortress body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="4"
+              data-dur="50"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="5.6" data-ergo="0"
+              data-speed="-3"
+              data-ric="0" data-riclabel=""
+              data-title="SEK Fortress Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sek-fortress-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sek-fortress-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SEK Fortress Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">5.6</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="spartan-b-body-armor"
+              data-name="spartan b body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="4"
+              data-dur="50"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="5.4" data-ergo="-2"
+              data-speed="-4"
+              data-ric="0" data-riclabel=""
+              data-title="Spartan B Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="spartan-b-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/spartan-b-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Spartan B Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">5.4</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="56k-helicopter-helmet"
+              data-name="56k helicopter helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="50"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="2.2" data-ergo="-5"
+              data-speed="-6"
+              data-ric="1" data-riclabel="Low"
+              data-title="56K Helicopter Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="56k-helicopter-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/56k-helicopter-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">56K Helicopter Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">2.2</td>
+            <td class="ar-num">-5</td>
+            <td class="ar-num">-6%</td>
+            <td class="ar-cell ar-zones">Head, Ears, Face</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh40-military-helmet"
+              data-name="sh40 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="50"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="3.6" data-ergo="-4"
+              data-speed="-3"
+              data-ric="3" data-riclabel="High"
+              data-title="SH40 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh40-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh40-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH40 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">3.6</td>
+            <td class="ar-num">-4</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kss2-tactical-helmet"
+              data-name="kss2 tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="45"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.4" data-ergo="0"
+              data-speed="-3"
+              data-ric="1" data-riclabel="Low"
+              data-title="KSS2 Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kss2-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kss2-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">KSS2 Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 36%"></span><span class="ar-barval">45</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.4</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh18-military-helmet"
+              data-name="sh18 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="45"
+              data-material="titanium" data-materiallabel="Titanium"
+              data-weight="2.9" data-ergo="-2"
+              data-speed="-4"
+              data-ric="3" data-riclabel="High"
+              data-title="SH18 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh18-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh18-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH18 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 36%"></span><span class="ar-barval">45</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--titanium">Titanium</span></td>
+            <td class="ar-num ar-dim">2.9</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind200-helmet"
+              data-name="ind200 helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="40"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2.2" data-ergo="0"
+              data-speed="-1"
+              data-ric="1" data-riclabel="Low"
+              data-title="IND200 Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind200-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind200-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND200 Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 32%"></span><span class="ar-barval">40</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2.2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kss-tactical-helmet"
+              data-name="kss tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="40"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="1.9" data-ergo="0"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="KSS Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kss-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kss-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">KSS Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 32%"></span><span class="ar-barval">40</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">1.9</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind-tactical-helmet"
+              data-name="ind tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="35"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2" data-ergo="0"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="IND Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="ind-tactical-helmet-snow"
+              data-name="ind tactical helmet (snow)"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="35"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="2" data-ergo="0"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="IND Tactical Helmet (Snow)">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="ind-tactical-helmet-snow"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/ind-tactical-helmet-snow.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">IND Tactical Helmet (Snow)</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="f80-tactical-helmet"
+              data-name="f80 tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="4"
+              data-dur="35"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="2" data-ergo="0"
+              data-speed="-1"
+              data-ric="3" data-riclabel="High"
+              data-title="F80 Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="f80-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/f80-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">F80 Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--4">4</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="h-lc-lightweight-body-armor"
+              data-name="h-lc lightweight body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="55"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="4.5" data-ergo="0"
+              data-speed="-3"
+              data-ric="0" data-riclabel=""
+              data-title="H-LC Lightweight Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="h-lc-lightweight-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/h-lc-lightweight-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">H-LC Lightweight Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 44%"></span><span class="ar-barval">55</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">4.5</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="pca350-body-armor"
+              data-name="pca350 body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="50"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="6.5" data-ergo="-2"
+              data-speed="-3"
+              data-ric="0" data-riclabel=""
+              data-title="PCA350 Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="pca350-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/pca350-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">PCA350 Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">6.5</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kn-assault-body-armor"
+              data-name="kn assault body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="50"
+              data-material="titanium" data-materiallabel="Titanium"
+              data-weight="5" data-ergo="-3"
+              data-speed="-6"
+              data-ric="0" data-riclabel=""
+              data-title="KN Assault Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kn-assault-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kn-assault-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">KN Assault Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 40%"></span><span class="ar-barval">50</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--titanium">Titanium</span></td>
+            <td class="ar-num ar-dim">5</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-6%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="standard-swat-armor"
+              data-name="standard swat armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="45"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="4.6" data-ergo="-1"
+              data-speed="-3"
+              data-ric="0" data-riclabel=""
+              data-title="Standard SWAT Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="standard-swat-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/standard-swat-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Standard SWAT Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 36%"></span><span class="ar-barval">45</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">4.6</td>
+            <td class="ar-num">-1</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kn-regulation-body-armor"
+              data-name="kn regulation body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="35"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="4" data-ergo="-1"
+              data-speed="-1"
+              data-ric="0" data-riclabel=""
+              data-title="KN Regulation Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kn-regulation-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kn-regulation-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">KN Regulation Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">4</td>
+            <td class="ar-num">-1</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="h-tac-swat-body-armor"
+              data-name="h-tac swat body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="3"
+              data-dur="35"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="4.1" data-ergo="0"
+              data-speed="-2"
+              data-ric="0" data-riclabel=""
+              data-title="H-Tac SWAT Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="h-tac-swat-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/h-tac-swat-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">H-Tac SWAT Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">4.1</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-2%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b5-helmet"
+              data-name="6b5 helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="35"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="1.3" data-ergo="0"
+              data-speed="-4"
+              data-ric="2" data-riclabel="Medium"
+              data-title="6B5 Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b5-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b5-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B5 Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 28%"></span><span class="ar-barval">35</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">1.3</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-4%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b4-helmet"
+              data-name="6b4 helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="30"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="2.2" data-ergo="-2"
+              data-speed="-3"
+              data-ric="2" data-riclabel="Medium"
+              data-title="6B4 Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b4-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b4-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B4 Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 24%"></span><span class="ar-barval">30</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">2.2</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="6b4-helmet-squad-camo"
+              data-name="6b4 helmet squad camo"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="30"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="2.2" data-ergo="-2"
+              data-speed="-3"
+              data-ric="2" data-riclabel="Medium"
+              data-title="6B4 Helmet Squad Camo">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="6b4-helmet-squad-camo"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/6b4-helmet-squad-camo.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">6B4 Helmet Squad Camo</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 24%"></span><span class="ar-barval">30</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">2.2</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-3%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="sh12-military-helmet"
+              data-name="sh12 military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="30"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="3.4" data-ergo="-6"
+              data-speed="-2"
+              data-ric="3" data-riclabel="High"
+              data-title="SH12 Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="sh12-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/sh12-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">SH12 Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 24%"></span><span class="ar-barval">30</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">3.4</td>
+            <td class="ar-num">-6</td>
+            <td class="ar-num">-2%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="pas2-helmet"
+              data-name="pas2 helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="28"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="2.8" data-ergo="0"
+              data-speed="-1"
+              data-ric="2" data-riclabel="Medium"
+              data-title="PAS2 Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="pas2-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/pas2-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">PAS2 Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 22%"></span><span class="ar-barval">28</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">2.8</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="f70-tactical-helmet"
+              data-name="f70 tactical helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="3"
+              data-dur="25"
+              data-material="composite" data-materiallabel="Composite"
+              data-weight="1.4" data-ergo="0"
+              data-speed="-1"
+              data-ric="1" data-riclabel="Low"
+              data-title="F70 Tactical Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="f70-tactical-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/f70-tactical-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">F70 Tactical Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--3">3</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--composite">Composite</span></td>
+            <td class="ar-num ar-dim">1.4</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="220-body-armor"
+              data-name="220 body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="2"
+              data-dur="30"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="4.4" data-ergo="0"
+              data-speed="-1"
+              data-ric="0" data-riclabel=""
+              data-title="220 Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="220-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/220-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">220 Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 24%"></span><span class="ar-barval">30</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">4.4</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="retro-infantry-bulletproof-vest"
+              data-name="retro infantry bulletproof vest"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="2"
+              data-dur="30"
+              data-material="aluminum" data-materiallabel="Aluminum"
+              data-weight="3" data-ergo="-2"
+              data-speed="-1"
+              data-ric="0" data-riclabel=""
+              data-title="Retro Infantry Bulletproof Vest">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="retro-infantry-bulletproof-vest"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/retro-infantry-bulletproof-vest.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Retro Infantry Bulletproof Vest</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 24%"></span><span class="ar-barval">30</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aluminum">Aluminum</span></td>
+            <td class="ar-num ar-dim">3</td>
+            <td class="ar-num">-2</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="security-body-armor"
+              data-name="security body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="2"
+              data-dur="25"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="3.8" data-ergo="0"
+              data-speed="-1"
+              data-ric="0" data-riclabel=""
+              data-title="Security Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="security-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/security-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Security Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">3.8</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="retro-steel-helmet"
+              data-name="retro steel helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="25"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="2.6" data-ergo="0"
+              data-speed="0"
+              data-ric="3" data-riclabel="High"
+              data-title="Retro Steel Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="retro-steel-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/retro-steel-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Retro Steel Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">2.6</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="pas-standard-helmet"
+              data-name="pas standard helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="25"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="3.2" data-ergo="-3"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="PAS Standard Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="pas-standard-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/pas-standard-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">PAS Standard Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">3.2</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="security-riot-helmet"
+              data-name="security riot helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="22"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="1.2" data-ergo="0"
+              data-speed="0"
+              data-ric="2" data-riclabel="Medium"
+              data-title="Security Riot Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="security-riot-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/security-riot-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Security Riot Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 18%"></span><span class="ar-barval">22</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">1.2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="aviator-helmet"
+              data-name="aviator helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="20"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="1.2" data-ergo="0"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="Aviator Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="aviator-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/aviator-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Aviator Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 16%"></span><span class="ar-barval">20</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">1.2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="retro-military-helmet"
+              data-name="retro military helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="20"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="2.6" data-ergo="0"
+              data-speed="0"
+              data-ric="3" data-riclabel="High"
+              data-title="Retro Military Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="retro-military-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/retro-military-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Retro Military Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 16%"></span><span class="ar-barval">20</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">2.6</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="security-helmet"
+              data-name="security helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="2"
+              data-dur="20"
+              data-material="polyethylene" data-materiallabel="Polyethylene"
+              data-weight="1.1" data-ergo="0"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="Security Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="security-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/security-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Security Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--2">2</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 16%"></span><span class="ar-barval">20</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--polyethylene">Polyethylene</span></td>
+            <td class="ar-num ar-dim">1.1</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="old-security-body-armor"
+              data-name="old security body armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="1"
+              data-dur="25"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="3.7" data-ergo="0"
+              data-speed="0"
+              data-ric="0" data-riclabel=""
+              data-title="Old Security Body Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="old-security-body-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/old-security-body-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Old Security Body Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">3.7</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Chest</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="retro-sapper-bulletproof-chest-armor"
+              data-name="retro sapper bulletproof chest armor"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="1"
+              data-dur="25"
+              data-material="steel" data-materiallabel="Steel"
+              data-weight="6" data-ergo="-3"
+              data-speed="-1"
+              data-ric="0" data-riclabel=""
+              data-title="Retro Sapper Bulletproof Chest Armor">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="retro-sapper-bulletproof-chest-armor"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/retro-sapper-bulletproof-chest-armor.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Retro Sapper Bulletproof Chest Armor</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 20%"></span><span class="ar-barval">25</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--steel">Steel</span></td>
+            <td class="ar-num ar-dim">6</td>
+            <td class="ar-num">-3</td>
+            <td class="ar-num">-1%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen, Lower abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="retro-bulletproof-vest"
+              data-name="retro bulletproof vest"
+              data-slot="body" data-slotlabel="Body Armor"
+              data-class="1"
+              data-dur="20"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="3.5" data-ergo="0"
+              data-speed="0"
+              data-ric="0" data-riclabel=""
+              data-title="Retro Bulletproof Vest">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="retro-bulletproof-vest"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/retro-bulletproof-vest.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Retro Bulletproof Vest</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--body">Body Armor</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 16%"></span><span class="ar-barval">20</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">3.5</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Chest, Upper abdomen</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="tanker-protective-cap"
+              data-name="tanker protective cap"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="1"
+              data-dur="20"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="1.3" data-ergo="0"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="Tanker Protective Cap">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="tanker-protective-cap"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/tanker-protective-cap.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Tanker Protective Cap</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 16%"></span><span class="ar-barval">20</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">1.3</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="lightweight-safety-helmet"
+              data-name="lightweight safety helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="1"
+              data-dur="15"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="1" data-ergo="0"
+              data-speed="0"
+              data-ric="3" data-riclabel="High"
+              data-title="Lightweight Safety Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="lightweight-safety-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/lightweight-safety-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Lightweight Safety Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 12%"></span><span class="ar-barval">15</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">1</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="motorcycle-helmet"
+              data-name="motorcycle helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="1"
+              data-dur="15"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="1.2" data-ergo="0"
+              data-speed="0"
+              data-ric="2" data-riclabel="Medium"
+              data-title="Motorcycle Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="motorcycle-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/motorcycle-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Motorcycle Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 12%"></span><span class="ar-barval">15</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">1.2</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head, Ears</td>
+          </tr>
+                    <tr class="ar-row"
+              data-slug="kelsey-fire-helmet"
+              data-name="kelsey fire helmet"
+              data-slot="helmet" data-slotlabel="Helmet"
+              data-class="1"
+              data-dur="10"
+              data-material="aramid" data-materiallabel="Aramid"
+              data-weight="1" data-ergo="0"
+              data-speed="0"
+              data-ric="1" data-riclabel="Low"
+              data-title="Kelsey Fire Helmet">
+            <td class="ar-td--check">
+              <label class="ar-check"><input type="checkbox" class="ar-check__in" data-slug="kelsey-fire-helmet"><span class="ar-check__box"></span></label>
+            </td>
+            <td class="ar-name">
+              <img class="ar-ico" src="/games/arena-breakout-infinite/armor/img/kelsey-fire-helmet.webp" width="46" height="46" alt="" loading="lazy" decoding="async">
+              <span class="ar-name__t">Kelsey Fire Helmet</span>
+            </td>
+            <td class="ar-cell"><span class="ar-slot ar-slot--helmet">Helmet</span></td>
+            <td class="ar-num"><span class="ar-class ar-class--1">1</span></td>
+            <td class="ar-num ar-barcell"><span class="ar-bar ar-bar--dur" style="width: 8%"></span><span class="ar-barval">10</span></td>
+            <td class="ar-cell"><span class="ar-mat ar-mat--aramid">Aramid</span></td>
+            <td class="ar-num ar-dim">1</td>
+            <td class="ar-num">0</td>
+            <td class="ar-num">0%</td>
+            <td class="ar-cell ar-zones">Head</td>
+          </tr>
+                  </tbody>
+      </table>
+    </div>
+
+    <!-- КАРТОЧКИ (строятся из JSON на клиенте) -->
+    <div class="ar-cards" id="arCards" hidden></div>
+
+    <p class="ar-empty" id="arEmpty" hidden>Nothing found</p>
+      </div>
+    </section>
+
+    <section class="abi-ins"><span class="tool-block__eyebrow">What the numbers show</span><h2 class="abi-h2">What the armor database shows</h2><p class="abi-ins__lead">Every observation is computed from this database and updates along with it.</p><div class="abi-ins__grid"><div class="abi-ins__card"><span class="abi-ins__n">1.8</span><span class="abi-ins__u">times</span><p class="abi-ins__t">That is how much longer aramid lasts than steel at the very same durability number: the material decides what share of damage turns into wear. 25 durability on aramid works like 84; on steel the same figure works like 46.</p></div><div class="abi-ins__card"><span class="abi-ins__n">13</span><span class="abi-ins__u">of 70 items</span><p class="abi-ins__t">Carry class 6 protection — the highest in the game. The lightest of them: AS200 Heavy Tactical Helmet, just 1.6 kg.</p></div><div class="abi-ins__card"><span class="abi-ins__n">8</span><span class="abi-ins__u">class 5 vests</span><p class="abi-ins__t">The speed penalty inside a single class runs from 4% to 14% — a spread of more than 3.5 times. The protection class tells you nothing about what you pay for it in mobility.</p></div><div class="abi-ins__card"><span class="abi-ins__n">9</span><span class="abi-ins__u">of 30 vests</span><p class="abi-ins__t">Cover the lower abdomen. The rest leave that zone open — a hit there ignores your armor entirely.</p></div><div class="abi-ins__card"><span class="abi-ins__n">17</span><span class="abi-ins__u">items</span><p class="abi-ins__t">Composite is the most common material in the database. Behind it come aramid (15) and steel (13). Check the material before the class: it decides how fast the armor wears through.</p></div></div></section>    </div>
+
+    <div class="tool-info">
+      <div class="tool-about reveal">
+        <span class="tool-block__eyebrow">About this page</span>
+        <h2>Arena Breakout: Infinite Armor</h2>
+        <p>The full body-armor and helmet database: armor class, durability, material, weight and mobility penalties for every item. Armor class ties directly to ammo — filter by class and material, sort by any stat and compare armor side by side.</p>
+      </div>
+      <div class="tool-faq">
+        <span class="tool-block__eyebrow">Questions &amp; answers</span>
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+                      <details class="faq-item">
+              <summary><span>What matters more — armor class or durability?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p>Armor class decides which ammo the armor can stop at all: a round penetrates armor when its penetration class is at least the armor class. Durability decides how many hits the armor absorbs before it stops protecting. Pick the class for the ammo you expect to face, then weigh durability and weight.</p>
+            </details>
+                      <details class="faq-item">
+              <summary><span>What does the armor material affect?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p>Material governs how fast armor loses durability and how much repairs cost. Ceramic and composite resist penetration better but are pricier to repair; steel is cheap and tough but heavy and hurts mobility more; aramid and polyethylene are light but weaker against armor-piercing ammo.</p>
+            </details>
+                      <details class="faq-item">
+              <summary><span>What is the best armor in Arena Breakout: Infinite?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p>Top raids run class 6 armor — BT201, 6B45, Marshal Heavy, KN Composite: they stop almost any round but are heavy and cut ergonomics. For mobility, light class 5 vests (BT6, H-LC Tactical, 926 Composite) are popular. A solid budget pick is class 4: 6B13, IND401, Spartan B.</p>
+            </details>
+                      <details class="faq-item">
+              <summary><span>Will the data be updated?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <p>Yes, the stats are checked against the game and updated after balance patches.</p>
+            </details>
+                  </div>
+      </div>
+
+      <div class="tool-about">
+        <span class="tool-block__eyebrow">See also</span>
+        <h2>More to explore</h2>
+        <div class="tool-links__row">
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/ammo/vs-armor/">Armor Penetration</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/builder/">Loadout builder</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/tier/armor/">Armor tier list</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/ammo/">Ammo</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/weapons/">Weapons</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/">Arena Breakout: Infinite</a>
+          <a class="tool-link" href="/en/games/arena-breakout-infinite/maps/">Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Модалка сравнения -->
+<div class="ar-modal" id="arModal" hidden>
+  <div class="ar-modal__backdrop" id="arModalBackdrop"></div>
+  <div class="ar-modal__panel" role="dialog" aria-modal="true" aria-labelledby="arModalTitle">
+    <div class="ar-modal__head">
+      <h2 class="ar-modal__title" id="arModalTitle">Armor comparison</h2>
+      <button type="button" class="ar-modal__close" id="arModalClose" aria-label="close">✕</button>
+    </div>
+    <div class="ar-modal__body" id="arModalBody"></div>
+  </div>
+</div>
+
+<script id="arData" type="application/json">{"armor":[{"slug":"bt201-full-body-armor","name":"BT201 Full Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/bt201-full-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":6,"dur":125,"material":"aluminum","materialLabel":"Aluminum","ergo":-10,"weight":15,"speed":-18,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen, Shoulders"},{"slug":"6b45-heavy-body-armor","name":"6B45 Heavy Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b45-heavy-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":6,"dur":120,"material":"steel","materialLabel":"Steel","ergo":-10,"weight":14,"speed":-18,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen, Shoulders"},{"slug":"marshal-heavy-body-armor","name":"Marshal Heavy Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/marshal-heavy-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":6,"dur":115,"material":"ceramic","materialLabel":"Ceramic","ergo":-7,"weight":7.7999999999999998,"speed":-12,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Shoulders"},{"slug":"kn-composite-body-armor","name":"KN Composite Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/kn-composite-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":6,"dur":110,"material":"ceramic","materialLabel":"Ceramic","ergo":-3,"weight":6.9000000000000004,"speed":-7,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"bt101-tactical-body-armor","name":"BT101 Tactical Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/bt101-tactical-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":6,"dur":100,"material":"ceramic","materialLabel":"Ceramic","ergo":0,"weight":5.5,"speed":-4,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"ind70-tactical-helmet","name":"IND70 Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind70-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":80,"material":"polyethylene","materialLabel":"Polyethylene","ergo":-5,"weight":2.1000000000000001,"speed":-10,"ric":"high","ricLabel":"High","zones":"Head, Ears, Face"},{"slug":"6bnt-helmet","name":"6BNT Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/6bnt-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":75,"material":"steel","materialLabel":"Steel","ergo":-9,"weight":4.0999999999999996,"speed":-4,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"dod9-blast-helmet","name":"DOD9 Blast Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/dod9-blast-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":75,"material":"composite","materialLabel":"Composite","ergo":-10,"weight":3.5,"speed":-8,"ric":"high","ricLabel":"High","zones":"Head, Ears, Face"},{"slug":"rst-special-forces-helmet","name":"RST Special Forces Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/rst-special-forces-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":75,"material":"aluminum","materialLabel":"Aluminum","ergo":-10,"weight":2.6000000000000001,"speed":-6,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"hg84-offensive-helmet","name":"HG84 Offensive Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/hg84-offensive-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":70,"material":"composite","materialLabel":"Composite","ergo":-3,"weight":2.7000000000000002,"speed":-4,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"as200-heavy-tactical-helmet","name":"AS200 Heavy Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/as200-heavy-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":65,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":1.6000000000000001,"speed":-7,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"sh65-military-helmet","name":"SH65 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh65-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":65,"material":"composite","materialLabel":"Composite","ergo":-7,"weight":3.7000000000000002,"speed":0,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"ind50-heavy-tactical-helmet","name":"IND50 Heavy Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind50-heavy-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":6,"dur":60,"material":"composite","materialLabel":"Composite","ergo":-1,"weight":2.2999999999999998,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"bt6-heavy-body-armor","name":"BT6 Heavy Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/bt6-heavy-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":90,"material":"titanium","materialLabel":"Titanium","ergo":-4,"weight":8.5999999999999996,"speed":-6,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"imtv-samurai-full-protection-body-armor","name":"IMTV Samurai Full Protection Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/imtv-samurai-full-protection-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":90,"material":"aluminum","materialLabel":"Aluminum","ergo":-8,"weight":11,"speed":-14,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen, Shoulders"},{"slug":"defender-m4-heavy-body-armor","name":"Defender M4 Heavy Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/defender-m4-heavy-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":80,"material":"steel","materialLabel":"Steel","ergo":-5,"weight":11.800000000000001,"speed":-11,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"defender-m4-heavy-armor-officer-skin","name":"Defender M4 Heavy Armor (Officer Skin)","img":"\/games\/arena-breakout-infinite\/armor\/img\/defender-m4-heavy-armor-officer-skin.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":80,"material":"steel","materialLabel":"Steel","ergo":-5,"weight":11.800000000000001,"speed":-10,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"imtv-samurai-assault-body-armor","name":"IMTV Samurai Assault Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/imtv-samurai-assault-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":80,"material":"aluminum","materialLabel":"Aluminum","ergo":-7,"weight":10,"speed":-10,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Shoulders"},{"slug":"926-composite-body-armor","name":"926 Composite Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/926-composite-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":70,"material":"composite","materialLabel":"Composite","ergo":-3,"weight":6.2000000000000002,"speed":-4,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"h-lc-tactical-body-armor","name":"H-LC Tactical Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/h-lc-tactical-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":70,"material":"composite","materialLabel":"Composite","ergo":-1,"weight":5.9000000000000004,"speed":-5,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"imtv-samurai-standard-body-armor","name":"IMTV Samurai Standard Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/imtv-samurai-standard-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":5,"dur":70,"material":"aluminum","materialLabel":"Aluminum","ergo":-3,"weight":9.5999999999999996,"speed":-9,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"sh-matzka-2-helmet","name":"SH Matzka 2 Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh-matzka-2-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":65,"material":"steel","materialLabel":"Steel","ergo":-10,"weight":3.8999999999999999,"speed":-4,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"sh50-military-helmet","name":"SH50 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh50-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":60,"material":"steel","materialLabel":"Steel","ergo":-7,"weight":3.2000000000000002,"speed":-4,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"an95-heavy-blast-helmet","name":"AN95 Heavy Blast Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/an95-heavy-blast-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":55,"material":"titanium","materialLabel":"Titanium","ergo":-5,"weight":3.1000000000000001,"speed":-5,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"rsp-heavy-tactical-helmet","name":"RSP Heavy Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/rsp-heavy-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":55,"material":"composite","materialLabel":"Composite","ergo":-2,"weight":2.5,"speed":-4,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"fa-assault-tactical-helmet","name":"FA Assault Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/fa-assault-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":50,"material":"composite","materialLabel":"Composite","ergo":-2,"weight":2.1000000000000001,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"sh60-military-helmet","name":"SH60 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh60-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":50,"material":"composite","materialLabel":"Composite","ergo":-9,"weight":3.2000000000000002,"speed":-3,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"03-heavy-tactical-helmet","name":"03 Heavy Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/03-heavy-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":5,"dur":45,"material":"composite","materialLabel":"Composite","ergo":0,"weight":2.1000000000000001,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"6b23-body-armor","name":"6B23 Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b23-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":4,"dur":70,"material":"steel","materialLabel":"Steel","ergo":-6,"weight":11.199999999999999,"speed":-9,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"6b13-body-armor","name":"6B13 Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b13-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":4,"dur":65,"material":"composite","materialLabel":"Composite","ergo":-5,"weight":7,"speed":-5,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"ind401-body-armor","name":"IND401 Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind401-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":4,"dur":55,"material":"aluminum","materialLabel":"Aluminum","ergo":-2,"weight":6.7999999999999998,"speed":-4,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"sek-fortress-body-armor","name":"SEK Fortress Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/sek-fortress-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":4,"dur":50,"material":"aluminum","materialLabel":"Aluminum","ergo":0,"weight":5.5999999999999996,"speed":-3,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"spartan-b-body-armor","name":"Spartan B Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/spartan-b-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":4,"dur":50,"material":"aramid","materialLabel":"Aramid","ergo":-2,"weight":5.4000000000000004,"speed":-4,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"56k-helicopter-helmet","name":"56K Helicopter Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/56k-helicopter-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":50,"material":"aramid","materialLabel":"Aramid","ergo":-5,"weight":2.2000000000000002,"speed":-6,"ric":"low","ricLabel":"Low","zones":"Head, Ears, Face"},{"slug":"sh40-military-helmet","name":"SH40 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh40-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":50,"material":"steel","materialLabel":"Steel","ergo":-4,"weight":3.6000000000000001,"speed":-3,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"kss2-tactical-helmet","name":"KSS2 Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/kss2-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":45,"material":"composite","materialLabel":"Composite","ergo":0,"weight":2.3999999999999999,"speed":-3,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"sh18-military-helmet","name":"SH18 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh18-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":45,"material":"titanium","materialLabel":"Titanium","ergo":-2,"weight":2.8999999999999999,"speed":-4,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"ind200-helmet","name":"IND200 Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind200-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":40,"material":"composite","materialLabel":"Composite","ergo":0,"weight":2.2000000000000002,"speed":-1,"ric":"low","ricLabel":"Low","zones":"Head"},{"slug":"kss-tactical-helmet","name":"KSS Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/kss-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":40,"material":"aluminum","materialLabel":"Aluminum","ergo":0,"weight":1.8999999999999999,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"ind-tactical-helmet","name":"IND Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":35,"material":"composite","materialLabel":"Composite","ergo":0,"weight":2,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"ind-tactical-helmet-snow","name":"IND Tactical Helmet (Snow)","img":"\/games\/arena-breakout-infinite\/armor\/img\/ind-tactical-helmet-snow.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":35,"material":"composite","materialLabel":"Composite","ergo":0,"weight":2,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head"},{"slug":"f80-tactical-helmet","name":"F80 Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/f80-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":4,"dur":35,"material":"aluminum","materialLabel":"Aluminum","ergo":0,"weight":2,"speed":-1,"ric":"high","ricLabel":"High","zones":"Head"},{"slug":"h-lc-lightweight-body-armor","name":"H-LC Lightweight Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/h-lc-lightweight-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":55,"material":"composite","materialLabel":"Composite","ergo":0,"weight":4.5,"speed":-3,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"pca350-body-armor","name":"PCA350 Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/pca350-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":50,"material":"aluminum","materialLabel":"Aluminum","ergo":-2,"weight":6.5,"speed":-3,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"kn-assault-body-armor","name":"KN Assault Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/kn-assault-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":50,"material":"titanium","materialLabel":"Titanium","ergo":-3,"weight":5,"speed":-6,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"standard-swat-armor","name":"Standard SWAT Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/standard-swat-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":45,"material":"aramid","materialLabel":"Aramid","ergo":-1,"weight":4.5999999999999996,"speed":-3,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"kn-regulation-body-armor","name":"KN Regulation Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/kn-regulation-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":35,"material":"aramid","materialLabel":"Aramid","ergo":-1,"weight":4,"speed":-1,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"h-tac-swat-body-armor","name":"H-Tac SWAT Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/h-tac-swat-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":3,"dur":35,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":4.0999999999999996,"speed":-2,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"6b5-helmet","name":"6B5 Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b5-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":35,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":1.3,"speed":-4,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"6b4-helmet","name":"6B4 Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b4-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":30,"material":"aramid","materialLabel":"Aramid","ergo":-2,"weight":2.2000000000000002,"speed":-3,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"6b4-helmet-squad-camo","name":"6B4 Helmet Squad Camo","img":"\/games\/arena-breakout-infinite\/armor\/img\/6b4-helmet-squad-camo.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":30,"material":"aramid","materialLabel":"Aramid","ergo":-2,"weight":2.2000000000000002,"speed":-3,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"sh12-military-helmet","name":"SH12 Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/sh12-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":30,"material":"steel","materialLabel":"Steel","ergo":-6,"weight":3.3999999999999999,"speed":-2,"ric":"high","ricLabel":"High","zones":"Head, Ears"},{"slug":"pas2-helmet","name":"PAS2 Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/pas2-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":28,"material":"steel","materialLabel":"Steel","ergo":0,"weight":2.7999999999999998,"speed":-1,"ric":"medium","ricLabel":"Medium","zones":"Head"},{"slug":"f70-tactical-helmet","name":"F70 Tactical Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/f70-tactical-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":3,"dur":25,"material":"composite","materialLabel":"Composite","ergo":0,"weight":1.3999999999999999,"speed":-1,"ric":"low","ricLabel":"Low","zones":"Head"},{"slug":"220-body-armor","name":"220 Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/220-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":2,"dur":30,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":4.4000000000000004,"speed":-1,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"retro-infantry-bulletproof-vest","name":"Retro Infantry Bulletproof Vest","img":"\/games\/arena-breakout-infinite\/armor\/img\/retro-infantry-bulletproof-vest.webp","slot":"body","slotLabel":"Body Armor","class":2,"dur":30,"material":"aluminum","materialLabel":"Aluminum","ergo":-2,"weight":3,"speed":-1,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"security-body-armor","name":"Security Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/security-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":2,"dur":25,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":3.7999999999999998,"speed":-1,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"retro-steel-helmet","name":"Retro Steel Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/retro-steel-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":25,"material":"steel","materialLabel":"Steel","ergo":0,"weight":2.6000000000000001,"speed":0,"ric":"high","ricLabel":"High","zones":"Head"},{"slug":"pas-standard-helmet","name":"PAS Standard Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/pas-standard-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":25,"material":"aramid","materialLabel":"Aramid","ergo":-3,"weight":3.2000000000000002,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"security-riot-helmet","name":"Security Riot Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/security-riot-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":22,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":1.2,"speed":0,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"aviator-helmet","name":"Aviator Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/aviator-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":20,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":1.2,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"retro-military-helmet","name":"Retro Military Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/retro-military-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":20,"material":"steel","materialLabel":"Steel","ergo":0,"weight":2.6000000000000001,"speed":0,"ric":"high","ricLabel":"High","zones":"Head"},{"slug":"security-helmet","name":"Security Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/security-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":2,"dur":20,"material":"polyethylene","materialLabel":"Polyethylene","ergo":0,"weight":1.1000000000000001,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head"},{"slug":"old-security-body-armor","name":"Old Security Body Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/old-security-body-armor.webp","slot":"body","slotLabel":"Body Armor","class":1,"dur":25,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":3.7000000000000002,"speed":0,"ric":"","ricLabel":"—","zones":"Chest"},{"slug":"retro-sapper-bulletproof-chest-armor","name":"Retro Sapper Bulletproof Chest Armor","img":"\/games\/arena-breakout-infinite\/armor\/img\/retro-sapper-bulletproof-chest-armor.webp","slot":"body","slotLabel":"Body Armor","class":1,"dur":25,"material":"steel","materialLabel":"Steel","ergo":-3,"weight":6,"speed":-1,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen, Lower abdomen"},{"slug":"retro-bulletproof-vest","name":"Retro Bulletproof Vest","img":"\/games\/arena-breakout-infinite\/armor\/img\/retro-bulletproof-vest.webp","slot":"body","slotLabel":"Body Armor","class":1,"dur":20,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":3.5,"speed":0,"ric":"","ricLabel":"—","zones":"Chest, Upper abdomen"},{"slug":"tanker-protective-cap","name":"Tanker Protective Cap","img":"\/games\/arena-breakout-infinite\/armor\/img\/tanker-protective-cap.webp","slot":"helmet","slotLabel":"Helmet","class":1,"dur":20,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":1.3,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head, Ears"},{"slug":"lightweight-safety-helmet","name":"Lightweight Safety Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/lightweight-safety-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":1,"dur":15,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":1,"speed":0,"ric":"high","ricLabel":"High","zones":"Head"},{"slug":"motorcycle-helmet","name":"Motorcycle Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/motorcycle-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":1,"dur":15,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":1.2,"speed":0,"ric":"medium","ricLabel":"Medium","zones":"Head, Ears"},{"slug":"kelsey-fire-helmet","name":"Kelsey Fire Helmet","img":"\/games\/arena-breakout-infinite\/armor\/img\/kelsey-fire-helmet.webp","slot":"helmet","slotLabel":"Helmet","class":1,"dur":10,"material":"aramid","materialLabel":"Aramid","ergo":0,"weight":1,"speed":0,"ric":"low","ricLabel":"Low","zones":"Head"}],"labels":{"class":"Class","dur":"Durability","material":"Material","weight":"Weight","ergo":"Ergonomics","speed":"Speed","ric":"Ricochet","zones":"Coverage","slot":"Type"},"maxes":{"dur":125,"weight":15}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Arena Breakout: Infinite Armor","description":"Complete Arena Breakout: Infinite armor database: armor class, durability, material, weight, ergonomics and speed penalties, protected zones for all 70 body armors and helmets. Sort, search, filter by class and material, compare armor.","url":"https://qrts.ru/en/games/arena-breakout-infinite/armor/","inLanguage":"en","dateModified":"2026-07-19","variableMeasured":["armor class","durability","material","weight","ergonomics penalty","movement speed penalty","protected zones"],"about":{"@type":"VideoGame","name":"Arena Breakout: Infinite"},"creator":{"@id":"https://qrts.ru/#org"},"publisher":{"@id":"https://qrts.ru/#org"},"license":"https://qrts.ru/en/legal/terms-of-use/","isAccessibleForFree":true,"includedInDataCatalog":{"@type":"DataCatalog","name":"QRTS","url":"https://qrts.ru/en/games/arena-breakout-infinite/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","numberOfItems":70,"itemListElement":[{"@type":"ListItem","position":1,"name":"BT201 Full Body Armor"},{"@type":"ListItem","position":2,"name":"6B45 Heavy Body Armor"},{"@type":"ListItem","position":3,"name":"Marshal Heavy Body Armor"},{"@type":"ListItem","position":4,"name":"KN Composite Body Armor"},{"@type":"ListItem","position":5,"name":"BT101 Tactical Body Armor"},{"@type":"ListItem","position":6,"name":"IND70 Tactical Helmet"},{"@type":"ListItem","position":7,"name":"6BNT Helmet"},{"@type":"ListItem","position":8,"name":"DOD9 Blast Helmet"},{"@type":"ListItem","position":9,"name":"RST Special Forces Helmet"},{"@type":"ListItem","position":10,"name":"HG84 Offensive Helmet"},{"@type":"ListItem","position":11,"name":"AS200 Heavy Tactical Helmet"},{"@type":"ListItem","position":12,"name":"SH65 Military Helmet"},{"@type":"ListItem","position":13,"name":"IND50 Heavy Tactical Helmet"},{"@type":"ListItem","position":14,"name":"BT6 Heavy Body Armor"},{"@type":"ListItem","position":15,"name":"IMTV Samurai Full Protection Body Armor"},{"@type":"ListItem","position":16,"name":"Defender M4 Heavy Body Armor"},{"@type":"ListItem","position":17,"name":"Defender M4 Heavy Armor (Officer Skin)"},{"@type":"ListItem","position":18,"name":"IMTV Samurai Assault Body Armor"},{"@type":"ListItem","position":19,"name":"926 Composite Body Armor"},{"@type":"ListItem","position":20,"name":"H-LC Tactical Body Armor"},{"@type":"ListItem","position":21,"name":"IMTV Samurai Standard Body Armor"},{"@type":"ListItem","position":22,"name":"SH Matzka 2 Helmet"},{"@type":"ListItem","position":23,"name":"SH50 Military Helmet"},{"@type":"ListItem","position":24,"name":"AN95 Heavy Blast Helmet"},{"@type":"ListItem","position":25,"name":"RSP Heavy Tactical Helmet"},{"@type":"ListItem","position":26,"name":"FA Assault Tactical Helmet"},{"@type":"ListItem","position":27,"name":"SH60 Military Helmet"},{"@type":"ListItem","position":28,"name":"03 Heavy Tactical Helmet"},{"@type":"ListItem","position":29,"name":"6B23 Body Armor"},{"@type":"ListItem","position":30,"name":"6B13 Body Armor"},{"@type":"ListItem","position":31,"name":"IND401 Body Armor"},{"@type":"ListItem","position":32,"name":"SEK Fortress Body Armor"},{"@type":"ListItem","position":33,"name":"Spartan B Body Armor"},{"@type":"ListItem","position":34,"name":"56K Helicopter Helmet"},{"@type":"ListItem","position":35,"name":"SH40 Military Helmet"},{"@type":"ListItem","position":36,"name":"KSS2 Tactical Helmet"},{"@type":"ListItem","position":37,"name":"SH18 Military Helmet"},{"@type":"ListItem","position":38,"name":"IND200 Helmet"},{"@type":"ListItem","position":39,"name":"KSS Tactical Helmet"},{"@type":"ListItem","position":40,"name":"IND Tactical Helmet"},{"@type":"ListItem","position":41,"name":"IND Tactical Helmet (Snow)"},{"@type":"ListItem","position":42,"name":"F80 Tactical Helmet"},{"@type":"ListItem","position":43,"name":"H-LC Lightweight Body Armor"},{"@type":"ListItem","position":44,"name":"PCA350 Body Armor"},{"@type":"ListItem","position":45,"name":"KN Assault Body Armor"},{"@type":"ListItem","position":46,"name":"Standard SWAT Armor"},{"@type":"ListItem","position":47,"name":"KN Regulation Body Armor"},{"@type":"ListItem","position":48,"name":"H-Tac SWAT Body Armor"},{"@type":"ListItem","position":49,"name":"6B5 Helmet"},{"@type":"ListItem","position":50,"name":"6B4 Helmet"},{"@type":"ListItem","position":51,"name":"6B4 Helmet Squad Camo"},{"@type":"ListItem","position":52,"name":"SH12 Military Helmet"},{"@type":"ListItem","position":53,"name":"PAS2 Helmet"},{"@type":"ListItem","position":54,"name":"F70 Tactical Helmet"},{"@type":"ListItem","position":55,"name":"220 Body Armor"},{"@type":"ListItem","position":56,"name":"Retro Infantry Bulletproof Vest"},{"@type":"ListItem","position":57,"name":"Security Body Armor"},{"@type":"ListItem","position":58,"name":"Retro Steel Helmet"},{"@type":"ListItem","position":59,"name":"PAS Standard Helmet"},{"@type":"ListItem","position":60,"name":"Security Riot Helmet"},{"@type":"ListItem","position":61,"name":"Aviator Helmet"},{"@type":"ListItem","position":62,"name":"Retro Military Helmet"},{"@type":"ListItem","position":63,"name":"Security Helmet"},{"@type":"ListItem","position":64,"name":"Old Security Body Armor"},{"@type":"ListItem","position":65,"name":"Retro Sapper Bulletproof Chest Armor"},{"@type":"ListItem","position":66,"name":"Retro Bulletproof Vest"},{"@type":"ListItem","position":67,"name":"Tanker Protective Cap"},{"@type":"ListItem","position":68,"name":"Lightweight Safety Helmet"},{"@type":"ListItem","position":69,"name":"Motorcycle Helmet"},{"@type":"ListItem","position":70,"name":"Kelsey Fire Helmet"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://qrts.ru/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://qrts.ru/en/games/"},{"@type":"ListItem","position":3,"name":"Arena Breakout: Infinite","item":"https://qrts.ru/en/games/arena-breakout-infinite/"},{"@type":"ListItem","position":4,"name":"Armor","item":"https://qrts.ru/en/games/arena-breakout-infinite/armor/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What matters more — armor class or durability?","acceptedAnswer":{"@type":"Answer","text":"Armor class decides which ammo the armor can stop at all: a round penetrates armor when its penetration class is at least the armor class. Durability decides how many hits the armor absorbs before it stops protecting. Pick the class for the ammo you expect to face, then weigh durability and weight."}},{"@type":"Question","name":"What does the armor material affect?","acceptedAnswer":{"@type":"Answer","text":"Material governs how fast armor loses durability and how much repairs cost. Ceramic and composite resist penetration better but are pricier to repair; steel is cheap and tough but heavy and hurts mobility more; aramid and polyethylene are light but weaker against armor-piercing ammo."}},{"@type":"Question","name":"What is the best armor in Arena Breakout: Infinite?","acceptedAnswer":{"@type":"Answer","text":"Top raids run class 6 armor — BT201, 6B45, Marshal Heavy, KN Composite: they stop almost any round but are heavy and cut ergonomics. For mobility, light class 5 vests (BT6, H-LC Tactical, 926 Composite) are popular. A solid budget pick is class 4: 6B13, IND401, Spartan B."}},{"@type":"Question","name":"Will the data be updated?","acceptedAnswer":{"@type":"Answer","text":"Yes, the stats are checked against the game and updated after balance patches."}}]}</script>
+<script src="/games/arena-breakout-infinite/armor/armor.js?v=1789578072" defer></script>
+</div></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="brand" href="/en/">
+        <img class="brand__logo" src="/assets/img/logo-56.png" alt="" width="28" height="28">
+        <span class="brand__wordmark">QRTS</span>
+      </a>
+      <p>A set of fast, beautiful online tools.</p>
+    </div>
+
+    <div class="site-footer__grid">
+      <div class="site-footer__col site-footer__tools">
+        <h4>Tools</h4>
+        <div class="footer-cats">
+          <ul class="footer-cats__col">
+            <li><a href="/en/tools/?cat=id">Identifiers</a></li>
+            <li><a href="/en/tools/?cat=qr">QR codes</a></li>
+            <li><a href="/en/tools/?cat=dev">For developers</a></li>
+          </ul>
+          <ul class="footer-cats__col">
+            <li><a href="/en/tools/?cat=text">Text</a></li>
+            <li><a href="/en/tools/?cat=security">Security</a></li>
+            <li><a href="/en/tools/?cat=names">Names</a></li>
+          </ul>
+        </div>
+        <a class="footer-cats__all" href="/en/tools/">Browse all tools</a>
+      </div>
+
+      <div class="site-footer__col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/en/legal/privacy-policy/">Privacy</a></li>
+          <li><a href="/en/legal/cookie-policy/">Cookies</a></li>
+          <li><button type="button" class="site-footer__linkbtn" data-consent-open>Cookie settings</button></li>
+          <li><a href="/en/legal/terms-of-use/">Terms of Use</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h4>Project</h4>
+        <ul>
+          <li><a href="/en/">About QRTS</a></li>
+          <li><a href="/en/calc/">Calculators</a></li>
+          <li><a href="/en/rankings/">Rankings</a></li>
+          <li><a href="/en/crypto/">Crypto Overview</a></li>
+          <li><a href="/en/games/">Games</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__meta">
+      <a class="site-footer__tg" href="https://t.me/QRTS_RU" rel="noopener" target="_blank">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3a1 1 0 0 0-1.37-1.1L2.66 10.27a1 1 0 0 0 .07 1.88l4.37 1.43 1.69 5.4a1 1 0 0 0 1.63.43l2.46-2.3 4.53 3.33a1 1 0 0 0 1.57-.6L21.94 4.3ZM9.7 13.9l7.53-6.73-6.05 7.92-.32 2.62-1.16-3.81Z"/></svg>
+        <span>We are on Telegram</span>
+      </a>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>© 2026 QRTS. All rights reserved.</span>
+      <span>Built for speed and simplicity.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite"
+     aria-label="Cookies">
+  <div class="cookie-banner__text">
+    We use cookies to keep the site convenient and to improve it. Learn more in our <a href="/en/legal/cookie-policy/">Cookie Policy</a>.
+  </div>
+  <div class="cookie-banner__actions">
+    <button class="btn btn--ghost cookie-banner__opt" type="button" data-consent="necessary">Necessary only</button>
+    <button class="btn btn--primary" type="button" data-consent="all">Got it</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/assets/js/main.js?v=1793559044" defer></script>
+<script src="/assets/js/cookie-banner.js?v=1792419449" defer></script>
+<script src="/assets/js/select.js?v=1793131515" defer></script>
+<script src="/assets/js/metrika.js?v=1792178276" defer></script>
+<script src="/assets/js/presence.js?v=1793559044" defer data-pres="g" data-px="1796529786.f955e968b5888b0d0567c0a2"></script><script src="/assets/js/stats.js?v=1792419449" defer data-stp="1796529786.f955e968b5888b0d0567c0a2"></script></body>
+</html>

@@ -1,0 +1,335 @@
+{
+  "SGCharacterDeathComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "DeathInfo.bIsDead",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "DeathInfo.bForceDied",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "DeathInfo.Timestamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 6,
+      "name": "DeathInfo.DeathCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 7,
+      "name": "DeathInfo.DeathLocation",
+      "kind": "vector_raw"
+    },
+    {
+      "handle": 8,
+      "name": "DeathInfo.DeathRotation",
+      "kind": "rotator"
+    },
+    {
+      "handle": 9,
+      "name": "DeathInfo.DamageCauser",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 10,
+      "name": "DeathInfo.DamageCauserType",
+      "kind": "enum",
+      "bits": 5,
+      "enum": "ESGDamageCauserType",
+      "values": {
+        "0": "ESGDamageCauserType_None",
+        "1": "ESGDamageCauserType_GunWeapon",
+        "2": "ESGDamageCauserType_MeleeWeapon",
+        "3": "ESGDamageCauserType_ThrowingWeapon",
+        "4": "ESGDamageCauserType_ThrowingWeaponBurn",
+        "5": "ESGDamageCauserType_OtherWeapon",
+        "6": "ESGDamageCauserType_Trap",
+        "7": "ESGDamageCauserType_Bleed",
+        "8": "ESGDamageCauserType_Burn",
+        "9": "ESGDamageCauserType_LackInFood",
+        "10": "ESGDamageCauserType_LackInMoisture",
+        "11": "ESGDamageCauserType_BoneBreakRun",
+        "12": "ESGDamageCauserType_Poison",
+        "13": "ESGDamageCauserType_TripMine",
+        "14": "ESGDamageCauserType_Vehicle",
+        "15": "ESGDamageCauserType_SignalValue",
+        "16": "ESGDamageCauserType_RocketWreckage",
+        "17": "ESGDamageCauserType_BloodStone",
+        "18": "ESGDamageCauserType_TearGas",
+        "19": "ESGDamageCauserType_BodyBurn",
+        "20": "ESGDamageCauserType_ZombieAttack",
+        "21": "ESGDamageCauserType_SceneDestructible",
+        "22": "ESGDamageCauserType_Corrode",
+        "23": "ESGDamageCauserType_MAX"
+      }
+    },
+    {
+      "handle": 11,
+      "name": "DeathInfo.DeathBodyPart",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ECharacterEnduranceType",
+      "values": {
+        "0": "Head",
+        "1": "Chest",
+        "2": "Stomach",
+        "3": "LeftArm",
+        "4": "RightArm",
+        "5": "LeftLeg",
+        "6": "RightLeg",
+        "7": "Max",
+        "8": "Max_Space"
+      }
+    },
+    {
+      "handle": 12,
+      "name": "DeathInfo.Momentum",
+      "kind": "vector_raw"
+    },
+    {
+      "handle": 13,
+      "name": "DeathInfo.bPenetrateArmor",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 14,
+      "name": "DeathInfo.DeathAnimationState",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "EAnimStance",
+      "values": {
+        "0": "Stand",
+        "1": "Crouch",
+        "2": "Prone",
+        "3": "DBNO",
+        "4": "Max"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "DeathInfo.HitGroup",
+      "kind": "enum",
+      "bits": 5,
+      "enum": "EHitGroupType",
+      "values": {
+        "0": "HitGroupType_None",
+        "1": "HitGroupType_Head",
+        "2": "HitGroupType_Neck",
+        "3": "HitGroupType_LeftShoulder",
+        "4": "HitGroupType_RightShoulder",
+        "5": "HitGroupType_ChestFront",
+        "6": "HitGroupType_ChestBack",
+        "7": "HitGroupType_WaistFront",
+        "8": "HitGroupType_WaistBack",
+        "9": "HitGroupType_Hip",
+        "10": "HitGroupType_LeftLeg",
+        "11": "HitGroupType_LeftLegLower",
+        "12": "HitGroupType_LeftFoot",
+        "13": "HitGroupType_RightLeg",
+        "14": "HitGroupType_RightLegLower",
+        "15": "HitGroupType_RightFoot",
+        "16": "HitGroupType_LeftArm",
+        "17": "HitGroupType_LeftForeArm",
+        "18": "HitGroupType_LeftHand",
+        "19": "HitGroupType_RightArm",
+        "20": "HitGroupType_RightForeArm",
+        "21": "HitGroupType_RightHand",
+        "22": "HitGroupType_MAX"
+      }
+    },
+    {
+      "handle": 16,
+      "name": "DeathInfo.DeathAnimation",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 17,
+      "name": "DeathInfo.HitArmorId",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 18,
+      "name": "DeathInfo.HitArmorDurability",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 19,
+      "name": "CachedDeadNationalFlagIso",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 20,
+      "name": "bNotSpawnDeathBox",
+      "kind": "BoolProperty"
+    }
+  ],
+  "SGInventory": [
+    {
+      "handle": 1,
+      "name": "bReplicateMovement",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bHidden",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bTearOff",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bCanBeDamaged",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RemoteRole",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "ReplicatedMovement_ACE",
+      "kind": "movement"
+    },
+    {
+      "handle": 7,
+      "name": "AttachmentReplication.AttachParent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AttachmentReplication.LocationOffset",
+      "kind": "vector100"
+    },
+    {
+      "handle": 9,
+      "name": "AttachmentReplication.RelativeScale3D",
+      "kind": "vector100"
+    },
+    {
+      "handle": 10,
+      "name": "AttachmentReplication.RotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 11,
+      "name": "AttachmentReplication.AttachSocket",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 12,
+      "name": "AttachmentReplication.AttachComponent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 13,
+      "name": "Owner",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 14,
+      "name": "Role",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "Instigator",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "bIsInRebornSafty",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 17,
+      "name": "bIsReceivedAsGift",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 18,
+      "name": "RuntimeId",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 19,
+      "name": "bIsPaint",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 20,
+      "name": "PaintTextureId",
+      "kind": "IntProperty"
+    }
+  ],
+  "SGCharacterArmorManagerComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "ArmorList",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 4,
+      "name": "ProtectiveArmorList",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    }
+  ]
+}

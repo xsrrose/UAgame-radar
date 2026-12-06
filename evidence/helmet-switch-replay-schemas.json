@@ -1,0 +1,50 @@
+{
+  "SGInventoryHelmetSwitchComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "TacticalInvStateInfos",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.TacticTag.TagName",
+          "kind": "NameProperty"
+        },
+        {
+          "name": "value.bShouldEnableSwitch",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.bSwitchStateOn",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.bTacticalInvsActive",
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    {
+      "handle": 4,
+      "name": "CurrentEnabledHeadwearType",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ESGMainHeadwearType",
+      "values": {
+        "0": "None",
+        "1": "ThermalImager",
+        "2": "FaceShield",
+        "3": "ESGMainHeadwearType_MAX"
+      }
+    }
+  ]
+}

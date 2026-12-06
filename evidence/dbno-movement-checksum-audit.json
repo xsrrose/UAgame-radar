@@ -1,0 +1,47 @@
+{
+  "class": "SGCharacterMovementDBNOComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x6F864A2C",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterMovementDBNOComponent",
+          "field": "bIsDBNOMove",
+          "cpp_type": "bool"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0x6F864A2C",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterMovementDBNOComponent",
+          "field": "bIsDBNOMove",
+          "cpp_type": "bool"
+        }
+      ]
+    }
+  ]
+}

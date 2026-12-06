@@ -1,0 +1,77 @@
+{
+  "class": "SGWeaponZoomComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x65194613",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ErgonomicsBase",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ZoomingType",
+          "cpp_type": "ESGZoomType"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "AimScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ScopeMagnification",
+          "cpp_type": "float"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0x65194613",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ErgonomicsBase",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ZoomingType",
+          "cpp_type": "ESGZoomType"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "AimScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponZoomComponent",
+          "field": "ScopeMagnification",
+          "cpp_type": "float"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+[
+  {
+    "class": "SGCharacterTeamComponent",
+    "checksum": "0xB5ACA90B",
+    "fields": {
+      "Team": "ASGTeamInfo*"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 34,
+        "nonempty": 32,
+        "rep_layout": 32
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 39,
+        "nonempty": 37,
+        "rep_layout": 37
+      }
+    }
+  },
+  {
+    "class": "SGCharacterAITeamComponent",
+    "checksum": "0xB5ACA90B",
+    "fields": {},
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 34,
+        "nonempty": 32,
+        "rep_layout": 32
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 39,
+        "nonempty": 37,
+        "rep_layout": 37
+      }
+    }
+  },
+  {
+    "class": "SGCharacterWeaponManagerComponent",
+    "error": "'WeakObjectProperty'"
+  },
+  {
+    "class": "SGCharacterAIWeaponManagerComponent",
+    "error": "'WeakObjectProperty'"
+  },
+  {
+    "class": "SGCharacterEnduranceComponent",
+    "checksum": "0x836FCF27",
+    "fields": {
+      "CurrentHealthCondition": "ECharacterHealthConditionType"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111782,
+            null
+          ]
+        ],
+        "blocks": 32,
+        "nonempty": 0,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111782,
+            null
+          ]
+        ],
+        "blocks": 37,
+        "nonempty": 0,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGActorEnduranceComponent",
+    "checksum": "0xAEAB497F",
+    "fields": {
+      "CurrentEndurance": "float"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGActorHealthAttributeSet",
+    "checksum": "0x5BADB2E2",
+    "fields": {
+      "Health": "float",
+      "HealthMax": "float"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGCharacter",
+    "checksum": "0x523BAA5E",
+    "fields": {
+      "PlayerViewInfo": "uint32",
+      "PlayerViewPitch": "float",
+      "PlayerViewYaw": "float",
+      "PlayerTurnInfo": "ETurnInfo",
+      "CachedCharacterType": "ECharacterType",
+      "gid": "uint64",
+      "FactionType": "EFactionType",
+      "CharacterSex": "ECharacterSex",
+      "LastPossessedController": "AController*",
+      "RepVaultInfo": "FReplicationVaultInfo",
+      "bInPerkShield": "bool",
+      "CurrentViewingInventory": "ASGInventory*",
+      "bEnterSmoke": "bool",
+      "ProxyCharacterCounter": "int64",
+      "bReadyToPlay": "bool",
+      "bIsPresentingGift": "bool",
+      "bTickingOnDeath": "bool",
+      "Acceleration": "FVector_NetQuantize",
+      "PredictStopLocation_ACE": "FVector_NetQuantize",
+      "ViewPointOffset": "FVector",
+      "DesiredFOV": "float",
+      "HeadLocation": "FVector",
+      "CameraLocation": "FVector",
+      "Health": "float",
+      "GameDuration": "float",
+      "CurrentTotalValue": "int32",
+      "BodyBounds": "FBodyBounds",
+      "CharacterFastRepProxy": "ASGCharacterFastRepProxy*",
+      "CharacterProxy": "ASGCharacterProxy*",
+      "bBlendCameraBoneWhenEnableDualFov": "bool",
+      "RandomSeed": "uint32"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGAICharacter",
+    "checksum": "0xB00AA68D",
+    "fields": {
+      "RankData": "FAIRankData",
+      "AIID": "int64",
+      "AITeamIndex": "int32",
+      "MasterPlayerGID": "uint64",
+      "AIUID": "int64",
+      "AILevel": "int32",
+      "bActive": "bool",
+      "bAIReady": "bool",
+      "AIName": "FString",
+      "DirectorName": "FString",
+      "AIAvatarUrl": "FString",
+      "AISpawnTag": "FString",
+      "AIProfileInfo": "FPMCAIProfileInfo"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGCharacterTakeCoverComponent",
+    "checksum": "0x191CCFEF",
+    "fields": {
+      "bIsTakingCover": "bool",
+      "bLeanLeft": "bool",
+      "bWantLeanLeft": "bool",
+      "CoverHeightValue": "float",
+      "TakeCoverType": "ESGCoverType",
+      "CoverHeight": "ESGCoverHeight",
+      "CharacterCoverAimingState": "ESGCharacterCoverAimingState",
+      "CharacterCoverState": "ESGCharacterCoverState",
+      "CharacterAimFireTargetLocation": "FVector",
+      "CharacterOriginLocation": "FVector"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGCharacterWeaponAttachComponent",
+    "checksum": "0xCAAAEE3E",
+    "fields": {},
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            108309,
+            null
+          ],
+          [
+            111783,
+            null
+          ],
+          [
+            111788,
+            null
+          ],
+          [
+            115162,
+            null
+          ],
+          [
+            115255,
+            null
+          ],
+          [
+            115258,
+            null
+          ],
+          [
+            115265,
+            null
+          ],
+          [
+            115312,
+            null
+          ],
+          [
+            115330,
+            null
+          ],
+          [
+            115331,
+            null
+          ],
+          [
+            115341,
+            null
+          ],
+          [
+            115345,
+            null
+          ],
+          [
+            115908,
+            null
+          ],
+          [
+            18104,
+            null
+          ],
+          [
+            98241,
+            null
+          ],
+          [
+            98245,
+            null
+          ],
+          [
+            98445,
+            null
+          ],
+          [
+            null,
+            "UAPCUIMode"
+          ]
+        ],
+        "blocks": 332,
+        "nonempty": 7,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            108309,
+            null
+          ],
+          [
+            111783,
+            null
+          ],
+          [
+            111788,
+            null
+          ],
+          [
+            115162,
+            null
+          ],
+          [
+            115255,
+            null
+          ],
+          [
+            115258,
+            null
+          ],
+          [
+            115265,
+            null
+          ],
+          [
+            115312,
+            null
+          ],
+          [
+            115331,
+            null
+          ],
+          [
+            115341,
+            null
+          ],
+          [
+            115345,
+            null
+          ],
+          [
+            115908,
+            null
+          ],
+          [
+            18104,
+            null
+          ],
+          [
+            98241,
+            null
+          ],
+          [
+            98245,
+            null
+          ],
+          [
+            98445,
+            null
+          ],
+          [
+            null,
+            "UAPCUIMode"
+          ]
+        ],
+        "blocks": 374,
+        "nonempty": 11,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGPlayerState3PRelevancyComponent",
+    "checksum": "0xAFFA5ADE",
+    "fields": {
+      "CharSyncRepInfos_Move": "TArray<struct FSGCharSyncRepInfo_Move>",
+      "CharSyncRepInfos_Team": "TArray<struct FSGCharSyncRepInfo_Team>",
+      "CharSyncRepInfos_Pose": "TArray<struct FSGCharSyncRepInfo_Pose>",
+      "CharSyncRepInfos_Behavior": "TArray<struct FSGCharSyncRepInfo_Behavior>",
+      "CharSyncRepInfos_FireInfos": "TArray<struct FSGCharSyncRepInfo_FireInfos>",
+      "CharSyncRepInfos_Weapon": "TArray<struct FSGCharSyncRepInfo_Weapon>",
+      "CharSyncRepInfos_WeaponTactic": "TArray<struct FSGCharSyncRepInfo_WeaponTactic>",
+      "CharSyncRepInfos_Status": "TArray<struct FSGCharSyncRepInfo_Status>",
+      "CharSyncRepInfos_Net": "TArray<struct FSGCharSyncRepInfo_Net>",
+      "CharSyncRepInfos_Debug": "TArray<struct FSGCharSyncRepInfo_DEBUG>"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGCharacterLeanWallComponent",
+    "checksum": "0xA97A56B3",
+    "fields": {
+      "bBlockByWall_Left": "bool",
+      "bBlockByWall_Right": "bool",
+      "WeaponLeanAimTypeRepInfo": "FLeanAimTypeRepInfo",
+      "LeanRate": "float"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111808,
+            null
+          ],
+          [
+            115313,
+            null
+          ]
+        ],
+        "blocks": 35,
+        "nonempty": 4,
+        "rep_layout": 4
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111808,
+            null
+          ],
+          [
+            115313,
+            null
+          ]
+        ],
+        "blocks": 40,
+        "nonempty": 3,
+        "rep_layout": 3
+      }
+    }
+  },
+  {
+    "class": "SGCharacterAILeanWallComponent",
+    "checksum": "0xA97A56B3",
+    "fields": {},
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111808,
+            null
+          ],
+          [
+            115313,
+            null
+          ]
+        ],
+        "blocks": 35,
+        "nonempty": 4,
+        "rep_layout": 4
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111808,
+            null
+          ],
+          [
+            115313,
+            null
+          ]
+        ],
+        "blocks": 40,
+        "nonempty": 3,
+        "rep_layout": 3
+      }
+    }
+  },
+  {
+    "class": "SGCharacterAITakeCoverComponent",
+    "checksum": "0x4DD467F1",
+    "fields": {
+      "bAITakeCover": "bool"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGCharacterHealthAttributeSet",
+    "checksum": "0x5850C888",
+    "fields": {
+      "DBNOHealth": "float",
+      "DBNOHealthMax": "float",
+      "DBNOHealthScaleAdder": "float",
+      "DBNOHealthAdder": "float"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            113013,
+            null
+          ],
+          [
+            114567,
+            null
+          ]
+        ]
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            113013,
+            null
+          ],
+          [
+            114567,
+            null
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "class": "SGCharacterMovementProneComponent",
+    "checksum": "0xE3246999",
+    "fields": {
+      "SmoothProneRotationOffset": "FRotator",
+      "bIsProne": "bool"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111792,
+            null
+          ]
+        ],
+        "blocks": 32,
+        "nonempty": 0,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111792,
+            null
+          ]
+        ],
+        "blocks": 37,
+        "nonempty": 0,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGZombieHealthAttributeSet",
+    "checksum": "0x47F4F9A1",
+    "fields": {
+      "ZombieHealth": "FGameplayAttributeData",
+      "ZombieHealthMax": "FGameplayAttributeData",
+      "AttackPower": "FGameplayAttributeData",
+      "AttackArmorDamage": "FGameplayAttributeData",
+      "HeadDamageScale": "FGameplayAttributeData",
+      "ChestDamageScale": "FGameplayAttributeData",
+      "StomachDamageScale": "FGameplayAttributeData",
+      "LeftArmDamageScale": "FGameplayAttributeData",
+      "RightArmDamageScale": "FGameplayAttributeData",
+      "LeftLegDamageScale": "FGameplayAttributeData",
+      "RightLegDamageScale": "FGameplayAttributeData",
+      "MeleeWeaponDamageScale": "FGameplayAttributeData",
+      "LMGGunDamageScale": "FGameplayAttributeData",
+      "SMGGunDamageScale": "FGameplayAttributeData",
+      "DMRGunDamageScale": "FGameplayAttributeData",
+      "PistolGunDamageScale": "FGameplayAttributeData",
+      "SniperRifleGunDamageScale": "FGameplayAttributeData",
+      "AssualtRifleGunDamageScale": "FGameplayAttributeData",
+      "AssualtCarbineGunDamageScale": "FGameplayAttributeData",
+      "ShotgunGunDamageScale": "FGameplayAttributeData",
+      "MissileGunDamageScale": "FGameplayAttributeData",
+      "GrenadeDamageScale": "FGameplayAttributeData"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGZombieCharacter",
+    "error": "'WeakObjectProperty'"
+  },
+  {
+    "class": "SGPlayerStartTeamComponent",
+    "checksum": "0xCAAAEE3E",
+    "fields": {},
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            108309,
+            null
+          ],
+          [
+            111783,
+            null
+          ],
+          [
+            111788,
+            null
+          ],
+          [
+            115162,
+            null
+          ],
+          [
+            115255,
+            null
+          ],
+          [
+            115258,
+            null
+          ],
+          [
+            115265,
+            null
+          ],
+          [
+            115312,
+            null
+          ],
+          [
+            115330,
+            null
+          ],
+          [
+            115331,
+            null
+          ],
+          [
+            115341,
+            null
+          ],
+          [
+            115345,
+            null
+          ],
+          [
+            115908,
+            null
+          ],
+          [
+            18104,
+            null
+          ],
+          [
+            98241,
+            null
+          ],
+          [
+            98245,
+            null
+          ],
+          [
+            98445,
+            null
+          ],
+          [
+            null,
+            "UAPCUIMode"
+          ]
+        ],
+        "blocks": 332,
+        "nonempty": 7,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            108309,
+            null
+          ],
+          [
+            111783,
+            null
+          ],
+          [
+            111788,
+            null
+          ],
+          [
+            115162,
+            null
+          ],
+          [
+            115255,
+            null
+          ],
+          [
+            115258,
+            null
+          ],
+          [
+            115265,
+            null
+          ],
+          [
+            115312,
+            null
+          ],
+          [
+            115331,
+            null
+          ],
+          [
+            115341,
+            null
+          ],
+          [
+            115345,
+            null
+          ],
+          [
+            115908,
+            null
+          ],
+          [
+            18104,
+            null
+          ],
+          [
+            98241,
+            null
+          ],
+          [
+            98245,
+            null
+          ],
+          [
+            98445,
+            null
+          ],
+          [
+            null,
+            "UAPCUIMode"
+          ]
+        ],
+        "blocks": 374,
+        "nonempty": 11,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGPlayerStateTeamComponent",
+    "checksum": "0xB5ACA90B",
+    "fields": {
+      "Team": "ASGTeamInfo*"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 34,
+        "nonempty": 32,
+        "rep_layout": 32
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            111810,
+            null
+          ],
+          [
+            115381,
+            null
+          ]
+        ],
+        "blocks": 39,
+        "nonempty": 37,
+        "rep_layout": 37
+      }
+    }
+  },
+  {
+    "class": "SGInventoryContainerBaseComponent",
+    "checksum": "0xA4B1D4DF",
+    "fields": {
+      "RowNum": "int32",
+      "PreOccupiedActorInfoMap": "TArray<struct FGridPreOccupiedInfo>"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGInventoryContainerInteractPerformanceComponent",
+    "checksum": "0xA4283A81",
+    "fields": {
+      "InteractCharacter": "ASGCharacter*",
+      "RotateAnimProgress": "float",
+      "RotateAnimState": "EContainerIteractAnimState",
+      "TranslateProgress": "float",
+      "TranslateAnimState": "EContainerIteractAnimState",
+      "IsBySearch": "bool",
+      "InteractingCharacters": "TArray<class ASGCharacter*>"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            116172,
+            null
+          ],
+          [
+            17653,
+            null
+          ]
+        ],
+        "blocks": 205,
+        "nonempty": 13,
+        "rep_layout": 13
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            116172,
+            null
+          ],
+          [
+            17653,
+            null
+          ]
+        ],
+        "blocks": 181,
+        "nonempty": 0,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGInventoryContainerSearchingComponent",
+    "checksum": "0x56E79F52",
+    "fields": {
+      "SearchingCharacterList": "TArray<class ASGCharacter*>",
+      "RoughSearchedFinishedCharacterList": "TArray<int64>"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            17655,
+            null
+          ]
+        ],
+        "blocks": 204,
+        "nonempty": 12,
+        "rep_layout": 12
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            17655,
+            null
+          ]
+        ],
+        "blocks": 181,
+        "nonempty": 7,
+        "rep_layout": 7
+      }
+    }
+  },
+  {
+    "class": "SGPlayerState",
+    "checksum": "0x9B7F40C5",
+    "fields": {
+      "bHasInitNewPlayer": "bool",
+      "gid": "uint64",
+      "SGCharacter": "ASGCharacter*",
+      "OnReconnect": "bool",
+      "roomid": "uint64",
+      "TeamIndex": "int32",
+      "TeamName": "FString",
+      "TeamGroupIndex": "int32",
+      "SquadIndex": "int32",
+      "GetOutOfStuckChance": "int32",
+      "seasonId": "int32",
+      "TeamType": "int32",
+      "game_mode": "int32",
+      "channelType": "int32",
+      "PlatId": "int32",
+      "PlayerLevel": "uint32",
+      "ZonePlayerName": "FString",
+      "PlayerIconInfo": "FSGPlayerIconInfo",
+      "PlayerBannerInfo": "FSGPlayerBannerInfo",
+      "PlayerKDAInfo": "FSGPlayerKDAInfo",
+      "Mentor_Identity": "uint32",
+      "Mentor_Gid": "uint32",
+      "Student_gid_List": "TArray<int32>",
+      "Mentor_Name": "FString",
+      "Student_Name_List": "TArray<class FString>",
+      "NationalFlagIso": "int32",
+      "bLettering": "bool",
+      "EnterDsZone": "int32",
+      "IdealDsZone": "int32",
+      "BanGrenadesTimestamp": "uint64",
+      "BanGrenadesTimestampIDIP": "uint64",
+      "bShouldBanGrennade": "bool",
+      "TempBanGrenade": "bool",
+      "bCanBeSpectated": "bool",
+      "IdentityType": "EPlayerIdentityType",
+      "bAllowTeammatesCheckTheBackpack": "bool",
+      "KillByEnemy": "FString",
+      "TotalDamageToEnemy": "int32",
+      "DamageToEnemyHead": "int32",
+      "DamageToEnemyChest": "int32",
+      "DamageToEnemyStomach": "int32",
+      "DamageToEnemyLeftArm": "int32",
+      "DamageToEnemyRightArm": "int32",
+      "DamageToEnemyLeg": "int32",
+      "TotalHitTimes": "int32",
+      "HitTimesToEnemyHead": "int32",
+      "HitTimesToEnemyChest": "int32",
+      "HitTimesToEnemyStomach": "int32",
+      "HitTimesToEnemyLeftArm": "int32",
+      "HitTimesToEnemyRightArm": "int32",
+      "HitTimesToEnemyLeg": "int32",
+      "TotalAmmoCost": "int32",
+      "EnemyArmorDamageReduceAmount": "int32",
+      "DeathType": "EDeathType",
+      "KillEnemyCount": "int32",
+      "TotalGetDamage": "int32",
+      "TotalGetDamageTimes": "int32",
+      "HeadGetDamage": "int32",
+      "ChestGetDamage": "int32",
+      "StomachGetDamage": "int32",
+      "LeftArmGetDamage": "int32",
+      "RightArmGetDamage": "int32",
+      "LegGetDamage": "int32",
+      "MyselfArmorDamageReduceAmount": "int32",
+      "LastAimEnemy": "ASGCharacter*",
+      "LastAimEnemyTime": "float",
+      "ChatVoiceIDs": "TArray<int32>",
+      "PlayerCommunicationIDs": "TArray<int32>",
+      "KillPlayerPMC": "int32",
+      "KillAIPMC": "int32",
+      "bIsShowAvatarEquipment": "bool",
+      "CourtRanksInfo": "FCourtRanksInfo",
+      "SignType": "int32",
+      "EndlessWeekMaxBattleMerit": "int32",
+      "EndlessHistoryMaxBattleMerit": "int32",
+      "FirstSpawnPointMissionFlowName": "FString"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGPlayerStateHealthComponent",
+    "checksum": "0xAF2E2F0E",
+    "fields": {
+      "Health": "int32",
+      "HealthMax": "int32"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            115374,
+            null
+          ]
+        ],
+        "blocks": 2,
+        "nonempty": 0,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            115374,
+            null
+          ]
+        ],
+        "blocks": 2,
+        "nonempty": 0,
+        "rep_layout": 0
+      }
+    }
+  },
+  {
+    "class": "SGReplayPlayerState",
+    "checksum": "0xA3FF332F",
+    "fields": {},
+    "captures": {
+      "1233-replay": {
+        "signatures": []
+      },
+      "anqv123-replay": {
+        "signatures": []
+      }
+    }
+  },
+  {
+    "class": "SGWeaponStateComponent",
+    "checksum": "0x90940BAE",
+    "fields": {
+      "CheckMagTimeFromAdapterRatio": "float"
+    },
+    "captures": {
+      "1233-replay": {
+        "signatures": [
+          [
+            108313,
+            null
+          ]
+        ],
+        "blocks": 96,
+        "nonempty": 0,
+        "rep_layout": 0
+      },
+      "anqv123-replay": {
+        "signatures": [
+          [
+            108313,
+            null
+          ]
+        ],
+        "blocks": 115,
+        "nonempty": 1,
+        "rep_layout": 1
+      }
+    }
+  }
+]

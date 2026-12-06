@@ -1,0 +1,3869 @@
+{
+  "SGPlayerState": [
+    {
+      "handle": 1,
+      "name": "bReplicateMovement",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bHidden",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bTearOff",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bCanBeDamaged",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RemoteRole",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "ReplicatedMovement_ACE",
+      "kind": "movement"
+    },
+    {
+      "handle": 7,
+      "name": "AttachmentReplication.AttachParent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AttachmentReplication.LocationOffset",
+      "kind": "vector100"
+    },
+    {
+      "handle": 9,
+      "name": "AttachmentReplication.RelativeScale3D",
+      "kind": "vector100"
+    },
+    {
+      "handle": 10,
+      "name": "AttachmentReplication.RotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 11,
+      "name": "AttachmentReplication.AttachSocket",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 12,
+      "name": "AttachmentReplication.AttachComponent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 13,
+      "name": "Owner",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 14,
+      "name": "Role",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "Instigator",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "Score",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 17,
+      "name": "PlayerId",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 18,
+      "name": "Ping",
+      "kind": "ByteProperty"
+    },
+    {
+      "handle": 19,
+      "name": "bIsSpectator",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 20,
+      "name": "bOnlySpectator",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 21,
+      "name": "bIsABot",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 22,
+      "name": "bIsInactive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 23,
+      "name": "bFromPreviousLevel",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 24,
+      "name": "StartTime",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 25,
+      "name": "UniqueID",
+      "kind": "unique_net_id"
+    },
+    {
+      "handle": 26,
+      "name": "PlayerNamePrivate",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 27,
+      "name": "bHasInitNewPlayer",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 28,
+      "name": "gid",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 29,
+      "name": "SGCharacter",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 30,
+      "name": "OnReconnect",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 31,
+      "name": "roomid",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 32,
+      "name": "TeamIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 33,
+      "name": "TeamName",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 34,
+      "name": "TeamGroupIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 35,
+      "name": "SquadIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 36,
+      "name": "GetOutOfStuckChance",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 37,
+      "name": "seasonId",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 38,
+      "name": "TeamType",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 39,
+      "name": "game_mode",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 40,
+      "name": "channelType",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 41,
+      "name": "PlatId",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 42,
+      "name": "PlayerLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 43,
+      "name": "ZonePlayerName",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 44,
+      "name": "PlayerIconInfo.Name",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 45,
+      "name": "PlayerIconInfo.Level",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 46,
+      "name": "PlayerIconInfo.Rank",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 47,
+      "name": "PlayerIconInfo.TitleInfo.ItemId",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 48,
+      "name": "PlayerIconInfo.TitleInfo.HasTitle",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 49,
+      "name": "PlayerIconInfo.TitleInfo.StarNum",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 50,
+      "name": "PlayerIconInfo.TitleInfo.Rank",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 51,
+      "name": "PlayerIconInfo.TitleInfo.ADCode",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 52,
+      "name": "PlayerIconInfo.TitleInfo.LBSRankLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 53,
+      "name": "PlayerIconInfo.TitleInfo.HighestRankedLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 54,
+      "name": "PlayerIconInfo.TitleInfo.UpgradeProgress",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 55,
+      "name": "PlayerIconInfo.avatarUrl",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 56,
+      "name": "PlayerIconInfo.HeadBoxID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 57,
+      "name": "PlayerIconInfo.HeadPicID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 58,
+      "name": "PlayerIconInfo.NameCard",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 59,
+      "name": "PlayerIconInfo.PrivilegeLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 60,
+      "name": "PlayerBannerInfo.ImageID",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 61,
+      "name": "PlayerBannerInfo.FrameID",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 62,
+      "name": "PlayerBannerInfo.BannerBadges",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.Index",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.ItemId",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HasTitle",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.TitleInfo.StarNum",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.Rank",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.ADCode",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.LBSRankLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HighestRankedLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.UpgradeProgress",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 63,
+      "name": "PlayerBannerInfo.BannerCustomData",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.ID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Value",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.BackgroundID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Index",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Type",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 64,
+      "name": "PlayerKDAInfo.PlayerKillNum",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 65,
+      "name": "PlayerKDAInfo.PlayerDeathNum",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 66,
+      "name": "PlayerKDAInfo.PlayerAssistNum",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 67,
+      "name": "Mentor_Identity",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 68,
+      "name": "Mentor_Gid",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 69,
+      "name": "Student_gid_List",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 70,
+      "name": "Mentor_Name",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 71,
+      "name": "Student_Name_List",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "StrProperty"
+        }
+      ]
+    },
+    {
+      "handle": 72,
+      "name": "NationalFlagIso",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 73,
+      "name": "bLettering",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 74,
+      "name": "EnterDsZone",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 75,
+      "name": "IdealDsZone",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 76,
+      "name": "BanGrenadesTimestamp",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 77,
+      "name": "BanGrenadesTimestampIDIP",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 78,
+      "name": "bShouldBanGrennade",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 79,
+      "name": "TempBanGrenade",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 80,
+      "name": "bCanBeSpectated",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 81,
+      "name": "IdentityType",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "EPlayerIdentityType",
+      "values": {
+        "0": "None",
+        "1": "OBPlayer",
+        "2": "CompetitionPlayer",
+        "3": "Administrator",
+        "4": "EPlayerIdentityType_MAX"
+      }
+    },
+    {
+      "handle": 82,
+      "name": "bAllowTeammatesCheckTheBackpack",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 83,
+      "name": "KillByEnemy",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 84,
+      "name": "TotalDamageToEnemy",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 85,
+      "name": "DamageToEnemyHead",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 86,
+      "name": "DamageToEnemyChest",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 87,
+      "name": "DamageToEnemyStomach",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 88,
+      "name": "DamageToEnemyLeftArm",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 89,
+      "name": "DamageToEnemyRightArm",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 90,
+      "name": "DamageToEnemyLeg",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 91,
+      "name": "TotalHitTimes",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 92,
+      "name": "HitTimesToEnemyHead",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 93,
+      "name": "HitTimesToEnemyChest",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 94,
+      "name": "HitTimesToEnemyStomach",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 95,
+      "name": "HitTimesToEnemyLeftArm",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 96,
+      "name": "HitTimesToEnemyRightArm",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 97,
+      "name": "HitTimesToEnemyLeg",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 98,
+      "name": "TotalAmmoCost",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 99,
+      "name": "EnemyArmorDamageReduceAmount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 100,
+      "name": "DeathType",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "EDeathType",
+      "values": {
+        "0": "DeathType_None",
+        "1": "DeathType_HeadShot",
+        "2": "DeathType_ChestShot",
+        "3": "DeathType_OtherShot",
+        "4": "DeathType_MAX"
+      }
+    },
+    {
+      "handle": 101,
+      "name": "KillEnemyCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 102,
+      "name": "TotalGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 103,
+      "name": "TotalGetDamageTimes",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 104,
+      "name": "HeadGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 105,
+      "name": "ChestGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 106,
+      "name": "StomachGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 107,
+      "name": "LeftArmGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 108,
+      "name": "RightArmGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 109,
+      "name": "LegGetDamage",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 110,
+      "name": "MyselfArmorDamageReduceAmount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 111,
+      "name": "LastAimEnemy",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 112,
+      "name": "LastAimEnemyTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 113,
+      "name": "ChatVoiceIDs",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 114,
+      "name": "PlayerCommunicationIDs",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 115,
+      "name": "KillPlayerPMC",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 116,
+      "name": "KillAIPMC",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 117,
+      "name": "bIsShowAvatarEquipment",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 118,
+      "name": "CourtRanksInfo.Level",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 119,
+      "name": "CourtRanksInfo.Elo",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 120,
+      "name": "SignType",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 121,
+      "name": "EndlessWeekMaxBattleMerit",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 122,
+      "name": "EndlessHistoryMaxBattleMerit",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 123,
+      "name": "FirstSpawnPointMissionFlowName",
+      "kind": "StrProperty"
+    }
+  ],
+  "UATeamInfo": [
+    {
+      "handle": 1,
+      "name": "bReplicateMovement",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bHidden",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bTearOff",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bCanBeDamaged",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RemoteRole",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "ReplicatedMovement_ACE",
+      "kind": "movement"
+    },
+    {
+      "handle": 7,
+      "name": "AttachmentReplication.AttachParent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AttachmentReplication.LocationOffset",
+      "kind": "vector100"
+    },
+    {
+      "handle": 9,
+      "name": "AttachmentReplication.RelativeScale3D",
+      "kind": "vector100"
+    },
+    {
+      "handle": 10,
+      "name": "AttachmentReplication.RotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 11,
+      "name": "AttachmentReplication.AttachSocket",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 12,
+      "name": "AttachmentReplication.AttachComponent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 13,
+      "name": "Owner",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 14,
+      "name": "Role",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "Instigator",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "TeamInfoType",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ETeamInfoType",
+      "values": {
+        "0": "None",
+        "1": "PlayerTeam",
+        "2": "AITeam",
+        "3": "ETeamInfoType_MAX"
+      }
+    },
+    {
+      "handle": 17,
+      "name": "TeamIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 18,
+      "name": "TeamMemberCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 19,
+      "name": "ShowShareSkinPrivilegeIconGIDs",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "UInt64Property"
+        }
+      ]
+    },
+    {
+      "handle": 20,
+      "name": "TeamMemberPlayerStates",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 21,
+      "name": "InBattleTeamMemberPlayerStates",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 22,
+      "name": "InBattleTeamMemberPlayerNames",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "StrProperty"
+        }
+      ]
+    },
+    {
+      "handle": 23,
+      "name": "InBattleTeamMemberIconInfo",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.Name",
+          "kind": "StrProperty"
+        },
+        {
+          "name": "value.Level",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Rank",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleInfo.ItemId",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HasTitle",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.TitleInfo.StarNum",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.Rank",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.ADCode",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.LBSRankLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HighestRankedLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.UpgradeProgress",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.avatarUrl",
+          "kind": "StrProperty"
+        },
+        {
+          "name": "value.HeadBoxID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.HeadPicID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.NameCard",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.PrivilegeLevel",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 24,
+      "name": "InBattleTeamMemberBannerInfo",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.ImageID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.FrameID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.BannerBadges",
+          "kind": "array",
+          "fields": [
+            {
+              "name": "value.Index",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.ItemId",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.HasTitle",
+              "kind": "BoolProperty"
+            },
+            {
+              "name": "value.TitleInfo.StarNum",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.Rank",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.ADCode",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.LBSRankLevel",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.HighestRankedLevel",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.TitleInfo.UpgradeProgress",
+              "kind": "UInt32Property"
+            }
+          ]
+        },
+        {
+          "name": "value.BannerCustomData",
+          "kind": "array",
+          "fields": [
+            {
+              "name": "value.ID",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.Value",
+              "kind": "UInt64Property"
+            },
+            {
+              "name": "value.BackgroundID",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.Index",
+              "kind": "UInt32Property"
+            },
+            {
+              "name": "value.Type",
+              "kind": "UInt32Property"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "handle": 25,
+      "name": "InBattleTeamMemberPlayerNationalFlagIsos",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 26,
+      "name": "InBattleTeamMemberPlayerCondition",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ESGPlayerCondition",
+          "values": {
+            "0": "E_None",
+            "1": "E_Alive",
+            "2": "E_Escape",
+            "3": "E_Died",
+            "4": "E_Mia",
+            "5": "E_MAX"
+          }
+        }
+      ]
+    },
+    {
+      "handle": 27,
+      "name": "TeamMemberAICharacters",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 28,
+      "name": "TeamConfirmedPerkID",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 29,
+      "name": "TeamGuid2VisualIdxMapKey",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "Int64Property"
+        }
+      ]
+    },
+    {
+      "handle": 30,
+      "name": "TeamGuid2VisualIdxMapValue",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 31,
+      "name": "TeamGuidIncludeNotConnect",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "Int64Property"
+        }
+      ]
+    },
+    {
+      "handle": 32,
+      "name": "bOpenContainerLootProtectByTeammate",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 33,
+      "name": "TeamStorage",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 34,
+      "name": "TeamMemberStorageArr",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.MemberStorageInv",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.MemberStorageValue",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.AppliedExtraRowNum",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 35,
+      "name": "TotalTeamStorageValue",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 36,
+      "name": "TeamStorageValue",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 37,
+      "name": "TeamLevel",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 38,
+      "name": "TeamExp",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 39,
+      "name": "TeamMemberDeathLocationArray",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "vector2d"
+        }
+      ]
+    },
+    {
+      "handle": 40,
+      "name": "TeamAreaIDArray",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 41,
+      "name": "TeammemberPlayerBaseInfoArray",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.IndexInTeam",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.SquadIndex",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.SGPlayerState",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.Controller",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.Character",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.CharacterSex",
+          "kind": "enum",
+          "bits": 2,
+          "enum": "ECharacterSex",
+          "values": {
+            "0": "CharacterSex_None",
+            "1": "CharacterSex_Male",
+            "2": "CharacterSex_Female",
+            "3": "CharacterSex_MAX"
+          }
+        },
+        {
+          "name": "value.TitleInfo.TitleID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleInfo.TitleStarNum",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleInfo.TitleRank",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleInfo.TitleHighestRankedLevel",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.StatusInfo.Condition",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ESGPlayerCondition",
+          "values": {
+            "0": "E_None",
+            "1": "E_Alive",
+            "2": "E_Escape",
+            "3": "E_Died",
+            "4": "E_Mia",
+            "5": "E_MAX"
+          }
+        },
+        {
+          "name": "value.StatusInfo.DeathLocation",
+          "kind": "vector2d"
+        },
+        {
+          "name": "value.StatusInfo.TransientLocation",
+          "kind": "vector"
+        },
+        {
+          "name": "value.IdentityInfo.PlayerName",
+          "kind": "StrProperty"
+        },
+        {
+          "name": "value.IdentityInfo.PlayerLevel",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.IdentityInfo.HeadBoxID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.IdentityInfo.HeadPicID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.bIsAI",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.bRemoved",
+          "kind": "BoolProperty"
+        }
+      ]
+    },
+    {
+      "handle": 42,
+      "name": "TeamMemberPlayerInfosArray",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.Sign_EscapePointPos",
+          "kind": "vector2d"
+        },
+        {
+          "name": "value.Sign_EscapePointID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.Actor",
+          "kind": "WeakObjectProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.ActorOuter",
+          "kind": "WeakObjectProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.bActorDestroyed",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.bOwnerAlive",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.bHasOwner",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.WorldLocation",
+          "kind": "vector"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.Handle",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.OperatorType",
+          "kind": "enum",
+          "bits": 3,
+          "enum": "ETraceMarkOperatorType",
+          "values": {
+            "0": "None",
+            "1": "Trace",
+            "2": "Mark",
+            "3": "All",
+            "4": "InfomationTrace",
+            "5": "ETraceMarkOperatorType_MAX"
+          }
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.MarkType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ETraceableMarkType",
+          "values": {
+            "0": "None",
+            "1": "QuestPoint",
+            "2": "QuestArea",
+            "3": "ChaseActivity",
+            "4": "Inventory",
+            "5": "InteractItem",
+            "6": "Area",
+            "7": "EscapePoint",
+            "8": "Character",
+            "9": "AISpawnArea",
+            "10": "SecretQuest",
+            "11": "Point",
+            "12": "DossEscapePoint",
+            "13": "All",
+            "14": "ETraceableMarkType_MAX"
+          }
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.ConfigID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.ScanningInterval",
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.LastUpdateServerTime",
+          "kind": "FloatProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.OwnerQuest",
+          "kind": "WeakObjectProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.TaskId",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.TargetId",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.bNeedTrace",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.Extend",
+          "kind": "vector"
+        },
+        {
+          "name": "value.Sign_QuestTraceInfo.EscapeId",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Sign_PlayerPos",
+          "kind": "vector2d"
+        }
+      ]
+    },
+    {
+      "handle": 43,
+      "name": "TeamMemberPlayerBaseInfosArray",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.gid",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.SquadIndex",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.PlayerState",
+          "kind": "ObjectProperty"
+        },
+        {
+          "name": "value.CharacterSex",
+          "kind": "enum",
+          "bits": 2,
+          "enum": "ECharacterSex",
+          "values": {
+            "0": "CharacterSex_None",
+            "1": "CharacterSex_Male",
+            "2": "CharacterSex_Female",
+            "3": "CharacterSex_MAX"
+          }
+        },
+        {
+          "name": "value.TitleID",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleStarNum",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleRank",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.TitleHighestRankedLevel",
+          "kind": "IntProperty"
+        }
+      ]
+    }
+  ],
+  "UACharacter": [
+    {
+      "handle": 1,
+      "name": "bReplicateMovement",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bHidden",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bTearOff",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bCanBeDamaged",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RemoteRole",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "ReplicatedMovement_ACE",
+      "kind": "movement"
+    },
+    {
+      "handle": 7,
+      "name": "AttachmentReplication.AttachParent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AttachmentReplication.LocationOffset",
+      "kind": "vector100"
+    },
+    {
+      "handle": 9,
+      "name": "AttachmentReplication.RelativeScale3D",
+      "kind": "vector100"
+    },
+    {
+      "handle": 10,
+      "name": "AttachmentReplication.RotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 11,
+      "name": "AttachmentReplication.AttachSocket",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 12,
+      "name": "AttachmentReplication.AttachComponent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 13,
+      "name": "Owner",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 14,
+      "name": "Role",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "Instigator",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "RemoteViewPitch",
+      "kind": "ByteProperty"
+    },
+    {
+      "handle": 17,
+      "name": "PlayerState",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 18,
+      "name": "Controller",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 19,
+      "name": "ReplicatedBasedMovement.MovementBase",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 20,
+      "name": "ReplicatedBasedMovement.BoneName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 21,
+      "name": "ReplicatedBasedMovement.Location",
+      "kind": "vector100"
+    },
+    {
+      "handle": 22,
+      "name": "ReplicatedBasedMovement.Rotation",
+      "kind": "rotator"
+    },
+    {
+      "handle": 23,
+      "name": "ReplicatedBasedMovement.bServerHasBaseComponent",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 24,
+      "name": "ReplicatedBasedMovement.bRelativeRotation",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 25,
+      "name": "ReplicatedBasedMovement.bServerHasVelocity",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 26,
+      "name": "ReplicatedBasedMovement.PhysMaterial",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 27,
+      "name": "AnimRootMotionTranslationScale",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 28,
+      "name": "ReplicatedServerLastTransformUpdateTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 29,
+      "name": "ReplayLastTransformUpdateTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 30,
+      "name": "ReplicatedMovementMode",
+      "kind": "ByteProperty"
+    },
+    {
+      "handle": 31,
+      "name": "bIsCrouched",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 32,
+      "name": "bProxyIsJumpForceApplied",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 33,
+      "name": "JumpMaxHoldTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 34,
+      "name": "JumpMaxCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 35,
+      "name": "RepRootMotion.bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 36,
+      "name": "RepRootMotion.AnimMontage",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 37,
+      "name": "RepRootMotion.position",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 38,
+      "name": "RepRootMotion.Location",
+      "kind": "vector100"
+    },
+    {
+      "handle": 39,
+      "name": "RepRootMotion.Rotation",
+      "kind": "rotator"
+    },
+    {
+      "handle": 40,
+      "name": "RepRootMotion.MovementBase",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 41,
+      "name": "RepRootMotion.MovementBaseBoneName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 42,
+      "name": "RepRootMotion.bRelativePosition",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 43,
+      "name": "RepRootMotion.bRelativeRotation",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 44,
+      "name": "RepRootMotion.AuthoritativeRootMotion",
+      "kind": "root_motion_source_group"
+    },
+    {
+      "handle": 45,
+      "name": "RepRootMotion.Acceleration",
+      "kind": "vector10"
+    },
+    {
+      "handle": 46,
+      "name": "RepRootMotion.LinearVelocity",
+      "kind": "vector10"
+    },
+    {
+      "handle": 47,
+      "name": "PlayerViewInfo",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 48,
+      "name": "PlayerViewPitch",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 49,
+      "name": "PlayerViewYaw",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 50,
+      "name": "PlayerTurnInfo",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ETurnInfo",
+      "values": {
+        "0": "None",
+        "1": "Left",
+        "2": "Right",
+        "3": "ETurnInfo_MAX"
+      }
+    },
+    {
+      "handle": 51,
+      "name": "CachedCharacterType",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ECharacterType",
+      "values": {
+        "0": "ECharacterType_None",
+        "1": "ECharacterType_PMC",
+        "2": "ECharacterType_SCAV",
+        "3": "ECharacterType_AI_SCAV",
+        "4": "ECharacterType_AI_SCAV_BOSS",
+        "5": "ECharacterType_AI_PMC",
+        "6": "ECharacterType_AI_ELIT",
+        "7": "ECharacterType_BOSS",
+        "8": "ECharacterType_AI_SCAV_Follower",
+        "9": "ECharacterType_AI_Animal",
+        "10": "ECharacterType_AI_Zombie_Normal",
+        "11": "ECharacterType_AI_Zombie_ELIT",
+        "12": "ECharacterType_AI_Zombie_BOSS",
+        "13": "ECharacterType_MAX"
+      }
+    },
+    {
+      "handle": 52,
+      "name": "gid",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 53,
+      "name": "FactionType",
+      "kind": "enum",
+      "bits": 5,
+      "enum": "EFactionType",
+      "values": {
+        "0": "None",
+        "1": "NormalPMC",
+        "2": "NormalScav",
+        "3": "PlayerScav",
+        "4": "RebelFaction",
+        "5": "LakeFaction",
+        "6": "GangsterFaction",
+        "7": "KurtTeam",
+        "8": "NavyFaction",
+        "9": "Blackgold",
+        "10": "Gnesk",
+        "11": "MadDog",
+        "12": "RoleplayA",
+        "13": "RoleplayB",
+        "14": "Cleaner",
+        "15": "Kamona",
+        "16": "Abyss",
+        "17": "Zombie",
+        "18": "NUM_FactionType_MAX",
+        "19": "EFactionType_MAX"
+      }
+    },
+    {
+      "handle": 54,
+      "name": "CharacterSex",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ECharacterSex",
+      "values": {
+        "0": "CharacterSex_None",
+        "1": "CharacterSex_Male",
+        "2": "CharacterSex_Female",
+        "3": "CharacterSex_MAX"
+      }
+    },
+    {
+      "handle": 55,
+      "name": "LastPossessedController",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 56,
+      "name": "RepVaultInfo",
+      "kind": "vault_info"
+    },
+    {
+      "handle": 57,
+      "name": "bInPerkShield",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 58,
+      "name": "CurrentViewingInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 59,
+      "name": "bEnterSmoke",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 60,
+      "name": "ProxyCharacterCounter",
+      "kind": "Int64Property"
+    },
+    {
+      "handle": 61,
+      "name": "bReadyToPlay",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 62,
+      "name": "bIsPresentingGift",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 63,
+      "name": "bTickingOnDeath",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 64,
+      "name": "Acceleration",
+      "kind": "vector_quantize"
+    },
+    {
+      "handle": 65,
+      "name": "PredictStopLocation_ACE",
+      "kind": "vector_quantize"
+    },
+    {
+      "handle": 66,
+      "name": "ViewPointOffset",
+      "kind": "vector"
+    },
+    {
+      "handle": 67,
+      "name": "DesiredFOV",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 68,
+      "name": "HeadLocation",
+      "kind": "vector"
+    },
+    {
+      "handle": 69,
+      "name": "CameraLocation",
+      "kind": "vector"
+    },
+    {
+      "handle": 70,
+      "name": "Health",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 71,
+      "name": "GameDuration",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 72,
+      "name": "CurrentTotalValue",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 73,
+      "name": "BodyBounds.Origin",
+      "kind": "vector"
+    },
+    {
+      "handle": 74,
+      "name": "BodyBounds.BoxExtent",
+      "kind": "vector"
+    },
+    {
+      "handle": 75,
+      "name": "BodyBounds.SphereRadius",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 76,
+      "name": "CharacterFastRepProxy",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 77,
+      "name": "CharacterProxy",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 78,
+      "name": "bBlendCameraBoneWhenEnableDualFov",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 79,
+      "name": "RandomSeed",
+      "kind": "UInt32Property"
+    }
+  ],
+  "CAAICharacter": [
+    {
+      "handle": 1,
+      "name": "bReplicateMovement",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bHidden",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bTearOff",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bCanBeDamaged",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RemoteRole",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "ReplicatedMovement_ACE",
+      "kind": "movement"
+    },
+    {
+      "handle": 7,
+      "name": "AttachmentReplication.AttachParent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AttachmentReplication.LocationOffset",
+      "kind": "vector100"
+    },
+    {
+      "handle": 9,
+      "name": "AttachmentReplication.RelativeScale3D",
+      "kind": "vector100"
+    },
+    {
+      "handle": 10,
+      "name": "AttachmentReplication.RotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 11,
+      "name": "AttachmentReplication.AttachSocket",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 12,
+      "name": "AttachmentReplication.AttachComponent",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 13,
+      "name": "Owner",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 14,
+      "name": "Role",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ENetRole",
+      "values": {
+        "0": "ROLE_None",
+        "1": "ROLE_SimulatedProxy",
+        "2": "ROLE_AutonomousProxy",
+        "3": "ROLE_Authority",
+        "4": "ROLE_MAX"
+      }
+    },
+    {
+      "handle": 15,
+      "name": "Instigator",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "RemoteViewPitch",
+      "kind": "ByteProperty"
+    },
+    {
+      "handle": 17,
+      "name": "PlayerState",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 18,
+      "name": "Controller",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 19,
+      "name": "ReplicatedBasedMovement.MovementBase",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 20,
+      "name": "ReplicatedBasedMovement.BoneName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 21,
+      "name": "ReplicatedBasedMovement.Location",
+      "kind": "vector100"
+    },
+    {
+      "handle": 22,
+      "name": "ReplicatedBasedMovement.Rotation",
+      "kind": "rotator"
+    },
+    {
+      "handle": 23,
+      "name": "ReplicatedBasedMovement.bServerHasBaseComponent",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 24,
+      "name": "ReplicatedBasedMovement.bRelativeRotation",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 25,
+      "name": "ReplicatedBasedMovement.bServerHasVelocity",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 26,
+      "name": "ReplicatedBasedMovement.PhysMaterial",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 27,
+      "name": "AnimRootMotionTranslationScale",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 28,
+      "name": "ReplicatedServerLastTransformUpdateTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 29,
+      "name": "ReplayLastTransformUpdateTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 30,
+      "name": "ReplicatedMovementMode",
+      "kind": "ByteProperty"
+    },
+    {
+      "handle": 31,
+      "name": "bIsCrouched",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 32,
+      "name": "bProxyIsJumpForceApplied",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 33,
+      "name": "JumpMaxHoldTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 34,
+      "name": "JumpMaxCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 35,
+      "name": "RepRootMotion.bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 36,
+      "name": "RepRootMotion.AnimMontage",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 37,
+      "name": "RepRootMotion.position",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 38,
+      "name": "RepRootMotion.Location",
+      "kind": "vector100"
+    },
+    {
+      "handle": 39,
+      "name": "RepRootMotion.Rotation",
+      "kind": "rotator"
+    },
+    {
+      "handle": 40,
+      "name": "RepRootMotion.MovementBase",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 41,
+      "name": "RepRootMotion.MovementBaseBoneName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 42,
+      "name": "RepRootMotion.bRelativePosition",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 43,
+      "name": "RepRootMotion.bRelativeRotation",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 44,
+      "name": "RepRootMotion.AuthoritativeRootMotion",
+      "kind": "root_motion_source_group"
+    },
+    {
+      "handle": 45,
+      "name": "RepRootMotion.Acceleration",
+      "kind": "vector10"
+    },
+    {
+      "handle": 46,
+      "name": "RepRootMotion.LinearVelocity",
+      "kind": "vector10"
+    },
+    {
+      "handle": 47,
+      "name": "PlayerViewInfo",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 48,
+      "name": "PlayerViewPitch",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 49,
+      "name": "PlayerViewYaw",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 50,
+      "name": "PlayerTurnInfo",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ETurnInfo",
+      "values": {
+        "0": "None",
+        "1": "Left",
+        "2": "Right",
+        "3": "ETurnInfo_MAX"
+      }
+    },
+    {
+      "handle": 51,
+      "name": "CachedCharacterType",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ECharacterType",
+      "values": {
+        "0": "ECharacterType_None",
+        "1": "ECharacterType_PMC",
+        "2": "ECharacterType_SCAV",
+        "3": "ECharacterType_AI_SCAV",
+        "4": "ECharacterType_AI_SCAV_BOSS",
+        "5": "ECharacterType_AI_PMC",
+        "6": "ECharacterType_AI_ELIT",
+        "7": "ECharacterType_BOSS",
+        "8": "ECharacterType_AI_SCAV_Follower",
+        "9": "ECharacterType_AI_Animal",
+        "10": "ECharacterType_AI_Zombie_Normal",
+        "11": "ECharacterType_AI_Zombie_ELIT",
+        "12": "ECharacterType_AI_Zombie_BOSS",
+        "13": "ECharacterType_MAX"
+      }
+    },
+    {
+      "handle": 52,
+      "name": "gid",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 53,
+      "name": "FactionType",
+      "kind": "enum",
+      "bits": 5,
+      "enum": "EFactionType",
+      "values": {
+        "0": "None",
+        "1": "NormalPMC",
+        "2": "NormalScav",
+        "3": "PlayerScav",
+        "4": "RebelFaction",
+        "5": "LakeFaction",
+        "6": "GangsterFaction",
+        "7": "KurtTeam",
+        "8": "NavyFaction",
+        "9": "Blackgold",
+        "10": "Gnesk",
+        "11": "MadDog",
+        "12": "RoleplayA",
+        "13": "RoleplayB",
+        "14": "Cleaner",
+        "15": "Kamona",
+        "16": "Abyss",
+        "17": "Zombie",
+        "18": "NUM_FactionType_MAX",
+        "19": "EFactionType_MAX"
+      }
+    },
+    {
+      "handle": 54,
+      "name": "CharacterSex",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ECharacterSex",
+      "values": {
+        "0": "CharacterSex_None",
+        "1": "CharacterSex_Male",
+        "2": "CharacterSex_Female",
+        "3": "CharacterSex_MAX"
+      }
+    },
+    {
+      "handle": 55,
+      "name": "LastPossessedController",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 56,
+      "name": "RepVaultInfo",
+      "kind": "vault_info"
+    },
+    {
+      "handle": 57,
+      "name": "bInPerkShield",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 58,
+      "name": "CurrentViewingInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 59,
+      "name": "bEnterSmoke",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 60,
+      "name": "ProxyCharacterCounter",
+      "kind": "Int64Property"
+    },
+    {
+      "handle": 61,
+      "name": "bReadyToPlay",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 62,
+      "name": "bIsPresentingGift",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 63,
+      "name": "bTickingOnDeath",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 64,
+      "name": "Acceleration",
+      "kind": "vector_quantize"
+    },
+    {
+      "handle": 65,
+      "name": "PredictStopLocation_ACE",
+      "kind": "vector_quantize"
+    },
+    {
+      "handle": 66,
+      "name": "ViewPointOffset",
+      "kind": "vector"
+    },
+    {
+      "handle": 67,
+      "name": "DesiredFOV",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 68,
+      "name": "HeadLocation",
+      "kind": "vector"
+    },
+    {
+      "handle": 69,
+      "name": "CameraLocation",
+      "kind": "vector"
+    },
+    {
+      "handle": 70,
+      "name": "Health",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 71,
+      "name": "GameDuration",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 72,
+      "name": "CurrentTotalValue",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 73,
+      "name": "BodyBounds.Origin",
+      "kind": "vector"
+    },
+    {
+      "handle": 74,
+      "name": "BodyBounds.BoxExtent",
+      "kind": "vector"
+    },
+    {
+      "handle": 75,
+      "name": "BodyBounds.SphereRadius",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 76,
+      "name": "CharacterFastRepProxy",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 77,
+      "name": "CharacterProxy",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 78,
+      "name": "bBlendCameraBoneWhenEnableDualFov",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 79,
+      "name": "RandomSeed",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 80,
+      "name": "RankData.ranking",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 81,
+      "name": "RankData.pranking",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 82,
+      "name": "RankData.ranked_rd",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 83,
+      "name": "AIID",
+      "kind": "Int64Property"
+    },
+    {
+      "handle": 84,
+      "name": "AITeamIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 85,
+      "name": "MasterPlayerGID",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 86,
+      "name": "AIUID",
+      "kind": "Int64Property"
+    },
+    {
+      "handle": 87,
+      "name": "AILevel",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 88,
+      "name": "bActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 89,
+      "name": "bAIReady",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 90,
+      "name": "AIName",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 91,
+      "name": "DirectorName",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 92,
+      "name": "AIAvatarUrl",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 93,
+      "name": "AISpawnTag",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 94,
+      "name": "AIProfileInfo.TitleInfo.ItemId",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 95,
+      "name": "AIProfileInfo.TitleInfo.HasTitle",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 96,
+      "name": "AIProfileInfo.TitleInfo.StarNum",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 97,
+      "name": "AIProfileInfo.TitleInfo.Rank",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 98,
+      "name": "AIProfileInfo.TitleInfo.ADCode",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 99,
+      "name": "AIProfileInfo.TitleInfo.LBSRankLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 100,
+      "name": "AIProfileInfo.TitleInfo.HighestRankedLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 101,
+      "name": "AIProfileInfo.TitleInfo.UpgradeProgress",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 102,
+      "name": "AIProfileInfo.HeadBoxID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 103,
+      "name": "AIProfileInfo.HeadPicID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 104,
+      "name": "AIProfileInfo.bIsReturnPlayer",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 105,
+      "name": "AIProfileInfo.NameCard",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 106,
+      "name": "AIProfileInfo.PrivilegeLevel",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 107,
+      "name": "AIProfileInfo.NationalFlagIso",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 108,
+      "name": "AIProfileInfo.PictureFlag",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 109,
+      "name": "AIProfileInfo.PlayerBannerInfo.ImageID",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 110,
+      "name": "AIProfileInfo.PlayerBannerInfo.FrameID",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 111,
+      "name": "AIProfileInfo.PlayerBannerInfo.BannerBadges",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.Index",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.ItemId",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HasTitle",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.TitleInfo.StarNum",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.Rank",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.ADCode",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.LBSRankLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.HighestRankedLevel",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.TitleInfo.UpgradeProgress",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 112,
+      "name": "AIProfileInfo.PlayerBannerInfo.BannerCustomData",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.ID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Value",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.BackgroundID",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Index",
+          "kind": "UInt32Property"
+        },
+        {
+          "name": "value.Type",
+          "kind": "UInt32Property"
+        }
+      ]
+    },
+    {
+      "handle": 113,
+      "name": "AIProfileInfo.EquippedPerkIDs",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 114,
+      "name": "AimingRotationOffset",
+      "kind": "UInt32Property"
+    }
+  ],
+  "SGInventoryContainerSearchingComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "SearchingCharacterList",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 4,
+      "name": "RoughSearchedFinishedCharacterList",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "Int64Property"
+        }
+      ]
+    }
+  ],
+  "SGInventoryContainerInteractPerformanceComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "InteractCharacter",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 4,
+      "name": "RotateAnimProgress",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 5,
+      "name": "RotateAnimState",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "EContainerIteractAnimState",
+      "values": {
+        "0": "Closed",
+        "1": "Opening",
+        "2": "Opened",
+        "3": "Closing",
+        "4": "EContainerIteractAnimState_MAX"
+      }
+    },
+    {
+      "handle": 6,
+      "name": "TranslateProgress",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 7,
+      "name": "TranslateAnimState",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "EContainerIteractAnimState",
+      "values": {
+        "0": "Closed",
+        "1": "Opening",
+        "2": "Opened",
+        "3": "Closing",
+        "4": "EContainerIteractAnimState_MAX"
+      }
+    },
+    {
+      "handle": 8,
+      "name": "IsBySearch",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 9,
+      "name": "InteractingCharacters",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    }
+  ],
+  "SGCharacterHealthAttributeSet": [
+    {
+      "handle": 1,
+      "name": "Health",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 2,
+      "name": "HealthMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 3,
+      "name": "DBNOHealth",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 4,
+      "name": "DBNOHealthMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 5,
+      "name": "DBNOHealthScaleAdder",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 6,
+      "name": "DBNOHealthAdder",
+      "kind": "FloatProperty"
+    }
+  ],
+  "SGCharacterEnduranceAttributeSet": [
+    {
+      "handle": 1,
+      "name": "HeadEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 2,
+      "name": "HeadEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 3,
+      "name": "ChestEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 4,
+      "name": "ChestEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 5,
+      "name": "StomachEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 6,
+      "name": "StomachEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 7,
+      "name": "LeftArmEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 8,
+      "name": "LeftArmEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 9,
+      "name": "RightArmEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 10,
+      "name": "RightArmEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 11,
+      "name": "LeftLegEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 12,
+      "name": "LeftLegEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 13,
+      "name": "RightLegEndurance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 14,
+      "name": "RightLegEnduranceMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 15,
+      "name": "HeadReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 16,
+      "name": "ChestReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 17,
+      "name": "StomachReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 18,
+      "name": "LeftArmReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 19,
+      "name": "RightArmReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 20,
+      "name": "LeftLegReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 21,
+      "name": "RightLegReduceHealingRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 22,
+      "name": "HeadSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 23,
+      "name": "ChestSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 24,
+      "name": "StomachSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 25,
+      "name": "LeftArmSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 26,
+      "name": "RightArmSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 27,
+      "name": "LeftLegSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 28,
+      "name": "RightLegSpreadDamageScaleRatio",
+      "kind": "FloatProperty"
+    }
+  ],
+  "SGCharacterTeamComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "Team",
+      "kind": "ObjectProperty"
+    }
+  ],
+  "SGCharacterLeanWallComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "bBlockByWall_Left",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 4,
+      "name": "bBlockByWall_Right",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 5,
+      "name": "WeaponLeanAimTypeRepInfo",
+      "kind": "lean_aim_info"
+    },
+    {
+      "handle": 6,
+      "name": "LeanRate",
+      "kind": "FloatProperty"
+    }
+  ],
+  "SGCharacterMovementProneComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "SmoothProneRotationOffset",
+      "kind": "rotator"
+    },
+    {
+      "handle": 4,
+      "name": "bIsProne",
+      "kind": "BoolProperty"
+    }
+  ],
+  "SGPlayerStateHealthComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "Health",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 4,
+      "name": "HealthMax",
+      "kind": "IntProperty"
+    }
+  ],
+  "SGInventoryCommonDataComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "MaxTotalCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 4,
+      "name": "TotalCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 5,
+      "name": "Durability",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 6,
+      "name": "DurabilityMax",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 7,
+      "name": "FSBreakList",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 8,
+      "name": "ActivitySignIDs",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 9,
+      "name": "InventoryTags",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.TagName",
+          "kind": "NameProperty"
+        },
+        {
+          "name": "value.EffectiveRelation",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGInventoryTagEffectiveRelation",
+          "values": {
+            "0": "ESGInventoryTagEffectiveRelation_All",
+            "1": "ESGInventoryTagEffectiveRelation_Self",
+            "2": "ESGInventoryTagEffectiveRelation_NotSelf",
+            "3": "ESGInventoryTagEffectiveRelation_SameTeam",
+            "4": "ESGInventoryTagEffectiveRelation_SameTeamExceptSelf",
+            "5": "ESGInventoryTagEffectiveRelation_NotSameTeam",
+            "6": "ESGInventoryTagEffectiveRelation_SameFaction",
+            "7": "ESGInventoryTagEffectiveRelation_NotSameFaction",
+            "8": "ESGInventoryTagEffectiveRelation_MAX"
+          }
+        },
+        {
+          "name": "value.DisplayRelation",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGInventoryTagEffectiveRelation",
+          "values": {
+            "0": "ESGInventoryTagEffectiveRelation_All",
+            "1": "ESGInventoryTagEffectiveRelation_Self",
+            "2": "ESGInventoryTagEffectiveRelation_NotSelf",
+            "3": "ESGInventoryTagEffectiveRelation_SameTeam",
+            "4": "ESGInventoryTagEffectiveRelation_SameTeamExceptSelf",
+            "5": "ESGInventoryTagEffectiveRelation_NotSameTeam",
+            "6": "ESGInventoryTagEffectiveRelation_SameFaction",
+            "7": "ESGInventoryTagEffectiveRelation_NotSameFaction",
+            "8": "ESGInventoryTagEffectiveRelation_MAX"
+          }
+        },
+        {
+          "name": "value.OpenSpecialInventoryDetail",
+          "kind": "BoolProperty"
+        },
+        {
+          "name": "value.SpecialInventoryDetail.IconPath",
+          "kind": "StrProperty"
+        },
+        {
+          "name": "value.SpecialInventoryDetail.InventorySpecialTypeName",
+          "kind": "TextProperty"
+        },
+        {
+          "name": "value.SpecialInventoryDetail.InventorySpecialTypeDetail",
+          "kind": "TextProperty"
+        },
+        {
+          "name": "value.Functions",
+          "kind": "array",
+          "fields": [
+            {
+              "name": "value",
+              "kind": "enum",
+              "bits": 4,
+              "enum": "ESGInventoryTagFunction",
+              "values": {
+                "0": "ESGInventoryTagFunction_None",
+                "1": "ESGInventoryTagFunction_LimitThrow",
+                "2": "ESGInventoryTagFunction_LimitMove",
+                "3": "ESGInventoryTagFunction_LimitPickUp",
+                "4": "ESGInventoryTagFunction_RollUpBag",
+                "5": "ESGInventoryTagFunction_TakeOutReplace",
+                "6": "ESGInventoryTagFunction_NotTakeOut",
+                "7": "ESGInventoryTagFunction_NotDrop",
+                "8": "ESGInventoryTagFunction_DropGroundOnDeath",
+                "9": "ESGInventoryTagFunction_MAX"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value.TakeOutReplaceToItemID",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.TakeOutReplaceToItemNum",
+          "kind": "Int64Property"
+        }
+      ]
+    },
+    {
+      "handle": 10,
+      "name": "InventoryLockInfo.LootPointID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 11,
+      "name": "InventoryLockInfo.Whitelist_Playergid",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "UInt64Property"
+        }
+      ]
+    },
+    {
+      "handle": 12,
+      "name": "InventoryLockInfo.LootExtendTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 13,
+      "name": "InventoryLockInfo.LootExtendValidTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 14,
+      "name": "InventoryLockInfo.ForbidInteractProtectTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 15,
+      "name": "InventoryLockInfo.ProtectActorInteractStrategy",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "EProtectActorInteractStrategy",
+      "values": {
+        "0": "Strategy_None",
+        "1": "Strategy_OnlyLimitTeammateByWhitelist",
+        "2": "Strategy_OnlyLimitFactionByWhitelist",
+        "3": "Strategy_MAX"
+      }
+    },
+    {
+      "handle": 16,
+      "name": "InventoryLockInfo.bIsBlock",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 17,
+      "name": "MerchantSellerList",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "ObjectProperty"
+        }
+      ]
+    },
+    {
+      "handle": 18,
+      "name": "bCannotResellToMerchant",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 19,
+      "name": "bMerchantMysteryBoxItem",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 20,
+      "name": "MerchantMysteryBoxID",
+      "kind": "IntProperty"
+    }
+  ],
+  "SGWeaponContainerComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "ContainDataListForRep",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.BulletItemID",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.StackCount",
+          "kind": "IntProperty"
+        }
+      ]
+    },
+    {
+      "handle": 4,
+      "name": "MagazineCheckState",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "ESGMagazineCheckState",
+      "values": {
+        "0": "ESGMagazineCheckState_Unknown",
+        "1": "ESGMagazineCheckState_RoughChecked",
+        "2": "ESGMagazineCheckState_FullyChecked",
+        "3": "ESGMagazineCheckState_FullOrEmpty",
+        "4": "ESGMagazineCheckState_MAX"
+      }
+    },
+    {
+      "handle": 5,
+      "name": "ShowBulletWhenSpectated",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 6,
+      "name": "bInBagState",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 7,
+      "name": "MagazineCheckCharacter",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "BulletSourceInfos",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.FromPlayerGID",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.FromTeamIndex",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Count",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.FromCharacterType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ECharacterType",
+          "values": {
+            "0": "ECharacterType_None",
+            "1": "ECharacterType_PMC",
+            "2": "ECharacterType_SCAV",
+            "3": "ECharacterType_AI_SCAV",
+            "4": "ECharacterType_AI_SCAV_BOSS",
+            "5": "ECharacterType_AI_PMC",
+            "6": "ECharacterType_AI_ELIT",
+            "7": "ECharacterType_BOSS",
+            "8": "ECharacterType_AI_SCAV_Follower",
+            "9": "ECharacterType_AI_Animal",
+            "10": "ECharacterType_AI_Zombie_Normal",
+            "11": "ECharacterType_AI_Zombie_ELIT",
+            "12": "ECharacterType_AI_Zombie_BOSS",
+            "13": "ECharacterType_MAX"
+          }
+        },
+        {
+          "name": "value.FromSpawnSourceType",
+          "kind": "enum",
+          "bits": 5,
+          "enum": "ESGInventorySpawnSourceType",
+          "values": {
+            "0": "Default",
+            "1": "LootPoint",
+            "2": "CharaterTakeIn",
+            "3": "AIEquipPoolRandom",
+            "4": "Merge",
+            "5": "UnfillContainer",
+            "6": "DuplicationDropConvert",
+            "7": "InBattleGiveItem",
+            "8": "EditorDefaultInventory",
+            "9": "GMCheat",
+            "10": "QuestActionSpawn",
+            "11": "ReplaceDrop",
+            "12": "LootPointGuarantee",
+            "13": "Gashapon",
+            "14": "WeaponBuild",
+            "15": "GameplayTemporaryGive",
+            "16": "SupplyStation",
+            "17": "InventoryReplace",
+            "18": "SynthesizerSpawn",
+            "19": "ESGInventorySpawnSourceType_MAX"
+          }
+        }
+      ]
+    }
+  ],
+  "SGWeaponFiringComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "TrajectoryOBCount",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 4,
+      "name": "FireRepInfos3P",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "fire_info_3p"
+        }
+      ]
+    },
+    {
+      "handle": 5,
+      "name": "bIsHoldGreande",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 6,
+      "name": "AdapterAdjustingDamage",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 7,
+      "name": "AdapterAdjustingPenetration",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 8,
+      "name": "AdapterAdjustingArmorDamage",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 9,
+      "name": "ReloadSpeedRatioByWeaponAccessory",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 10,
+      "name": "EnergyCostPerFire",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 11,
+      "name": "CurrentShootMode",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "ESGWeaponShootingMode",
+      "values": {
+        "0": "EShootingMode_None",
+        "1": "EShootingMode_Semi",
+        "2": "EShootingMode_Auto",
+        "3": "EShootingMode_Burst",
+        "4": "EShootingMode_MAX"
+      }
+    },
+    {
+      "handle": 12,
+      "name": "bBipOn",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 13,
+      "name": "BulletZeroFlyDistance",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 14,
+      "name": "BipodHeight",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 15,
+      "name": "ImpactForceFactor",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 16,
+      "name": "ImpactResistanceFactor",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 17,
+      "name": "WeaponBlockDamageFactor",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 18,
+      "name": "FireInfoLocationForReplay",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value",
+          "kind": "vector"
+        }
+      ]
+    }
+  ],
+  "SGCharacterWeaponManagerComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "EmptyHand",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 4,
+      "name": "LeftHandWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 5,
+      "name": "CurrentWeaponChangeInfo.DestWeapon",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 6,
+      "name": "CurrentWeaponChangeInfo.LastWeapon",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 7,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.MontagePath",
+      "kind": "SoftObjectProperty"
+    },
+    {
+      "handle": 8,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.Montage",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 9,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.MontageHardPtr",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 10,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.SectionName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 11,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.PlayRate",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 12,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.StartTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 13,
+      "name": "CurrentWeaponChangeInfo.CharacterMontageParams.bImmediatelyUpdate",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 14,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.MontagePath",
+      "kind": "SoftObjectProperty"
+    },
+    {
+      "handle": 15,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.Montage",
+      "kind": "WeakObjectProperty"
+    },
+    {
+      "handle": 16,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.MontageHardPtr",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 17,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.SectionName",
+      "kind": "NameProperty"
+    },
+    {
+      "handle": 18,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.PlayRate",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 19,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.StartTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 20,
+      "name": "CurrentWeaponChangeInfo.WeaponMontageParams.bImmediatelyUpdate",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 21,
+      "name": "CurrentWeaponChangeInfo.BlendOutTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 22,
+      "name": "CurrentWeaponChangeInfo.BlendInTime",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 23,
+      "name": "CurrentWeaponChangeInfo.PlayMontageFirst",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 24,
+      "name": "CurrentWeaponChangeInfo.bDisableBlendIn",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 25,
+      "name": "CurrentWeaponChangeInfo.bDisableBlendOut",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 26,
+      "name": "CurrentWeaponChangeInfo.bUseTacticalTrans",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 27,
+      "name": "CurrentThrowWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 28,
+      "name": "CurrentSpecialWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 29,
+      "name": "LastUsedWeapon",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 30,
+      "name": "LastUsedWeaponWhenUseInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 31,
+      "name": "bInfiniteAmmo",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 32,
+      "name": "bInfiniteReload",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 33,
+      "name": "bEnableAutoGive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 34,
+      "name": "BioShowSpecificAmmoInfo",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 35,
+      "name": "BioInfiniteAmmoForAssist",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 36,
+      "name": "BioDashUnfillMagazine",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 37,
+      "name": "AutoReload",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 38,
+      "name": "bReloadAutoFillBullet",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 39,
+      "name": "BlindPlayerByFlashLight",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 40,
+      "name": "ReplicatedSwitchWeaponIntent.PredKey",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 41,
+      "name": "ReplicatedSwitchWeaponIntent.bConfirmedByServer",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 42,
+      "name": "ReplicatedSwitchWeaponIntent.bTakeUpWeapon",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 43,
+      "name": "ReplicatedSwitchWeaponIntent.DestWeap",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 44,
+      "name": "ReplicatedSwitchWeaponIntent.DestLeftHandWeap",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 45,
+      "name": "ReplicatedSwitchWeaponIntent.bLastWeaponDropped",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 46,
+      "name": "ReplicatedSwitchWeaponIntent.FinishTimeStamp",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 47,
+      "name": "ReplicatedSwitchWeaponIntent.bKillSwitchWeapon",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 48,
+      "name": "ReplicatedSwitchWeaponIntent.RejectReason",
+      "kind": "enum",
+      "bits": 3,
+      "enum": "ESwitchWeaponIntentRejectReason",
+      "values": {
+        "0": "None",
+        "1": "BlockByTags",
+        "2": "DestWeaponInvalid",
+        "3": "DestWeaponNotInWeaponList",
+        "4": "ESwitchWeaponIntentRejectReason_MAX"
+      }
+    },
+    {
+      "handle": 49,
+      "name": "ReplicatedSwitchWeaponIntent.Type",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ESwitchWeaponIntentType",
+      "values": {
+        "0": "Normal",
+        "1": "Instant",
+        "2": "WithoutPutDownAnim",
+        "3": "ESwitchWeaponIntentType_MAX"
+      }
+    },
+    {
+      "handle": 50,
+      "name": "ReplicatedHandState",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ESGHandState",
+      "values": {
+        "0": "PuttingDown",
+        "1": "Down",
+        "2": "TakingUp",
+        "3": "Up",
+        "4": "RifleToTactical",
+        "5": "Tactical",
+        "6": "TacticalToRifle",
+        "7": "TacticalLeftHandUp",
+        "8": "TacticalPutDown",
+        "9": "TacticalTakeUp",
+        "10": "TacticalToPistol",
+        "11": "TacticalPistolUp",
+        "12": "ESGHandState_MAX"
+      }
+    },
+    {
+      "handle": 51,
+      "name": "RepHoldingInventory",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 52,
+      "name": "KillHistoryData.Items",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.KillerGID",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.KilledGID",
+          "kind": "UInt64Property"
+        },
+        {
+          "name": "value.WeaponId",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.WeaponType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ESGWeaponType",
+          "values": {
+            "0": "None",
+            "1": "EWeaponType_MainWeapon",
+            "2": "EWeaponType_AssistWeapon",
+            "3": "EWeaponType_MeleeWeapon",
+            "4": "EWeaponType_ThrowingWeapon",
+            "5": "EWeaponType_SpecialWeapon",
+            "6": "EWeaponType_EmptyHand",
+            "7": "EWeaponType_Max",
+            "8": "ESGWeaponType_MAX"
+          }
+        }
+      ]
+    }
+  ],
+  "SGWeaponZoomComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "ErgonomicsBase",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 4,
+      "name": "ZoomingType",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ESGZoomType",
+      "values": {
+        "0": "ESGZoomType_None",
+        "1": "ESGZoomType_WeaponZooming",
+        "2": "ESGZoomType_ShoulderZooming",
+        "3": "ESGZoomType_MAX"
+      }
+    },
+    {
+      "handle": 5,
+      "name": "AimScale",
+      "kind": "FloatProperty"
+    },
+    {
+      "handle": 6,
+      "name": "ScopeMagnification",
+      "kind": "FloatProperty"
+    }
+  ]
+}

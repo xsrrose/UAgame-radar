@@ -1,0 +1,67 @@
+{
+  "class": "SGCharacterDBNOComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x79432466",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bCanRescueSelfInDBNO",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bHasDBNOGrenade",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bIsDBNO",
+          "cpp_type": "bool"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0x79432466",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bCanRescueSelfInDBNO",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bHasDBNOGrenade",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterDBNOComponent",
+          "field": "bIsDBNO",
+          "cpp_type": "bool"
+        }
+      ]
+    }
+  ]
+}

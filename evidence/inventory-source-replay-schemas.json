@@ -1,0 +1,202 @@
+{
+  "SGInventorySourceTypeComponent": [
+    {
+      "handle": 1,
+      "name": "bReplicates",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 2,
+      "name": "bIsActive",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 3,
+      "name": "SourceType",
+      "kind": "enum",
+      "bits": 2,
+      "enum": "ESGPickupSourceType",
+      "values": {
+        "0": "Default",
+        "1": "Discard",
+        "2": "ESGPickupSourceType_MAX"
+      }
+    },
+    {
+      "handle": 4,
+      "name": "SpawnSourceType",
+      "kind": "enum",
+      "bits": 5,
+      "enum": "ESGInventorySpawnSourceType",
+      "values": {
+        "0": "Default",
+        "1": "LootPoint",
+        "2": "CharaterTakeIn",
+        "3": "AIEquipPoolRandom",
+        "4": "Merge",
+        "5": "UnfillContainer",
+        "6": "DuplicationDropConvert",
+        "7": "InBattleGiveItem",
+        "8": "EditorDefaultInventory",
+        "9": "GMCheat",
+        "10": "QuestActionSpawn",
+        "11": "ReplaceDrop",
+        "12": "LootPointGuarantee",
+        "13": "Gashapon",
+        "14": "WeaponBuild",
+        "15": "GameplayTemporaryGive",
+        "16": "SupplyStation",
+        "17": "InventoryReplace",
+        "18": "SynthesizerSpawn",
+        "19": "ESGInventorySpawnSourceType_MAX"
+      }
+    },
+    {
+      "handle": 5,
+      "name": "FromLootPoint",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 6,
+      "name": "FromLootSubAreaVolume",
+      "kind": "ObjectProperty"
+    },
+    {
+      "handle": 7,
+      "name": "FromLootPointID",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 8,
+      "name": "FromLootPointType",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 9,
+      "name": "FromLootLoosePointInfo.LoosePointName",
+      "kind": "StrProperty"
+    },
+    {
+      "handle": 10,
+      "name": "FromLootLoosePointInfo.LoosePointDetailID",
+      "kind": "UInt32Property"
+    },
+    {
+      "handle": 11,
+      "name": "WeaponAssembleID",
+      "kind": "Int64Property"
+    },
+    {
+      "handle": 12,
+      "name": "FromCharacterType",
+      "kind": "enum",
+      "bits": 4,
+      "enum": "ECharacterType",
+      "values": {
+        "0": "ECharacterType_None",
+        "1": "ECharacterType_PMC",
+        "2": "ECharacterType_SCAV",
+        "3": "ECharacterType_AI_SCAV",
+        "4": "ECharacterType_AI_SCAV_BOSS",
+        "5": "ECharacterType_AI_PMC",
+        "6": "ECharacterType_AI_ELIT",
+        "7": "ECharacterType_BOSS",
+        "8": "ECharacterType_AI_SCAV_Follower",
+        "9": "ECharacterType_AI_Animal",
+        "10": "ECharacterType_AI_Zombie_Normal",
+        "11": "ECharacterType_AI_Zombie_ELIT",
+        "12": "ECharacterType_AI_Zombie_BOSS",
+        "13": "ECharacterType_MAX"
+      }
+    },
+    {
+      "handle": 13,
+      "name": "FromPlayerGID",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 14,
+      "name": "DogTagFromPlayerGid",
+      "kind": "UInt64Property"
+    },
+    {
+      "handle": 15,
+      "name": "FromTeamIndex",
+      "kind": "IntProperty"
+    },
+    {
+      "handle": 16,
+      "name": "CanNotSellItem",
+      "kind": "BoolProperty"
+    },
+    {
+      "handle": 17,
+      "name": "StackableItemSourceInfos",
+      "kind": "array",
+      "fields": [
+        {
+          "name": "value.FromPlayerGID",
+          "kind": "Int64Property"
+        },
+        {
+          "name": "value.FromTeamIndex",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.Count",
+          "kind": "IntProperty"
+        },
+        {
+          "name": "value.FromCharacterType",
+          "kind": "enum",
+          "bits": 4,
+          "enum": "ECharacterType",
+          "values": {
+            "0": "ECharacterType_None",
+            "1": "ECharacterType_PMC",
+            "2": "ECharacterType_SCAV",
+            "3": "ECharacterType_AI_SCAV",
+            "4": "ECharacterType_AI_SCAV_BOSS",
+            "5": "ECharacterType_AI_PMC",
+            "6": "ECharacterType_AI_ELIT",
+            "7": "ECharacterType_BOSS",
+            "8": "ECharacterType_AI_SCAV_Follower",
+            "9": "ECharacterType_AI_Animal",
+            "10": "ECharacterType_AI_Zombie_Normal",
+            "11": "ECharacterType_AI_Zombie_ELIT",
+            "12": "ECharacterType_AI_Zombie_BOSS",
+            "13": "ECharacterType_MAX"
+          }
+        },
+        {
+          "name": "value.FromSpawnSourceType",
+          "kind": "enum",
+          "bits": 5,
+          "enum": "ESGInventorySpawnSourceType",
+          "values": {
+            "0": "Default",
+            "1": "LootPoint",
+            "2": "CharaterTakeIn",
+            "3": "AIEquipPoolRandom",
+            "4": "Merge",
+            "5": "UnfillContainer",
+            "6": "DuplicationDropConvert",
+            "7": "InBattleGiveItem",
+            "8": "EditorDefaultInventory",
+            "9": "GMCheat",
+            "10": "QuestActionSpawn",
+            "11": "ReplaceDrop",
+            "12": "LootPointGuarantee",
+            "13": "Gashapon",
+            "14": "WeaponBuild",
+            "15": "GameplayTemporaryGive",
+            "16": "SupplyStation",
+            "17": "InventoryReplace",
+            "18": "SynthesizerSpawn",
+            "19": "ESGInventorySpawnSourceType_MAX"
+          }
+        }
+      ]
+    }
+  ]
+}

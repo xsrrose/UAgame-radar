@@ -1,0 +1,1137 @@
+{
+  "class": "SGPlayerState3PRelevancyComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x05C63635",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Move",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Move",
+          "cpp_type": "FSGCharSyncRepInfo_Move"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Location",
+          "cpp_type": "FVector_LE"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Velocity",
+          "cpp_type": "FVector_LE"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Rotation",
+          "cpp_type": "FRotator"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Pitch",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Yaw",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Roll",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Team",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Team",
+          "cpp_type": "FSGCharSyncRepInfo_Team"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "TeamIndex",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "IsTeammate",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "FactionType",
+          "cpp_type": "EFactionType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "FactionRelationType",
+          "cpp_type": "EFactionRelationType"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Pose",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Pose",
+          "cpp_type": "FSGCharSyncRepInfo_Pose"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "MovePose",
+          "cpp_type": "ESGCharRelevancyMovePose"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "bSilentWalk",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Behavior",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Behavior",
+          "cpp_type": "FSGCharSyncRepInfo_Behavior"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "BehaviorCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Behavior",
+          "cpp_type": "ESGCharRelevancyBehavior"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Content",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Param1",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Param2",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_FireInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_FireInfos",
+          "cpp_type": "FSGCharSyncRepInfo_FireInfos"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "FireInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "FireInfos",
+          "cpp_type": "FSGRelevancyFireRepInfo3P"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "Shots",
+          "cpp_type": "FSGFireShots"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "LaunchLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "ShotLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "FSGBulletPath"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "InitDirection",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "PathPoints",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "PathPoints",
+          "cpp_type": "FSGPointDamageEvent"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "DamageTypeEnum",
+          "cpp_type": "EDamageTypeEnum"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "BulletID",
+          "cpp_type": "FSGBulletID"
+        },
+        {
+          "owner": "SGBulletID",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGBulletID",
+          "field": "ShotIndex",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "Impulse",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitGroup",
+          "cpp_type": "EHitGroupType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "GrenadeDamageType",
+          "cpp_type": "ESGGrenadeDamageType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "AmmoClass",
+          "cpp_type": "TSubclassOf<AActor> "
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HeadHitSubGroup",
+          "cpp_type": "EHeadHitSubGroupType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "CaptureWeaponZoomType",
+          "cpp_type": "ESGZoomType"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "FireModeNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitFlags",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bIsBestHit",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "ImportantLocations",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "ImportantLocations",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "BulletInfo",
+          "cpp_type": "FBulletInfo"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "CurSpeed",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "DropDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "SpawnLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "FlyDistance",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "FlyTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "BulletInfo",
+          "field": "DamageScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "HitMovableArmor",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsCrouch",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsProne",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "bTakerIsDBNO",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPointDamageEvent",
+          "field": "TakerMoveReceivedTimeDelta",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "AmmoID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "ExpiredTimeOnServer",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "bFireEnd",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "bIsReadyForNextFire",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "ShootingMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "FireIntervalShotNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "ProjectileID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "AmmoCount",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "CurrWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "Count",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Weapon",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Weapon",
+          "cpp_type": "FSGCharSyncRepInfo_Weapon"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "WeaponId",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "MuzzleId",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "WeaponType",
+          "cpp_type": "ESGWeaponType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "GunSilencerType",
+          "cpp_type": "ESGGunSilencerType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "SilencerScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "bAmplifierState",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_WeaponTactic",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_WeaponTactic",
+          "cpp_type": "FSGCharSyncRepInfo_WeaponTactic"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "bSwitchOpen",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "TacticInvIds",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "TacticInvIds",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Status",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Status",
+          "cpp_type": "FSGCharSyncRepInfo_Status"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "HealthType",
+          "cpp_type": "ECharacterHealthConditionType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsCompleteOverWeight",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsDBNO",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsLacked",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsLegOutOfEndurance",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsOverWeight",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "CoughState",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Net",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Net",
+          "cpp_type": "FSGCharSyncRepInfo_Net"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Net",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Net",
+          "field": "IsRepPaused",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Debug",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Debug",
+          "cpp_type": "FSGCharSyncRepInfo_DEBUG"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_DEBUG",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_DEBUG",
+          "field": "PVSVisibility",
+          "cpp_type": "float"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0xA3A1058E",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Move",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Move",
+          "cpp_type": "FSGCharSyncRepInfo_Move"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Location",
+          "cpp_type": "FVector_LE"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Velocity",
+          "cpp_type": "FVector_LE"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Move",
+          "field": "Rotation",
+          "cpp_type": "FRotator"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Pitch",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Yaw",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Rotator",
+          "field": "Roll",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Team",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Team",
+          "cpp_type": "FSGCharSyncRepInfo_Team"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "TeamIndex",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "IsTeammate",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "FactionType",
+          "cpp_type": "EFactionType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Team",
+          "field": "FactionRelationType",
+          "cpp_type": "EFactionRelationType"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Pose",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Pose",
+          "cpp_type": "FSGCharSyncRepInfo_Pose"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "MovePose",
+          "cpp_type": "ESGCharRelevancyMovePose"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Pose",
+          "field": "bSilentWalk",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Behavior",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Behavior",
+          "cpp_type": "FSGCharSyncRepInfo_Behavior"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "BehaviorCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Behavior",
+          "cpp_type": "ESGCharRelevancyBehavior"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Content",
+          "cpp_type": "FString"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Param1",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Behavior",
+          "field": "Param2",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_FireInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_FireInfos",
+          "cpp_type": "FSGCharSyncRepInfo_FireInfos"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "FireInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "FireInfos",
+          "cpp_type": "FSGRelevancyFireRepInfo3P"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "FireID",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "Shots",
+          "cpp_type": "FSGFireShots"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "LaunchLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "ShotLocation",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGFireShots",
+          "field": "BulletPaths",
+          "cpp_type": "FSGBulletPath"
+        },
+        {
+          "owner": "SGBulletPath",
+          "field": "InitDirection",
+          "cpp_type": "FVector"
+        },
+        {
+          "owner": "Vector",
+          "field": "X",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Y",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "Vector",
+          "field": "Z",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "AmmoID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "bFireEnd",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "bIsReadyForNextFire",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "ShootingMode",
+          "cpp_type": "ESGWeaponShootingMode"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "FireIntervalShotNum",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "ProjectileID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGRelevancyFireRepInfo3P",
+          "field": "AmmoCount",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "CurrWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_FireInfos",
+          "field": "Count",
+          "cpp_type": "uint32"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Weapon",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Weapon",
+          "cpp_type": "FSGCharSyncRepInfo_Weapon"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "WeaponId",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "MuzzleId",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "WeaponType",
+          "cpp_type": "ESGWeaponType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "GunSilencerType",
+          "cpp_type": "ESGGunSilencerType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "SilencerScale",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Weapon",
+          "field": "bAmplifierState",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_WeaponTactic",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_WeaponTactic",
+          "cpp_type": "FSGCharSyncRepInfo_WeaponTactic"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "bSwitchOpen",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "TacticInvIds",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_WeaponTactic",
+          "field": "TacticInvIds",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Status",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Status",
+          "cpp_type": "FSGCharSyncRepInfo_Status"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "HealthType",
+          "cpp_type": "ECharacterHealthConditionType"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsCompleteOverWeight",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsDBNO",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsLacked",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsLegOutOfEndurance",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "IsOverWeight",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Status",
+          "field": "CoughState",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Net",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Net",
+          "cpp_type": "FSGCharSyncRepInfo_Net"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Net",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_Net",
+          "field": "IsRepPaused",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Debug",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGPlayerState3PRelevancyComponent",
+          "field": "CharSyncRepInfos_Debug",
+          "cpp_type": "FSGCharSyncRepInfo_DEBUG"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_DEBUG",
+          "field": "gid",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "SGCharSyncRepInfo_DEBUG",
+          "field": "PVSVisibility",
+          "cpp_type": "float"
+        }
+      ]
+    }
+  ]
+}

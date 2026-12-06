@@ -1,0 +1,652 @@
+{
+  "class": "SGCharacterWeaponManagerComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0x3C3A9122",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "EmptyHand",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LeftHandWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentWeaponChangeInfo",
+          "cpp_type": "FSGWeaponChangedInfo"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "DestWeapon",
+          "cpp_type": "TWeakObjectPtr<ASGInventory>"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "LastWeapon",
+          "cpp_type": "TWeakObjectPtr<ASGInventory>"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "CharacterMontageParams",
+          "cpp_type": "FSGMontagePlayParams"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontagePath",
+          "cpp_type": "TSoftObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "Montage",
+          "cpp_type": "TWeakObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontageHardPtr",
+          "cpp_type": "UAnimMontage*"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "SectionName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "PlayRate",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "StartTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "bImmediatelyUpdate",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "WeaponMontageParams",
+          "cpp_type": "FSGMontagePlayParams"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontagePath",
+          "cpp_type": "TSoftObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "Montage",
+          "cpp_type": "TWeakObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontageHardPtr",
+          "cpp_type": "UAnimMontage*"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "SectionName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "PlayRate",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "StartTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "bImmediatelyUpdate",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "BlendOutTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "BlendInTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "PlayMontageFirst",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bDisableBlendIn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bDisableBlendOut",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bUseTacticalTrans",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentThrowWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentSpecialWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LastUsedWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LastUsedWeaponWhenUseInventory",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bInfiniteAmmo",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bInfiniteReload",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bEnableAutoGive",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioShowSpecificAmmoInfo",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioInfiniteAmmoForAssist",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioDashUnfillMagazine",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "AutoReload",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bReloadAutoFillBullet",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BlindPlayerByFlashLight",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "ReplicatedSwitchWeaponIntent",
+          "cpp_type": "FSGSwitchWeaponIntent"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "PredKey",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bConfirmedByServer",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bTakeUpWeapon",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "DestWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "DestLeftHandWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bLastWeaponDropped",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "FinishTimeStamp",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bKillSwitchWeapon",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "RejectReason",
+          "cpp_type": "ESwitchWeaponIntentRejectReason"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "Type",
+          "cpp_type": "ESwitchWeaponIntentType"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "ReplicatedHandState",
+          "cpp_type": "ESGHandState"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "RepHoldingInventory",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "KillHistoryData",
+          "cpp_type": "FKillHistory"
+        },
+        {
+          "owner": "KillHistory",
+          "field": "Items",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "KillHistory",
+          "field": "Items",
+          "cpp_type": "FKillHistoryItem"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KillerGID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KilledGID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "WeaponId",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "WeaponType",
+          "cpp_type": "ESGWeaponType"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KillTime",
+          "cpp_type": "FDateTime"
+        },
+        {
+          "owner": "KillHistory",
+          "field": "OwnerCharacter",
+          "cpp_type": "ASGCharacter*"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0x84317628",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "EmptyHand",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LeftHandWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentWeaponChangeInfo",
+          "cpp_type": "FSGWeaponChangedInfo"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "DestWeapon",
+          "cpp_type": "TWeakObjectPtr<ASGInventory>"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "LastWeapon",
+          "cpp_type": "TWeakObjectPtr<ASGInventory>"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "CharacterMontageParams",
+          "cpp_type": "FSGMontagePlayParams"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontagePath",
+          "cpp_type": "TSoftObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "Montage",
+          "cpp_type": "TWeakObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontageHardPtr",
+          "cpp_type": "UAnimMontage*"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "SectionName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "PlayRate",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "StartTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "bImmediatelyUpdate",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "WeaponMontageParams",
+          "cpp_type": "FSGMontagePlayParams"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontagePath",
+          "cpp_type": "TSoftObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "Montage",
+          "cpp_type": "TWeakObjectPtr<UAnimMontage>"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "MontageHardPtr",
+          "cpp_type": "UAnimMontage*"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "SectionName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "PlayRate",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "StartTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGMontagePlayParams",
+          "field": "bImmediatelyUpdate",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "BlendOutTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "BlendInTime",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "PlayMontageFirst",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bDisableBlendIn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bDisableBlendOut",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGWeaponChangedInfo",
+          "field": "bUseTacticalTrans",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentThrowWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "CurrentSpecialWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LastUsedWeapon",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "LastUsedWeaponWhenUseInventory",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bInfiniteAmmo",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bInfiniteReload",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bEnableAutoGive",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioShowSpecificAmmoInfo",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioInfiniteAmmoForAssist",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BioDashUnfillMagazine",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "AutoReload",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "bReloadAutoFillBullet",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "BlindPlayerByFlashLight",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "ReplicatedSwitchWeaponIntent",
+          "cpp_type": "FSGSwitchWeaponIntent"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "PredKey",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bConfirmedByServer",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bTakeUpWeapon",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "DestWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "DestLeftHandWeap",
+          "cpp_type": "ASGWeapon*"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bLastWeaponDropped",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "FinishTimeStamp",
+          "cpp_type": "float"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "bKillSwitchWeapon",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "RejectReason",
+          "cpp_type": "ESwitchWeaponIntentRejectReason"
+        },
+        {
+          "owner": "SGSwitchWeaponIntent",
+          "field": "Type",
+          "cpp_type": "ESwitchWeaponIntentType"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "ReplicatedHandState",
+          "cpp_type": "ESGHandState"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "RepHoldingInventory",
+          "cpp_type": "ASGInventory*"
+        },
+        {
+          "owner": "SGCharacterWeaponManagerComponent",
+          "field": "KillHistoryData",
+          "cpp_type": "FKillHistory"
+        },
+        {
+          "owner": "KillHistory",
+          "field": "Items",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "KillHistory",
+          "field": "Items",
+          "cpp_type": "FKillHistoryItem"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KillerGID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KilledGID",
+          "cpp_type": "uint64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "WeaponId",
+          "cpp_type": "int64"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "WeaponType",
+          "cpp_type": "ESGWeaponType"
+        },
+        {
+          "owner": "KillHistoryItem",
+          "field": "KillTime",
+          "cpp_type": "FDateTime"
+        }
+      ]
+    }
+  ]
+}

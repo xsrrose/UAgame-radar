@@ -1,0 +1,142 @@
+{
+  "class": "SGInventoryHelmetSwitchComponent",
+  "candidates": [
+    {
+      "skip_rep_skip": false,
+      "checksum": "0xA92C1DB9",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGInventorySwitchComponent",
+          "field": "TacticalInvStateInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGInventorySwitchComponent",
+          "field": "TacticalInvStateInfos",
+          "cpp_type": "FTacticalInvStateInfo"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "TacticTag",
+          "cpp_type": "FGameplayTag"
+        },
+        {
+          "owner": "GameplayTag",
+          "field": "TagName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "AttachedTacticalComponents",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "AttachedTacticalComponents",
+          "cpp_type": "USGInventoryTacticComponent*"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bShouldEnableSwitch",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bSwitchStateOn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bTacticalInvsActive",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bCachedSwitchStateOn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bCachedShouldEnableSwitch",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "CachedAttachedTacticalInvsCount",
+          "cpp_type": "int32"
+        },
+        {
+          "owner": "SGInventoryHelmetSwitchComponent",
+          "field": "CurrentEnabledHeadwearType",
+          "cpp_type": "ESGMainHeadwearType"
+        }
+      ]
+    },
+    {
+      "skip_rep_skip": true,
+      "checksum": "0x4AEA9E18",
+      "trace": [
+        {
+          "owner": "ActorComponent",
+          "field": "bReplicates",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "ActorComponent",
+          "field": "bIsActive",
+          "cpp_type": "uint8"
+        },
+        {
+          "owner": "SGInventorySwitchComponent",
+          "field": "TacticalInvStateInfos",
+          "cpp_type": "TArray"
+        },
+        {
+          "owner": "SGInventorySwitchComponent",
+          "field": "TacticalInvStateInfos",
+          "cpp_type": "FTacticalInvStateInfo"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "TacticTag",
+          "cpp_type": "FGameplayTag"
+        },
+        {
+          "owner": "GameplayTag",
+          "field": "TagName",
+          "cpp_type": "FName"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bShouldEnableSwitch",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bSwitchStateOn",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "TacticalInvStateInfo",
+          "field": "bTacticalInvsActive",
+          "cpp_type": "bool"
+        },
+        {
+          "owner": "SGInventoryHelmetSwitchComponent",
+          "field": "CurrentEnabledHeadwearType",
+          "cpp_type": "ESGMainHeadwearType"
+        }
+      ]
+    }
+  ]
+}
