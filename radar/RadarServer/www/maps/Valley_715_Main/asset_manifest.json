@@ -1,0 +1,587 @@
+{
+  "mapId": "Valley_715_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "B1",
+      "extent": [
+        0,
+        -1771.5,
+        4034.5,
+        0
+      ],
+      "size": [
+        16138,
+        7086
+      ],
+      "png": "B1.png",
+      "sha256": "7968161dabf02bf95eddfd0dc1d9e4d254f01a0e8d27b3dcb91c8136fec74049",
+      "inputs": [
+        {
+          "building": "bunker01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\bunker01_a\\1F.png",
+          "extent": [
+            1819.375,
+            -901.875,
+            1858.375,
+            -869.375
+          ],
+          "floor": "1F",
+          "sha256": "97e9dd88aab5a47e37e2128f65b91be06cde1ebdb234d94254fb8022119148dc"
+        },
+        {
+          "building": "val_factory01_a",
+          "image": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\supplemental\\val_factory01_a_B1.png",
+          "extent": [
+            1963.5,
+            -468.5,
+            2080.125,
+            -359.0
+          ],
+          "floor": "B1",
+          "sha256": "31071c777bee35eb17366c4f1a6a0edb8651d15d00ed2d821ea7f56e79bdbae1"
+        },
+        {
+          "building": "val_theater01_a",
+          "image": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\supplemental\\val_theater01_a_B1.png",
+          "extent": [
+            2268.625,
+            -717.0,
+            2321.25,
+            -659.375
+          ],
+          "floor": "B1",
+          "sha256": "1e036b7ef745e1a31d91f7104d686e1e9b8e7353e3e66dfdc7a57b22e002eff7"
+        }
+      ],
+      "levels": [
+        {
+          "z": 2,
+          "columns": 4,
+          "rows": 2,
+          "resolution": 4.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 3,
+          "columns": 8,
+          "rows": 4,
+          "resolution": 2.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 4,
+          "columns": 16,
+          "rows": 7,
+          "resolution": 1.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 5,
+          "columns": 32,
+          "rows": 14,
+          "resolution": 0.5,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 6,
+          "columns": 63,
+          "rows": 28,
+          "resolution": 0.25,
+          "pixelScale": 1.0
+        }
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "1F",
+      "extent": [
+        0,
+        -1771.5,
+        4034.5,
+        0
+      ],
+      "size": [
+        16138,
+        7086
+      ],
+      "png": "1F.png",
+      "sha256": "50ac6fe14778bf09fbc7d992f7121bd50cf847feff81acd2da2f112d6c41c9c0",
+      "inputs": [
+        {
+          "building": "pub_bunker03",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\pub_bunker03\\1F.png",
+          "extent": [
+            1116.25,
+            -1201.625,
+            1140.375,
+            -1176.75
+          ],
+          "floor": "1F",
+          "sha256": "0eec6822312afde17328566ae04ac432dfffa15485fdeaaa27a720c9d18f13dc"
+        },
+        {
+          "building": "pub_warehouse03",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\pub_warehouse03\\1F.png",
+          "extent": [
+            2903.0,
+            -749.125,
+            2925.875,
+            -723.625
+          ],
+          "floor": "1F",
+          "sha256": "00864a6c4c0fc0967cd3e85b016b2f763e90183fbe926c20d0c77f8ea0edb2e8"
+        },
+        {
+          "building": "sm_env_pub_warehouse01_01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\sm_env_pub_warehouse01_01_01\\1F.png",
+          "extent": [
+            1145.625,
+            -909.375,
+            1180.125,
+            -874.25
+          ],
+          "floor": "1F",
+          "sha256": "c36129212651e5040bbab5ab76f6e358b97f4eb2f43a9aa649cbde4769b5fe2e"
+        },
+        {
+          "building": "sm_env_pub_warehouse01_01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\sm_env_pub_warehouse01_01_02\\1F.png",
+          "extent": [
+            1206.875,
+            -930.625,
+            1239.625,
+            -911.875
+          ],
+          "floor": "1F",
+          "sha256": "573f13fca9671412599cdb75ce3b7a926ff0ffe3773beca456dcb9319c639796"
+        },
+        {
+          "building": "smallbuilding02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\smallbuilding02_a\\1F.png",
+          "extent": [
+            2436.375,
+            -526.5,
+            2468.0,
+            -493.875
+          ],
+          "floor": "1F",
+          "sha256": "1a4a4ebba817da002550237bb372e409c3df1d0e5f2396a964a6c2bc3cafe6c5"
+        },
+        {
+          "building": "val_portwarehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_portwarehouse01_a\\1F.png",
+          "extent": [
+            1428.5,
+            -1451.625,
+            1512.75,
+            -1301.625
+          ],
+          "floor": "1F",
+          "sha256": "430bfad4aeb1c6049a9a87248374fd31df843af2ab50dca9034f6c08b1179f98"
+        },
+        {
+          "building": "val_portwarehouse04_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_portwarehouse04_a\\1F.png",
+          "extent": [
+            1551.25,
+            -1373.875,
+            1569.375,
+            -1338.875
+          ],
+          "floor": "1F",
+          "sha256": "9e4724eeca6a0ba4ab4a82e93c7516defdc0885f0cc1cb7c87d4cce2b9a4e946"
+        },
+        {
+          "building": "val_privatehouse12_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_privatehouse12_a_01\\1F.png",
+          "extent": [
+            2405.375,
+            -737.875,
+            2445.75,
+            -697.25
+          ],
+          "floor": "1F",
+          "sha256": "3b2578cc6058c8a17e816c2fcd7e1e8991f49161732660b6db3ee51c44313fe8"
+        },
+        {
+          "building": "val_privatehouse12_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_privatehouse12_a_02\\1F.png",
+          "extent": [
+            2352.75,
+            -818.0,
+            2377.25,
+            -794.5
+          ],
+          "floor": "1F",
+          "sha256": "3a25700370f1739de9d20be23f74b6c978ba110b7f2972454616179a757edeb3"
+        },
+        {
+          "building": "val_smallbuilding04_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding04_a_01\\1F.png",
+          "extent": [
+            2092.0,
+            -908.125,
+            2118.125,
+            -887.25
+          ],
+          "floor": "1F",
+          "sha256": "e47eab44b8a54b58cae72797872b3a93ca3a3eb76e735e978eb46c13aaba6f78"
+        },
+        {
+          "building": "val_smallbuilding04_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding04_a_02\\1F.png",
+          "extent": [
+            2024.75,
+            -961.875,
+            2048.125,
+            -934.125
+          ],
+          "floor": "1F",
+          "sha256": "bf2d3e4a0d49971bfe2f964423b5ad29ff08cd4002f523b38230524cd922d040"
+        },
+        {
+          "building": "val_smallbuilding05_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding05_a_01\\1F.png",
+          "extent": [
+            2093.75,
+            -981.0,
+            2122.125,
+            -954.75
+          ],
+          "floor": "1F",
+          "sha256": "d663509d2584b306125b4bfe993aa4646ed7f399d322f24753eb13263adcbf84"
+        },
+        {
+          "building": "val_smallbuilding05_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding05_a_02\\1F.png",
+          "extent": [
+            2083.625,
+            -1005.375,
+            2101.875,
+            -991.25
+          ],
+          "floor": "1F",
+          "sha256": "10ca2a00d440820e0d97a6bf97024bca5c79edad68aa1a5b9507222128235235"
+        },
+        {
+          "building": "val_smallbuilding06_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding06_a\\1F.png",
+          "extent": [
+            2653.5,
+            -890.75,
+            2671.25,
+            -871.625
+          ],
+          "floor": "1F",
+          "sha256": "6dbb46148dcec4517521a0786ae5fbc93ac2a99893026b9269cb545f983a66ab"
+        },
+        {
+          "building": "val_smallbuilding07_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_smallbuilding07_a\\1F.png",
+          "extent": [
+            2342.875,
+            -979.25,
+            2369.75,
+            -960.25
+          ],
+          "floor": "1F",
+          "sha256": "6958cb7f3e2ecadf36090fd98afde6d88eacc76c326cca23bf1166077332432f"
+        },
+        {
+          "building": "val_villa01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa01_a\\1F.png",
+          "extent": [
+            1959.875,
+            -1293.25,
+            2014.125,
+            -1246.875
+          ],
+          "floor": "1F",
+          "sha256": "6ebec9a23474947e0f252eaf397bdebcc477fbb039258ef4cfab5634ddfabca0"
+        },
+        {
+          "building": "val_villa02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa02_a\\1F.png",
+          "extent": [
+            1974.625,
+            -1342.25,
+            2040.5,
+            -1288.0
+          ],
+          "floor": "1F",
+          "sha256": "caccbb9f4f4c0aa87eb884f17e2baa68c3f1981526643015760445720cef029f"
+        },
+        {
+          "building": "val_villa04_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa04_a\\1F.png",
+          "extent": [
+            2050.75,
+            -1243.125,
+            2095.125,
+            -1207.875
+          ],
+          "floor": "1F",
+          "sha256": "ab66861b79da9907fc794c789d87f2346ec79ff40fb6e766d1c00ba48e42b359"
+        },
+        {
+          "building": "val_villa05_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa05_a\\1F.png",
+          "extent": [
+            1974.625,
+            -1400.75,
+            2015.625,
+            -1357.5
+          ],
+          "floor": "1F",
+          "sha256": "be84a542e0bc105b6f9a6f4256b480e427fc34bf97dce60a1f373ac06e5d93eb"
+        },
+        {
+          "building": "val_woodhouse01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_woodhouse01_a_01\\1F.png",
+          "extent": [
+            3078.375,
+            -1055.375,
+            3148.75,
+            -984.0
+          ],
+          "floor": "1F",
+          "sha256": "e316769311f09870849a5c6a80fc4d1e27fd78579fe5ed5c6bafa1f735ca0c59"
+        },
+        {
+          "building": "val_woodhouse01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_woodhouse01_a_02\\1F.png",
+          "extent": [
+            3169.375,
+            -1046.625,
+            3195.875,
+            -1028.875
+          ],
+          "floor": "1F",
+          "sha256": "231f1d16ed2d256d81c5b3e102c98acfdd4ee7139c4230e77b965fa2a8021450"
+        },
+        {
+          "building": "val_factory01_a",
+          "image": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\supplemental\\val_factory01_a_1F.png",
+          "extent": [
+            1951.75,
+            -475.0,
+            2075.125,
+            -346.5
+          ],
+          "floor": "1F",
+          "sha256": "5e9aa57d2cca18a0b5c5668996d2de4e46919fa226e1b6b7618d0e5f36ba2ec5"
+        },
+        {
+          "building": "val_theater01_a",
+          "image": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\supplemental\\val_theater01_a_1F.png",
+          "extent": [
+            2270.0,
+            -738.875,
+            2320.875,
+            -659.875
+          ],
+          "floor": "1F",
+          "sha256": "5e6c568df2f8138516f25d951ea5a59c59bafe67be065acf59cb1602a6912b4c"
+        }
+      ],
+      "levels": [
+        {
+          "z": 2,
+          "columns": 4,
+          "rows": 2,
+          "resolution": 4.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 3,
+          "columns": 8,
+          "rows": 4,
+          "resolution": 2.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 4,
+          "columns": 16,
+          "rows": 7,
+          "resolution": 1.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 5,
+          "columns": 32,
+          "rows": 14,
+          "resolution": 0.5,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 6,
+          "columns": 63,
+          "rows": 28,
+          "resolution": 0.25,
+          "pixelScale": 1.0
+        }
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "2F",
+      "extent": [
+        0,
+        -1771.5,
+        4034.5,
+        0
+      ],
+      "size": [
+        16138,
+        7086
+      ],
+      "png": "2F.png",
+      "sha256": "c42201cf0296a0c5b285b4ecd0d13f80280cc6a73ee219cf9750e22f5f782bdd",
+      "inputs": [
+        {
+          "building": "val_portwarehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_portwarehouse01_a\\2F.png",
+          "extent": [
+            1428.5,
+            -1451.625,
+            1512.75,
+            -1301.625
+          ],
+          "floor": "2F",
+          "sha256": "00f3885744e8cb04662c1d738842b0d1fe4f5d637deb076efd7477f9e350ef5a"
+        },
+        {
+          "building": "val_villa01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa01_a\\2F.png",
+          "extent": [
+            1959.875,
+            -1293.25,
+            2014.125,
+            -1246.875
+          ],
+          "floor": "2F",
+          "sha256": "2faa5aaedf73065759dbd37a67da8b2d441a9af695c6df75cc9683740cf88d1d"
+        },
+        {
+          "building": "val_villa02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa02_a\\2F.png",
+          "extent": [
+            1974.625,
+            -1342.25,
+            2040.5,
+            -1288.0
+          ],
+          "floor": "2F",
+          "sha256": "868dac41dd7eb909b0ad7172e081d6b557465b1bef82e6cfb248bdb377235138"
+        },
+        {
+          "building": "val_villa05_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Valley_715_Main\\pak-buildings\\buildings\\val_villa05_a\\2F.png",
+          "extent": [
+            1974.625,
+            -1400.75,
+            2015.625,
+            -1357.5
+          ],
+          "floor": "2F",
+          "sha256": "6fb6d16b3877387454cc3fe2b8b2ac0fd921a2428c53bc059c8cff1e2dec6074"
+        },
+        {
+          "building": "val_factory01_a",
+          "image": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\supplemental\\val_factory01_a_2F.png",
+          "extent": [
+            1950.75,
+            -475.25,
+            2109.75,
+            -346.0
+          ],
+          "floor": "2F",
+          "sha256": "3790e33120c46b94d80dc8097cde595038fe4027137231b14af069bbf5879f56"
+        }
+      ],
+      "levels": [
+        {
+          "z": 2,
+          "columns": 4,
+          "rows": 2,
+          "resolution": 4.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 3,
+          "columns": 8,
+          "rows": 4,
+          "resolution": 2.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 4,
+          "columns": 16,
+          "rows": 7,
+          "resolution": 1.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 5,
+          "columns": 32,
+          "rows": 14,
+          "resolution": 0.5,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 6,
+          "columns": 63,
+          "rows": 28,
+          "resolution": 0.25,
+          "pixelScale": 1.0
+        }
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ],
+  "unmappedSourceFloors": [],
+  "base": {
+    "origin": [
+      0,
+      0
+    ],
+    "extent": [
+      0,
+      -1764,
+      4019.5,
+      0
+    ],
+    "baseResolution": 0.25,
+    "minZoom": 2,
+    "pixelScale": 1.0
+  },
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      0,
+      -1771.5,
+      4034.5,
+      0
+    ],
+    "size": [
+      16138,
+      7086
+    ],
+    "order": [
+      "B1",
+      "1F",
+      "2F"
+    ]
+  }
+}

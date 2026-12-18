@@ -1,0 +1,729 @@
+{
+  "mapId": "Terminal_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "B1",
+      "extent": [
+        0,
+        -2048,
+        4096,
+        0
+      ],
+      "size": [
+        16380,
+        8190
+      ],
+      "png": "B1.png",
+      "sha256": "944f228eb73e03886eb5625ae700fb1020d6136dba1511d4cab8ec9864a35e74",
+      "inputs": [
+        {
+          "building": "term_center01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_center01_01\\B1.png",
+          "extent": [
+            1739.1473388671875,
+            -1088.4199717825772,
+            1951.79139607673,
+            -815.8618774414062
+          ],
+          "floor": "B1",
+          "sha256": "7821583b971a4f33353f8f5065fb102b2a94ff579a2250604a82c8b1cf14285f"
+        },
+        {
+          "building": "term_center01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_center01_02\\B1.png",
+          "extent": [
+            2155.296023893312,
+            -988.9017406147875,
+            2344.5837615430673,
+            -815.8618774414062
+          ],
+          "floor": "B1",
+          "sha256": "ecedc35bae2b5c398e756674372f5ede62bfd53eefd1b73d880d3d9c442a4f24"
+        },
+        {
+          "building": "term_center01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_center01_03\\B1.png",
+          "extent": [
+            2011.5023347774038,
+            -895.6795608065927,
+            2083.8053761972674,
+            -881.6657690707202
+          ],
+          "floor": "B1",
+          "sha256": "95fc8ddb5590e4f008636ce453856bb734c0e96044be2271b8f002769065e0fe"
+        },
+        {
+          "building": "term_center01_05",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_center01_05\\B1.png",
+          "extent": [
+            1739.1473388671875,
+            -1206.420160167242,
+            1746.255783950601,
+            -1112.3855866352285
+          ],
+          "floor": "B1",
+          "sha256": "065302f6e0c4ecfccf9689f704ca65c27e534693683ed8fbd5c544fd3b653418"
+        },
+        {
+          "building": "term_openarea01_08",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_08\\B1.png",
+          "extent": [
+            1615.205810546875,
+            -1170.9283733366328,
+            1766.3383193462726,
+            -963.121173737461
+          ],
+          "floor": "B1",
+          "sha256": "a875d7047c558203bf870e80d432885c09adc0c5efe9e8bb079b072a4ef45b10"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "runtimeWebPSize": [
+        8192,
+        4096
+      ]
+    },
+    {
+      "mode": "1F",
+      "extent": [
+        0,
+        -2048,
+        4096,
+        0
+      ],
+      "size": [
+        16380,
+        8190
+      ],
+      "png": "1F.png",
+      "sha256": "69ba905805ceffa88c2028424eb48b970a0a26bd0d6f835951ad206495d54779",
+      "inputs": [
+        {
+          "building": "term_busstation01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_busstation01_01\\1F.png",
+          "extent": [
+            1963.8134765625,
+            -1446.9515232828116,
+            2160.472494094998,
+            -1350.6036376953125
+          ],
+          "floor": "1F",
+          "sha256": "77278db0ac8596caf37f05852c6a84b9485bbda414a182558d0370ed7343a1a9"
+        },
+        {
+          "building": "term_busstation01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_busstation01_02\\1F.png",
+          "extent": [
+            2303.149362964997,
+            -1528.949723782811,
+            2350.9816465899967,
+            -1479.8874671503115
+          ],
+          "floor": "1F",
+          "sha256": "940d66b6a30fd3651dec077bcf9e03d1216ca92b3a722a8a61d69b39e3a6db94"
+        },
+        {
+          "building": "term_experience01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_experience01_01\\1F.png",
+          "extent": [
+            1416.2021484375,
+            -996.5080534599999,
+            1478.2474534824994,
+            -982.568359375
+          ],
+          "floor": "1F",
+          "sha256": "07172ee852cde47a3d9b5a614663238de35a317cae283aae52fa639021ef251a"
+        },
+        {
+          "building": "term_experience01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_experience01_02\\1F.png",
+          "extent": [
+            1492.1871475674993,
+            -1080.1462179699993,
+            1507.0834873249992,
+            -987.8982424075
+          ],
+          "floor": "1F",
+          "sha256": "8985a10c5d242b49243120091fc20c54450c9ff96b1c94ce638150ea45ef96ef"
+        },
+        {
+          "building": "term_experience01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_experience01_03\\1F.png",
+          "extent": [
+            1446.2681552874997,
+            -1209.020056422498,
+            1530.9996291374991,
+            -1078.7795812949992
+          ],
+          "floor": "1F",
+          "sha256": "0644bea81417872ab59ab2e17ceaa1c13e162dd7815832d3eae1e6e7d9759b6c"
+        },
+        {
+          "building": "term_freight01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_freight01_01\\1F.png",
+          "extent": [
+            2640.836721749568,
+            -1321.3208500142523,
+            2800.1883863004437,
+            -1091.3215278022074
+          ],
+          "floor": "1F",
+          "sha256": "4c9001ce4eb515e672cc70105996a72619ce1920c0d5bc5b8834d3557e775ae6"
+        },
+        {
+          "building": "term_freight01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_freight01_02\\1F.png",
+          "extent": [
+            2587.71950023261,
+            -1229.6366689800302,
+            2609.1066323285468,
+            -1120.7726605244814
+          ],
+          "floor": "1F",
+          "sha256": "cb712170ebef428471f0102a4c52c11178ae146cf634e89eef0a394d437ea9b9"
+        },
+        {
+          "building": "term_oildepot01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_oildepot01_01\\1F.png",
+          "extent": [
+            1788.2006550121873,
+            -327.12946312820276,
+            1848.196005044687,
+            -284.2170715332031
+          ],
+          "floor": "1F",
+          "sha256": "e2b246571caf86bba8a88231458e0ac9d71a239898eb5a4238a5d3f6343d4f0e"
+        },
+        {
+          "building": "term_oildepot01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_oildepot01_02\\1F.png",
+          "extent": [
+            1961.353521734686,
+            -315.51305139070286,
+            2012.6023970471854,
+            -306.2199220007029
+          ],
+          "floor": "1F",
+          "sha256": "566c7448d71f543cc8aa3d698d25a451fe9a3e7957786754037333d1c4a1abb7"
+        },
+        {
+          "building": "term_oildepot01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_oildepot01_03\\1F.png",
+          "extent": [
+            1961.353521734686,
+            -347.3556859182026,
+            2012.6023970471854,
+            -338.06255652820266
+          ],
+          "floor": "1F",
+          "sha256": "1872b1c5eafaf4248bad987dba30b996a7da0e8101086173f627070366a781c5"
+        },
+        {
+          "building": "term_oildepot01_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_oildepot01_04\\1F.png",
+          "extent": [
+            1767.8377685546875,
+            -490.3058821232014,
+            1789.4306280196872,
+            -457.7799292582017
+          ],
+          "floor": "1F",
+          "sha256": "e475659e2a3dd273c8c89258c8c699529d66fda0623992ab7fc61b88824463aa"
+        },
+        {
+          "building": "term_openarea01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_01\\1F.png",
+          "extent": [
+            2441.223143122893,
+            -556.9525563390798,
+            2498.5492671502507,
+            -503.8607482910156
+          ],
+          "floor": "1F",
+          "sha256": "a983616a5a5fb1df131c5fe9da188a8411829044015059b5d810a743d09e0224"
+        },
+        {
+          "building": "term_openarea01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_02\\1F.png",
+          "extent": [
+            2438.291693598767,
+            -735.4452606969892,
+            2541.2181435569773,
+            -627.3073449181098
+          ],
+          "floor": "1F",
+          "sha256": "ff31f36514fff4edb9b9c5f2c77ef467429e9ce693c1f7c63deb5c81e7e2c44e"
+        },
+        {
+          "building": "term_openarea01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_03\\1F.png",
+          "extent": [
+            2349.0453414198123,
+            -841.9545934069095,
+            2476.400537412408,
+            -703.850749159184
+          ],
+          "floor": "1F",
+          "sha256": "d4ba6c94983835637ace06bb723e2fdd422c3a56b14aac6f2e073a9693f2f8dc"
+        },
+        {
+          "building": "term_openarea01_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_04\\1F.png",
+          "extent": [
+            1835.715958083927,
+            -885.6006196550113,
+            2022.3515777866314,
+            -788.8627853588453
+          ],
+          "floor": "1F",
+          "sha256": "31cfc07d809e1efd206c30969d9f7575c4b5b32ebab142ffa5624375cbfd6556"
+        },
+        {
+          "building": "term_openarea01_05",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_05\\1F.png",
+          "extent": [
+            2192.049933572162,
+            -894.3949682273901,
+            2240.2559924133493,
+            -845.8631927724111
+          ],
+          "floor": "1F",
+          "sha256": "5f13d7eba43fa1b8dd82e30f1ddd522a5343ccf986d1d923f8b8c76ad7ef0d00"
+        },
+        {
+          "building": "term_openarea01_06",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_06\\1F.png",
+          "extent": [
+            2232.438793682346,
+            -936.0866947927411,
+            2281.6220023649084,
+            -886.9034861101786
+          ],
+          "floor": "1F",
+          "sha256": "43e9e7a2f87c00ac756462f66c9ed3dcc753f96b3069314ec0dbdb78a146d0e5"
+        },
+        {
+          "building": "term_openarea01_07",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_07\\1F.png",
+          "extent": [
+            1765.0354528911055,
+            -1004.8129003028121,
+            1834.41309162876,
+            -906.4464829376868
+          ],
+          "floor": "1F",
+          "sha256": "10bcda199db6d9741c427d708ccdbb4de8ec314dfbde995785b8977b1a573a64"
+        },
+        {
+          "building": "term_openarea01_08",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_08\\1F.png",
+          "extent": [
+            1615.205810546875,
+            -1170.9283733366328,
+            1766.3383193462726,
+            -963.121173737461
+          ],
+          "floor": "1F",
+          "sha256": "13b25736b0cd3655a87349208156f17234e9f1f420d0fcb9063f4ec491526dc4"
+        },
+        {
+          "building": "term_openarea01_09",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_09\\1F.png",
+          "extent": [
+            2288.787767868328,
+            -1062.7904575577534,
+            2345.788175281894,
+            -983.3156037925529
+          ],
+          "floor": "1F",
+          "sha256": "0e856eaa81570ac06d3f5c9379038d1feda9a039b6400e33c4b66a75358b8628"
+        },
+        {
+          "building": "term_openarea01_10",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_10\\1F.png",
+          "extent": [
+            2289.11348448212,
+            -1223.0430315433216,
+            2370.5426379300716,
+            -1083.3106042266372
+          ],
+          "floor": "1F",
+          "sha256": "97f330ae5d32ab4e2be675ac00d5da9a9103e8ca483e9f784724d98f45bbb430"
+        },
+        {
+          "building": "term_openarea01_11",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_openarea01_11\\1F.png",
+          "extent": [
+            2153.2896565309375,
+            -1362.1240256324222,
+            2215.501529765172,
+            -1303.8207517636893
+          ],
+          "floor": "1F",
+          "sha256": "4103627f17b9e15e4dc74cdc34b94ed87617027a125d71a3999056b4b4301901"
+        },
+        {
+          "building": "term_terminals01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_01\\1F.png",
+          "extent": [
+            1471.9707616049936,
+            -1781.5301382338812,
+            2436.352601092795,
+            -1354.604109252279
+          ],
+          "floor": "1F",
+          "sha256": "27c67dcabd47a119300d53f64d200c22da5090a2d16027cf15d4921760132f10"
+        },
+        {
+          "building": "term_terminals01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_02\\1F.png",
+          "extent": [
+            1578.7022688503944,
+            -1448.8013113763336,
+            1636.4360378941697,
+            -1388.408750337121
+          ],
+          "floor": "1F",
+          "sha256": "bd215df34f8d5985d300434a9e14ace186d9a2e5cc19c8001366bc1a994e2808"
+        },
+        {
+          "building": "term_terminals01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_03\\1F.png",
+          "extent": [
+            1529.7045306487692,
+            -1486.4042267403715,
+            1584.7795076971074,
+            -1431.329249692033
+          ],
+          "floor": "1F",
+          "sha256": "eddec47187f958cee588f6b668e92ad4a96867c4accf232ee4a30ea254af7e13"
+        },
+        {
+          "building": "term_terminals01_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_04\\1F.png",
+          "extent": [
+            1674.0389532582076,
+            -1539.580066649112,
+            1737.4701337207766,
+            -1476.148886186543
+          ],
+          "floor": "1F",
+          "sha256": "c898f0068217911e441d1bb26db9ec515edf300045bdcee4c2db6bfdc742013b"
+        },
+        {
+          "building": "term_terminals01_05",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_05\\1F.png",
+          "extent": [
+            1670.6205064069316,
+            -1807.3584033324123,
+            1700.626873212578,
+            -1761.3992845541438
+          ],
+          "floor": "1F",
+          "sha256": "a8ff8b3d5ad7e2fd539138a83fe2ca315d0c8b8b8e5bd5a0772b64a750acf76c"
+        },
+        {
+          "building": "term_terminals01_06",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_06\\1F.png",
+          "extent": [
+            2395.3312388774807,
+            -1807.3584033324123,
+            2424.957778255208,
+            -1761.3992845541438
+          ],
+          "floor": "1F",
+          "sha256": "c7c07408ae74947a223f107244c9501d1c86c0f79d243852ff4dfc88523b2637"
+        },
+        {
+          "building": "term_terminals01_07",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_07\\1F.png",
+          "extent": [
+            2109.7010130819604,
+            -1780.0108285222032,
+            2217.1921751832,
+            -1763.6782491216613
+          ],
+          "floor": "1F",
+          "sha256": "5e96a90eb20b096d3152cc168b55638bf7c3b9a4e95e08650fe8ffcbaecd75e3"
+        },
+        {
+          "building": "term_terminals01_08",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_08\\1F.png",
+          "extent": [
+            1648.5905155875962,
+            -1950.933171086012,
+            2446.987769074543,
+            -1855.216659250279
+          ],
+          "floor": "1F",
+          "sha256": "488987288c7a0f3fb93ed31c3dde3d621eb165a292503fda9c12bac0a3585b51"
+        },
+        {
+          "nativeTextures": [
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_1F_BG3.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_1F_BG3.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "46e5991c20ed96abe584ba9a37788320c3064816e732d2828cdad3f6adf8a084",
+              "pngSha256": "b498eaa5f2e68a5116f2701955f4c947c3eda1895b1e253c743d94c6d36f5fc2",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_1F_BG1.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_1F_BG1.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "92c744f4019be9a2bb69435e71f7d8fb9e04c87a0611d9c8c1ec343fbd0f40c8",
+              "pngSha256": "b09a645161809cb51ee258bc571f93fa535508c366fe192d0645fb214485db1a",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_1F_BG4.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_1F_BG4.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "12d22c75d9a8f1231f4bc02cad55247c2e68a71ac949475a575e6daa72cd132e",
+              "pngSha256": "15285b54bca9d4db20e45f5d733486c07803a58d5f6dda8e298c265b49efc5d1",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_1F_BG2.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_1F_BG2.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "4c79f20fb576eef6afb8582a8d9acabc9c9dded1b6fba4c17e209cfeba13568c",
+              "pngSha256": "15e6925d1a7ae27a7d04c9a88c7e6a58cceaaae0ea6e87a2cb31f3c474add331",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            }
+          ],
+          "extent": [
+            1888.5,
+            -1261,
+            2211,
+            -905.5
+          ],
+          "nativePixelToMap": [
+            [
+              0.5019852197237481,
+              0.0,
+              -6.582978068292793
+            ],
+            [
+              0.0,
+              -0.5019513378914605,
+              3.943683718769992
+            ]
+          ],
+          "transparency": {
+            "method": "PAK LOD0 floor polygon exterior envelope; source holes filled for native raster context",
+            "source": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\manifest.json",
+            "sourceSha256": "f080f5516bd27364ccc9001028de1e8924939134fef19b6f5ad65769ab03103c",
+            "building": "term_center01_04",
+            "opaqueAreaFraction": 0.6872005800324905,
+            "nativeWallThreshold": 85,
+            "searchBandMapUnits": 25
+          }
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "runtimeWebPSize": [
+        8192,
+        4096
+      ]
+    },
+    {
+      "mode": "2F",
+      "extent": [
+        0,
+        -2048,
+        4096,
+        0
+      ],
+      "size": [
+        16380,
+        8190
+      ],
+      "png": "2F.png",
+      "sha256": "5f74cf49de3cb2de1b41dba9ae2690a9ab9e052d521ed45487a2a39c037e0489",
+      "inputs": [
+        {
+          "building": "term_busstation01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_busstation01_01\\2F.png",
+          "extent": [
+            1963.8134765625,
+            -1446.9515232828116,
+            2160.472494094998,
+            -1350.6036376953125
+          ],
+          "floor": "2F",
+          "sha256": "026ac8fffc433c812d1faee8f860e9c8915e78e77549603b624fdc8432b8d6bf"
+        },
+        {
+          "building": "term_terminals01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\buildings\\term_terminals01_01\\2F.png",
+          "extent": [
+            1471.9707616049936,
+            -1781.5301382338812,
+            2436.352601092795,
+            -1354.604109252279
+          ],
+          "floor": "2F",
+          "sha256": "7308d7ab8a8ce1e8b37db738d5e3967f278702f2f6dabd41862665860ac3f9e0"
+        },
+        {
+          "nativeTextures": [
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_2F_BG3.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_2F_BG3.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "9c13f29fab7a8e6aeea523f499319d288a589aeaefa84da00dda9ea23ef05f56",
+              "pngSha256": "b71c0d36457f20e05dc38e8ce678ef1f5f7f508c58df97eda884adb7c334f9e3",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_2F_BG1.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_2F_BG1.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "87874e237887b3d06dddd963efbae42388b9033df82b6f8faf673843e5a518f4",
+              "pngSha256": "a140cfbd8e82d0db9dc66eca888521d0c4f3cdcf59edf2e37768ae2f5997f5ed",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_2F_BG4.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_2F_BG4.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "281fb2229fdbc2a0e096b555dfb4b2758724e2a770cad157b726e96d6eabca96",
+              "pngSha256": "b2c4507e0ecf74d34e31c9d7566c1c3329c6910b04f0f45b97ee8eb730bd34ec",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Terminal_2F_BG2.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Terminal_2F_BG2.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "7fa88f8972676f1b491654a269d80fb294be78f8be7f00b5c06d8b7c86d4c24e",
+              "pngSha256": "74a998ef4ce11212a346ca96911fe9b7d619f71db363a5491614388ed624b649",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 1,
+              "first_mip": 0
+            }
+          ],
+          "extent": [
+            1888.5,
+            -1261,
+            2211,
+            -905.5
+          ],
+          "nativePixelToMap": [
+            [
+              0.5019852197237481,
+              0.0,
+              -6.582978068292793
+            ],
+            [
+              0.0,
+              -0.5019513378914605,
+              3.943683718769992
+            ]
+          ],
+          "transparency": {
+            "method": "PAK LOD0 floor polygon exterior envelope; source holes filled for native raster context",
+            "source": "D:\\UA\\3DRadar\\Map\\Terminal_Main\\pak-buildings\\manifest.json",
+            "sourceSha256": "f080f5516bd27364ccc9001028de1e8924939134fef19b6f5ad65769ab03103c",
+            "building": "term_center01_04",
+            "opaqueAreaFraction": 0.6813070356196644,
+            "nativeWallThreshold": 85,
+            "searchBandMapUnits": 25
+          }
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "runtimeWebPSize": [
+        8192,
+        4096
+      ]
+    }
+  ],
+  "unmappedSourceFloors": [],
+  "base": {
+    "origin": [
+      -6.25,
+      3.75
+    ],
+    "extent": [
+      0,
+      -2048,
+      4096,
+      0
+    ],
+    "baseResolution": 0.25,
+    "minZoom": 2,
+    "pixelScale": 1.0
+  },
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      0,
+      -2048,
+      4096,
+      0
+    ],
+    "size": [
+      16380,
+      8190
+    ],
+    "order": [
+      "B1",
+      "1F",
+      "2F"
+    ]
+  }
+}

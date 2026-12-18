@@ -1,0 +1,11 @@
+{
+  "productionBuild": "passed",
+  "distFilesCopied": 18,
+  "publicMapFilesVerified": 19346,
+  "browserFloorCases": 19,
+  "browserCombinedCases": 6,
+  "consoleErrors": 0,
+  "entryPublishedLast": true,
+  "originalDistBackup": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\dist.before_resources",
+  "architectureVerification": "F:\\UA\\Radar\\MapProcessing\\olnew_assets\\architecture_verification.json"
+}

@@ -1,0 +1,506 @@
+{
+  "maps": [
+    {
+      "mapId": "Farmland_715_Main",
+      "referenceModes": [
+        "B1",
+        "1F",
+        "2F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "B1",
+          "path": "B1.png",
+          "size": [
+            12739,
+            6209
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "3d4a1f99229267d0f38c2fd5e0a53f1dc07e9e458beff7a628515bfabb9352cf"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            12739,
+            6209
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "587c39191b77f956a85d97d7bcfef773d5ac4f6dd60e40f602873be0461c94fb"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            12739,
+            6209
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "c1875691cdfd08738430efa1274ef048d5d595e09290a1141912982f727c21ab"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            12739,
+            6209
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "2b552d7f3b6e176c1e5c21e856654e1d58ccdc2f6358b698542c1cec9b37c64b"
+        }
+      ],
+      "floorWebPs": [],
+      "tileFiles": 1702,
+      "sourceLayout": "png",
+      "combinedImage": "Combined.png"
+    },
+    {
+      "mapId": "Valley_715_Main",
+      "referenceModes": [
+        "B1",
+        "1F",
+        "2F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "B1",
+          "path": "B1.png",
+          "size": [
+            16138,
+            7086
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "7968161dabf02bf95eddfd0dc1d9e4d254f01a0e8d27b3dcb91c8136fec74049"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            16138,
+            7086
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "50ac6fe14778bf09fbc7d992f7121bd50cf847feff81acd2da2f112d6c41c9c0"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            16138,
+            7086
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "c42201cf0296a0c5b285b4ecd0d13f80280cc6a73ee219cf9750e22f5f782bdd"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            16138,
+            7086
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "88927d8c77bd2ff3fa184c12228c882270a837b75112182c05cf4b16599c387c"
+        }
+      ],
+      "floorWebPs": [],
+      "tileFiles": 9456,
+      "sourceLayout": "png-tiles",
+      "combinedImage": "Combined.png"
+    },
+    {
+      "mapId": "Lake_Main",
+      "referenceModes": [
+        "B2",
+        "B1",
+        "1F",
+        "2F",
+        "3F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "B2",
+          "path": "B2.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "673b526c91075ca77c874c6d0152dfbab352cd8d04000576bff726e6b3fbda65"
+        },
+        {
+          "mode": "B1",
+          "path": "B1.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "37a6ee4824af19b7e4b3ac7b457f3514e73042a9df6c8f29e458f49d4dcdd52d"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "f56fb89cac35028eabef31dd99e1f5a7aaaebba6bd445e010d5e593dac3651fd"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "d2aaaea1a20c09cffe0bdc666bc3a03dbe6084f16297cb87a5a746cca786b374"
+        },
+        {
+          "mode": "3F",
+          "path": "3F.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "98305943a179af2306ec06598477a3bc4df775b3e451c9daad6ce593a366b974"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            10910,
+            6654
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "433062b1ba2f241c34c206d7f2aef564956d30dcd449233bff5fb3f896bad763"
+        }
+      ],
+      "floorWebPs": [],
+      "tileFiles": 1511,
+      "sourceLayout": "png",
+      "combinedImage": "Combined.png"
+    },
+    {
+      "mapId": "Armory_Main",
+      "referenceModes": [
+        "B1",
+        "1F",
+        "2F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "B1",
+          "path": "B1.png",
+          "size": [
+            15262,
+            7194
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "257ed642c5a5b9d96d969e6c0f1941d5914a8636354a61f1eb628648bbb802c0"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            15262,
+            7194
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "ec56a07d05f2cd1b072b25b6a7ddfd32a3ce913b47a59c100dd6f23ab87f83f0"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            15262,
+            7194
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "10b7143bf94de72cad23765075ebe0f61d82bed58f1b1b988d7bfdde8cadd7f2"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            15262,
+            7194
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "a4dd3e9658d11f4c3e2023caccab5dab08e5dd4f5713a0832728bee8f5de2877"
+        }
+      ],
+      "floorWebPs": [
+        {
+          "mode": "B1",
+          "path": "B1.webp",
+          "size": [
+            1780,
+            1770
+          ],
+          "sha256": "fb6c1154f27723e9a6abc7e3f5fece91cfb43607468c4c9a0aaef2be1f17751a"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.webp",
+          "size": [
+            1763,
+            1753
+          ],
+          "sha256": "7588df49ead785708eed6d8419624593809f9cce05526e71ec448fd42c4b5ffb"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.webp",
+          "size": [
+            1764,
+            1754
+          ],
+          "sha256": "7e05c07260924b9c08fd81e689f7b33c6fa0404e92ae6798c8f9077f233dbf5e"
+        }
+      ],
+      "tileFiles": 2350,
+      "sourceLayout": "crop-webp",
+      "combinedImage": "Combined.png"
+    },
+    {
+      "mapId": "TVStation_Main",
+      "referenceModes": [
+        "1F",
+        "2F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            7634,
+            4294
+          ],
+          "alphaExtrema": [
+            255,
+            255
+          ],
+          "sha256": "223422873bfb7022dcc58deb4a0cb9aca2f448bcaea34e1b2ad566b68d9e8f26"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            7634,
+            4294
+          ],
+          "alphaExtrema": [
+            255,
+            255
+          ],
+          "sha256": "9c3d689ea1afae59279949c86cea83b035eeabb014548443098b0d82864b7d60"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            7634,
+            4294
+          ],
+          "alphaExtrema": [
+            255,
+            255
+          ],
+          "sha256": "9c3d689ea1afae59279949c86cea83b035eeabb014548443098b0d82864b7d60"
+        }
+      ],
+      "floorWebPs": [],
+      "tileFiles": 1370,
+      "sourceLayout": "webp-tiles",
+      "combinedImage": "Combined.png"
+    },
+    {
+      "mapId": "Terminal_Main",
+      "referenceModes": [
+        "B1",
+        "1F",
+        "2F"
+      ],
+      "floorPNGs": [
+        {
+          "mode": "B1",
+          "path": "B1.png",
+          "size": [
+            16380,
+            8190
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "944f228eb73e03886eb5625ae700fb1020d6136dba1511d4cab8ec9864a35e74"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.png",
+          "size": [
+            16380,
+            8190
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "69ba905805ceffa88c2028424eb48b970a0a26bd0d6f835951ad206495d54779"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.png",
+          "size": [
+            16380,
+            8190
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "5f74cf49de3cb2de1b41dba9ae2690a9ab9e052d521ed45487a2a39c037e0489"
+        },
+        {
+          "mode": "Combined",
+          "path": "Combined.png",
+          "size": [
+            16380,
+            8190
+          ],
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "sha256": "d78f179eb23cbd9d6b127173d36eeff9b3946401677f2ef461feb4cc27c126e2"
+        }
+      ],
+      "floorWebPs": [
+        {
+          "mode": "B1",
+          "path": "B1.webp",
+          "size": [
+            8192,
+            4096
+          ],
+          "sha256": "06ffde234b950cc5eb61c04e067225f9161d575f9a12d25e6a3f5e6a42d3df28"
+        },
+        {
+          "mode": "1F",
+          "path": "1F.webp",
+          "size": [
+            8192,
+            4096
+          ],
+          "sha256": "360f1e5162dd54823aaf7022ca30d31bd6e420f856c31e25b642770210336975"
+        },
+        {
+          "mode": "2F",
+          "path": "2F.webp",
+          "size": [
+            8192,
+            4096
+          ],
+          "sha256": "cc8fb913e806475ec00eb43a8f3b4f7b9ea0985e2b8d6a430172d22932bbfa4e"
+        }
+      ],
+      "tileFiles": 2919,
+      "sourceLayout": "crop-webp",
+      "combinedImage": "Combined.png"
+    }
+  ],
+  "totalTiles": 19308,
+  "floorModePNGs": 19,
+  "combinedPNGs": 6,
+  "architecture": {
+    "sourceFile": "F:\\UA\\Radar\\OLNew\\src\\components\\View.vue",
+    "preservedAlgorithms": {
+      "updateMapLayerByPos() {": "39c17a5f8638672386f2591e541062711ef35cab9fac650fec76747839a1c5a5",
+      "toxy(x, y) {": "e2608b8607364ef556c6786287129aa52aca574f7fd5c845b1c82e9802a06ac1",
+      "this.switchFloor = (floorId) => {": "50681f5427a20fccab4656a9ad7307114e8887e674a0e46789626b52ef8be109",
+      "const mapTileGridOptions = {": "7c76764594c30ada12f00711268b12770e0a351291b117d277fcfbe9a8334b31"
+    },
+    "templateUnchanged": true,
+    "newControllers": false,
+    "newRuntimeModes": false,
+    "changes": [
+      "local static map resource root",
+      "Armory B1 ImageStatic declaration in existing group",
+      "Airport B1 ImageStatic declaration and full-map image extent"
+    ],
+    "originalSha256": "af49560426f6eec6afcdbb6b81f75c8de518b8fbed340f0c4f0e60b00bb31fe3",
+    "outputSha256": "2257a92ac75551f3a656aa29d4f1dc0892a94b6fd8a70679256bc98cb64d16fc",
+    "nonTargetMapsKeepOriginalResourceRoot": true,
+    "buildOnlyCopyConcurrency": 8,
+    "additionalProductionControllers": 0,
+    "productionTemplateChanged": false
+  },
+  "referenceSource": "https://maps.tcno.co/abi/",
+  "referenceContentCopied": false,
+  "validation": [
+    "all output images decode",
+    "19 nonempty RGBA floor canvases",
+    "six pre-composed Combined images",
+    "all tile paths, dimensions and SHA256",
+    "exact legacy coordinate / tile-grid / switching algorithms preserved"
+  ],
+  "liveGameWalkTest": "not performed"
+}

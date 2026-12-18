@@ -2,3 +2,7 @@
 evidence/armor-reference-*.html -text -whitespace
 tools/vendor/** -text -whitespace
 radar/RadarServer/ABServerV5.js -whitespace
+radar/RadarServer/www/maps/** -text whitespace=cr-at-eol
+radar/RadarServer/www/3D/** -text whitespace=cr-at-eol
+radar/RadarServer/www/img/** -text whitespace=cr-at-eol
+radar/RadarServer/www/fonts/** -text whitespace=cr-at-eol

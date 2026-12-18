@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "format": "airport-sparse-surface-v1",
+  "map": "Airport",
+  "sourceSha256": "8599b03680b824c151062dda271d8ea6ba95002ebfe6f106c4b3fc88b35ccd7c",
+  "storageAxis": "[X/100,Z/100,-Y/100]",
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "cellSize": 0.25,
+  "tileCells": 128,
+  "bandCells": 16,
+  "grid": {
+    "minimum": [
+      -23,
+      -32,
+      -3
+    ],
+    "dimensions": [
+      52,
+      62,
+      32
+    ],
+    "order": "((bandY-minY)*tilesZ+(tileZ-minZ))*tilesX+(tileX-minX)"
+  },
+  "floorHeights": [
+    20.4,
+    25.4
+  ],
+  "walkableAvailable": false,
+  "boundsStorage": [
+    [
+      -733.29,
+      -8.91,
+      -995.63
+    ],
+    [
+      902.92,
+      115.55,
+      928.82
+    ]
+  ],
+  "index": {
+    "file": "index.bin",
+    "bytes": 412672,
+    "sha256": "7c607a59d86d55964a30e44ad035f13a679e508b6c6d6d9d374d02cc594be0eb"
+  },
+  "payloadBytes": 11631728,
+  "chunks": [
+    {
+      "file": "segment-000.bin",
+      "offset": 0,
+      "bytes": 3145728,
+      "sha256": "ed8a0ab61d3b2b4088490f4fbefc793b7605dbc4cbcc32f3bc963fd66418c049"
+    },
+    {
+      "file": "segment-001.bin",
+      "offset": 3145728,
+      "bytes": 3145728,
+      "sha256": "f23922a156258613f2461e2b47c0522a75d83c0cf7991fc23a85ae3b4371af36"
+    },
+    {
+      "file": "segment-002.bin",
+      "offset": 6291456,
+      "bytes": 3145728,
+      "sha256": "9751f3f5a76aa57c80c0ecd7ad8fa4b0da2ee7d243ee370d8473c467f47bf4eb"
+    },
+    {
+      "file": "segment-003.bin",
+      "offset": 9437184,
+      "bytes": 2194544,
+      "sha256": "a52fe52842ebfc89997889441dc80fce1c572ecf7b1b4deb96dffa69f7122338"
+    }
+  ],
+  "bytes": 12044400,
+  "decodedBytes": 12044400,
+  "triangles": 4129648,
+  "occupiedVoxels": 42407673,
+  "activeBands": 5607,
+  "encodings": {
+    "ranges": 77,
+    "indices": 17,
+    "bits": 0,
+    "columnMaskRuns": 5513
+  },
+  "surfaceCoverageSamples": 16000,
+  "surfaceCoverageMisses": 0,
+  "cameraRadius": 0.1,
+  "cameraPadding": 0.06,
+  "scope": "完整源碰撞表面的保守体素近似；不是寻路或玩家落地数据，不补造缺失视觉装饰碰撞。",
+  "binary": "小端uint32。index值0为空，否则为payload的word offset+1。band首字高2位为编码(0区间/1索引/2位图/3高度掩码游程)，低30位为记录数；区间为[start,end)，局部cell=((localY*tileCells)+localZ)*tileCells+localX。编码3每记录高16位是该水平列的垂直掩码，低16位为列游程exclusive end，列号localZ*tileCells+localX。",
+  "seconds": 9.453
+}

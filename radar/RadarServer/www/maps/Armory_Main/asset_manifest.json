@@ -1,0 +1,351 @@
+{
+  "mapId": "Armory_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "B1",
+      "extent": [
+        0,
+        -1798.5,
+        3815.5,
+        0
+      ],
+      "size": [
+        15262,
+        7194
+      ],
+      "png": "B1.png",
+      "sha256": "257ed642c5a5b9d96d969e6c0f1941d5914a8636354a61f1eb628648bbb802c0",
+      "inputs": [
+        {
+          "nativeTextures": [
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_ArmoryB1F_Indoor_BG_2X_3.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_ArmoryB1F_Indoor_BG_2X_3.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "15c5b5533abd55b2dea62ef9331622fc2be47c4012f4b1a0d90fe68e218096ce",
+              "pngSha256": "c2c26cbd9738f58c20488e346ca81446f2680af2e41ccaadc1105d955468f241",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_ArmoryB1F_Indoor_BG_2X_1.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_ArmoryB1F_Indoor_BG_2X_1.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "01857548fc98c15330b9351596cc23677fe24f7915e34a162b3a686c7ece3272",
+              "pngSha256": "5e3e3b927826958a9d8b4078221e4219c365dd1abbc0985e81dd6b609f361014",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_ArmoryB1F_Indoor_BG_2X_4.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_ArmoryB1F_Indoor_BG_2X_4.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "2248bd42d9622570440c3790791b8089c750f2416ff36539b0772c6466879ad8",
+              "pngSha256": "5a7641ff2a422ad2f2dcb1621237b50dbbe4a9dcd4c735a3ebce641674963e81",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_ArmoryB1F_Indoor_BG_2X_2.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_ArmoryB1F_Indoor_BG_2X_2.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "f99c7dc989fdd3017228a4c89ef4ca3be535b600eb5b181a9ec180efa0766f5b",
+              "pngSha256": "900378106ac8bf4fb0ecb94c94cde2e780f2b840f88feca48f30cf4cfdfe8cea",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            }
+          ],
+          "extent": [
+            1818.75,
+            -1729.25,
+            2263.75,
+            -1286.75
+          ],
+          "nativePixelToMap": [
+            [
+              0.1348375682414508,
+              2.0834758316756527e-05,
+              1497.2874576547465
+            ],
+            [
+              2.232030308875162e-05,
+              -0.134866499165093,
+              -1287.532301116422
+            ]
+          ],
+          "transparency": {
+            "method": "native PAK indoor-only background separation and exterior contour fill",
+            "threshold": 35,
+            "opaqueAreaFraction": 0.2544359804481686
+          }
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "1F",
+      "extent": [
+        0,
+        -1798.5,
+        3815.5,
+        0
+      ],
+      "size": [
+        15262,
+        7194
+      ],
+      "png": "1F.png",
+      "sha256": "ec56a07d05f2cd1b072b25b6a7ddfd32a3ce913b47a59c100dd6f23ab87f83f0",
+      "inputs": [
+        {
+          "nativeTextures": [
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory1F_Indoor_2X_3.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory1F_Indoor_2X_3.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "aadd1d3f3946b087a4d43fde656819a08b323ea07948bf33480091f040c22ab9",
+              "pngSha256": "75b20abf763a1110ae3a4b9ea277892357ddb912d5f5b73cbb0bba38ce153c52",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory1F_Indoor_2X_1.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory1F_Indoor_2X_1.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "c4d8f9f9df1bc7f502fac02cb51e12fa43d7c72f4857c1f0f617d0bcf96dd3f5",
+              "pngSha256": "43183cc88f4d98d889e7cdd97275d698c8062a1672207f77c01bc8043c377638",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory1F_Indoor_2X_4.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory1F_Indoor_2X_4.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "3cfd2ece6b2ed0d8b61597c01e6d7920d923a12e1b56268171ea5255d72be0b7",
+              "pngSha256": "278edc73fdb0059dfc7483e9a0a04788fec6d7a2524bf54c16f5c9c3a1bb1326",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory1F_Indoor_2X_2.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory1F_Indoor_2X_2.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "d2973ac984d559855a08b46dd3c3981ddc3dd17e4e26e76d197b858457f2f3fe",
+              "pngSha256": "1498d681af429fed8386c7e3b2b6507b5523eb82e6a281c1364b5ee3db8c0b10",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            }
+          ],
+          "extent": [
+            1819.25,
+            -1725.5,
+            2260,
+            -1287.25
+          ],
+          "nativePixelToMap": [
+            [
+              0.1348375682414508,
+              2.0834758316756527e-05,
+              1497.2874576547465
+            ],
+            [
+              2.232030308875162e-05,
+              -0.134866499165093,
+              -1287.532301116422
+            ]
+          ],
+          "transparency": {
+            "method": "native PAK indoor-only background separation and exterior contour fill",
+            "threshold": 35,
+            "opaqueAreaFraction": 0.5058441262187598
+          }
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "2F",
+      "extent": [
+        0,
+        -1798.5,
+        3815.5,
+        0
+      ],
+      "size": [
+        15262,
+        7194
+      ],
+      "png": "2F.png",
+      "sha256": "10b7143bf94de72cad23765075ebe0f61d82bed58f1b1b988d7bfdde8cadd7f2",
+      "inputs": [
+        {
+          "nativeTextures": [
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory2F_Indoor_2X_3.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory2F_Indoor_2X_3.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "9b7cdd2ffe602b3ac02291688255786f0fed60feedc740387b94110191f0fddb",
+              "pngSha256": "0e916e5d81c4f6cc54dc62006d92f58a1154ae93c11c7a240e561a85b405e2ab",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory2F_Indoor_2X_1.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory2F_Indoor_2X_1.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "f451331e7e8e9789c0342435b441ae16e8aba075ce9b525b1dcd2c984b3e38f4",
+              "pngSha256": "c00c8b19697370fec0452f9b69d45aca109edd551f20670e9b877cd93c040130",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory2F_Indoor_2X_4.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory2F_Indoor_2X_4.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "72e3331aa6341079864501eadcce9c7f1bcc60cfa94152458bc1c179d433fdfd",
+              "pngSha256": "510e38f3701993dac705159d6a98f54a49667af6565e1305ed5f938cea544b86",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            },
+            {
+              "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_Armory2F_Indoor_2X_2.uexp",
+              "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+              "png": "H_BigMap_Armory2F_Indoor_2X_2.png",
+              "payloadSha1Verified": true,
+              "decodedSha256": "749adacbffae389fb41f9de9bfa4d8a5277b303c0c018f69227d72e4c5954d80",
+              "pngSha256": "06c970161b6c80374f3f9849751c37c44177614b8603f16e3e9b5d8aef3331a7",
+              "width": 4096,
+              "height": 2048,
+              "format": "PF_DXT1",
+              "mips": 13,
+              "first_mip": 0
+            }
+          ],
+          "extent": [
+            1818.75,
+            -1725.25,
+            2259.75,
+            -1286.75
+          ],
+          "nativePixelToMap": [
+            [
+              0.1348375682414508,
+              2.0834758316756527e-05,
+              1497.2874576547465
+            ],
+            [
+              2.232030308875162e-05,
+              -0.134866499165093,
+              -1287.532301116422
+            ]
+          ],
+          "transparency": {
+            "method": "native PAK indoor-only background separation and exterior contour fill",
+            "threshold": 35,
+            "opaqueAreaFraction": 0.5052691354002643
+          }
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ],
+  "unmappedSourceFloors": [
+    {
+      "building": "amy_electriccontrol_a_01",
+      "floor": "B2",
+      "reason": "outside reference display floors or deep structural slab"
+    }
+  ],
+  "base": {
+    "origin": [
+      0,
+      0
+    ],
+    "extent": [
+      0,
+      -1798.5,
+      3815.5,
+      0
+    ],
+    "baseResolution": 0.25,
+    "minZoom": 2,
+    "pixelScale": 1.0
+  },
+  "coverage": "Core compound native PAK floor rasters at the existing cropped ImageStatic extents",
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      0,
+      -1798.5,
+      3815.5,
+      0
+    ],
+    "size": [
+      15262,
+      7194
+    ],
+    "order": [
+      "B1",
+      "1F",
+      "2F"
+    ]
+  }
+}

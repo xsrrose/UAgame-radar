@@ -55,7 +55,9 @@ python .\uagame_radar_replay.py `
   --port 27418
 ```
 
-Open <http://127.0.0.1:27418/replay.html>. The standard RadarWindows Node server source is under `radar/RadarServer`; its native `uWebSockets.js` dependency is installed from the upstream package reference in `package.json`. Map/model archives and game art are not redistributed. Configure your own lawful map assets when using the full radar client.
+Open <http://127.0.0.1:27418/replay.html>. The standard RadarWindows Node server source is under `radar/RadarServer`. Install its native `uWebSockets.js` dependency using the upstream package reference in `package.json`.
+
+The [web root](radar/RadarServer/www) includes six 2D maps (19,308 tiles), the Farm, Airport and TVStation 3D scenes, character and weapon models, textures, UI images and fonts. A normal Git checkout includes these files (about 858 MiB), with no separate download or Git LFS step. The map delivery manifest describes some intermediate images. The web client uses the packaged tiles and floor images.
 
 The browser integration test `tools/test_radar_replay.cjs` expects local replay reports and Playwright with Microsoft Edge; it is intentionally not part of the default public-fixture pytest run.
 

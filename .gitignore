@@ -40,8 +40,5 @@ evidence/abi-pak-index/
 evidence/abi-item-tables/
 evidence/pak-asset-mapping/blueprints.jsonl
 evidence/pak-asset-mapping/cache-source.json
-radar/RadarServer/www/maps/
-radar/RadarServer/www/img/
-radar/RadarServer/www/fonts/
 radar/RadarServer/www/js/*.map
 radar/RadarServer/www/css/*.map

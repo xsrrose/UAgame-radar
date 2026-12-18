@@ -1,0 +1,1023 @@
+{
+  "mapId": "Lake_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "B2",
+      "extent": [
+        0,
+        -1663.5,
+        2727.5,
+        0
+      ],
+      "size": [
+        10910,
+        6654
+      ],
+      "png": "B2.png",
+      "sha256": "673b526c91075ca77c874c6d0152dfbab352cd8d04000576bff726e6b3fbda65",
+      "inputs": [
+        {
+          "building": "lk_viewingplatform01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_01\\2F.png",
+          "extent": [
+            1346.47447221,
+            -309.22847093,
+            1594.32981742,
+            -134.46278517
+          ],
+          "floor": "2F",
+          "sha256": "0a10e61b8b5c69c61c79ad1132c1611a8a3d7856c261d68207ad222e211a8476"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "B1",
+      "extent": [
+        0,
+        -1663.5,
+        2727.5,
+        0
+      ],
+      "size": [
+        10910,
+        6654
+      ],
+      "png": "B1.png",
+      "sha256": "37a6ee4824af19b7e4b3ac7b457f3514e73042a9df6c8f29e458f49d4dcdd52d",
+      "inputs": [
+        {
+          "building": "lk_dam01_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_dam01_01_a\\B1.png",
+          "extent": [
+            1332.29709671,
+            -727.48509774,
+            1460.63965379,
+            -672.45463738
+          ],
+          "floor": "B1",
+          "sha256": "5d6a8cdd520de91f531573b3790de289a1f390047271a6f701879770d5f6b6f9"
+        },
+        {
+          "building": "lk_servicestation01_ground01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_ground01_01\\B1.png",
+          "extent": [
+            732.12153425,
+            -1191.97736248,
+            896.9024336,
+            -923.35835734
+          ],
+          "floor": "B1",
+          "sha256": "f74a9d2c288fcb473f8b0a6a075c7e5b99ce45fc52a37f5d489631752d5e67a9"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_01\\3F.png",
+          "extent": [
+            1346.47447221,
+            -309.22847093,
+            1594.32981742,
+            -134.46278517
+          ],
+          "floor": "3F",
+          "sha256": "6e78c64cd8b7ac5c43f6eef7f90da47c179278602e430116e94e9021080e81d8"
+        },
+        {
+          "building": "lk_viewingplatform03_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform03_01_a\\B1.png",
+          "extent": [
+            1338.14215503,
+            -271.53637479,
+            1431.91181398,
+            -212.73670482
+          ],
+          "floor": "B1",
+          "sha256": "eac252cbb1c3df812f41e4fb7516fd1254ea29781eca6c29d944a613366cbf0d"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "1F",
+      "extent": [
+        0,
+        -1663.5,
+        2727.5,
+        0
+      ],
+      "size": [
+        10910,
+        6654
+      ],
+      "png": "1F.png",
+      "sha256": "f56fb89cac35028eabef31dd99e1f5a7aaaebba6bd445e010d5e593dac3651fd",
+      "inputs": [
+        {
+          "building": "lk_busstation01_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_busstation01_01\\1F.png",
+          "extent": [
+            329.55868807,
+            -870.3381421,
+            343.98478944,
+            -859.03051326
+          ],
+          "floor": "1F",
+          "sha256": "fc110acc99e0f5b0a112af7e46b65b5ed9125473e6ffc054dac9a60b784ad33f"
+        },
+        {
+          "building": "lk_busstation01_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_busstation01_02\\1F.png",
+          "extent": [
+            290.63308694,
+            -870.46378242,
+            305.68100303,
+            -859.03051326
+          ],
+          "floor": "1F",
+          "sha256": "5397fc1a67704cfb9f83f92fee25f9956d018e7cb6ead8a1e9f59d1be62ad84b"
+        },
+        {
+          "building": "lk_busstation01_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_busstation01_03\\1F.png",
+          "extent": [
+            255.43837409,
+            -1003.89380275,
+            269.74011253,
+            -982.78622892
+          ],
+          "floor": "1F",
+          "sha256": "cdec916c6a958507c30ee7dcf2819a9eb617ebbaab7c155e8711c1ab00f7a51c"
+        },
+        {
+          "building": "lk_checkpoint01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_checkpoint01_01_a_01\\1F.png",
+          "extent": [
+            572.43951556,
+            -832.269125,
+            656.01141319,
+            -769.95152606
+          ],
+          "floor": "1F",
+          "sha256": "cdbf4e221db5edd600008639649d6569962d52eca77427b1701763a51d86569a"
+        },
+        {
+          "building": "lk_checkpoint01_01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_checkpoint01_01_a_02\\1F.png",
+          "extent": [
+            555.40179238,
+            -877.37400005,
+            635.98897939,
+            -824.10250417
+          ],
+          "floor": "1F",
+          "sha256": "9499a64dccb5e82e4c31a7b39663c537c1a0d1c381870ebdf421e4b01c3f4d02"
+        },
+        {
+          "building": "lk_checkpoint01_01_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_checkpoint01_01_a_03\\1F.png",
+          "extent": [
+            569.45480493,
+            -853.87926012,
+            593.45685291,
+            -831.13836212
+          ],
+          "floor": "1F",
+          "sha256": "5b8d3922405be4ddd44e59394f4ee539c8c5eb0f0dea450b6f44645a63034f00"
+        },
+        {
+          "building": "lk_dam01_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_dam01_01_a\\1F.png",
+          "extent": [
+            1332.29709671,
+            -727.48509774,
+            1460.63965379,
+            -672.45463738
+          ],
+          "floor": "1F",
+          "sha256": "2b78d8bd0e78a59fc048e5aa89277911f419306edc50a1ea5f8b6a0a9a2ed5f9"
+        },
+        {
+          "building": "lk_hotel01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel01\\1F.png",
+          "extent": [
+            1433.15544341,
+            -1176.1466821,
+            1542.22174434,
+            -1124.25722975
+          ],
+          "floor": "1F",
+          "sha256": "e291cf456cae600aff34ab171d9e07c29809a602c749a75627f4640e87f3ac94"
+        },
+        {
+          "building": "lk_hotel02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel02\\1F.png",
+          "extent": [
+            1360.15439592,
+            -1210.19520895,
+            1409.6508472,
+            -1121.61878302
+          ],
+          "floor": "1F",
+          "sha256": "62a9fb7e773cacef3a4a19d1e6f03b1e5b028a92d09060c80b98f696af1d5b3a"
+        },
+        {
+          "building": "lk_hotel03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel03\\1F.png",
+          "extent": [
+            1358.28895178,
+            -1260.57697745,
+            1458.89857259,
+            -1200.64654459
+          ],
+          "floor": "1F",
+          "sha256": "cad174c055b1b1d7b055546b894d8fc6640e45d4a51355bdb3d16c5ef1bf145a"
+        },
+        {
+          "building": "lk_hotel04",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel04\\1F.png",
+          "extent": [
+            1455.04332136,
+            -1261.95902098,
+            1536.62541191,
+            -1212.3310944
+          ],
+          "floor": "1F",
+          "sha256": "56f644f6739d35e1fa58b5a2baa6e86a90653e2feeb90d9003f52248d7eec0a1"
+        },
+        {
+          "building": "lk_northbuilding01a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding01a_01\\1F.png",
+          "extent": [
+            2401.07222804,
+            -700.72370948,
+            2424.82555014,
+            -690.16992256
+          ],
+          "floor": "1F",
+          "sha256": "352ba3e695478e6c0114e20239f6ec60b987778129d159b23587cdd9c4bfa577"
+        },
+        {
+          "building": "lk_northbuilding01a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding01a_02\\1F.png",
+          "extent": [
+            2379.68180186,
+            -799.35136104,
+            2417.98558828,
+            -769.19768413
+          ],
+          "floor": "1F",
+          "sha256": "f6d455d8613834e4a74ffc0064669f78481b5ab72ee9c80630a72322a79afb28"
+        },
+        {
+          "building": "lk_northbuilding01a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding01a_03\\1F.png",
+          "extent": [
+            2311.15782032,
+            -764.54899228,
+            2324.46465521,
+            -739.79784915
+          ],
+          "floor": "1F",
+          "sha256": "a1fcb699842d3ab0820e74434139d43392c8fbd20dde0795caf2675aea6178aa"
+        },
+        {
+          "building": "lk_northbuilding02a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding02a\\1F.png",
+          "extent": [
+            2424.82555014,
+            -771.20792926,
+            2447.08651692,
+            -747.58754901
+          ],
+          "floor": "1F",
+          "sha256": "d6b3c5ca2a714c79c470b8abc2b850ac8f838b43a5157b156a5faf797d0b7050"
+        },
+        {
+          "building": "lk_northbuilding03a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding03a\\1F.png",
+          "extent": [
+            2428.55643843,
+            -733.26455248,
+            2448.95196106,
+            -714.92106569
+          ],
+          "floor": "1F",
+          "sha256": "1c2c2f9822a257ab45ca61e4418f791ae7cbd78e4305a724b67e91107636eeb6"
+        },
+        {
+          "building": "lk_northbuilding04a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding04a\\1F.png",
+          "extent": [
+            2374.45855826,
+            -759.1464585,
+            2395.60025856,
+            -734.26967505
+          ],
+          "floor": "1F",
+          "sha256": "d563137218790542e326d8ac079a92b7de883f07bfd32ce0f13384dda0ce4944"
+        },
+        {
+          "building": "lk_northbuilding05a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding05a\\1F.png",
+          "extent": [
+            2338.64203071,
+            -746.95934741,
+            2363.51461929,
+            -725.60049293
+          ],
+          "floor": "1F",
+          "sha256": "f01dd6a5dd79d5e93d74d0f7316928f471028bf91f09fcf4187e86cba288c95d"
+        },
+        {
+          "building": "lk_northbuilding06a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding06a\\1F.png",
+          "extent": [
+            2301.70623666,
+            -720.95180108,
+            2323.96720344,
+            -697.33142083
+          ],
+          "floor": "1F",
+          "sha256": "be205eeefbbd00fdc243dc8f665eed222fa847505980b91656fa8899f5bbcc6b"
+        },
+        {
+          "building": "lk_northbuilding07a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northbuilding07a\\1F.png",
+          "extent": [
+            2272.60530802,
+            -738.41580562,
+            2294.36882303,
+            -718.18771403
+          ],
+          "floor": "1F",
+          "sha256": "4731b0dc00cc14d6abebfbf294b81f249f341eebacb9792bbf77c5aa7f495a23"
+        },
+        {
+          "building": "lk_northshop01a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northshop01a\\1F.png",
+          "extent": [
+            2341.62674134,
+            -887.29958537,
+            2394.10790324,
+            -825.23326706
+          ],
+          "floor": "1F",
+          "sha256": "9c33ab411d4d222a605469d1bede6684495640fcdb86c5d69ed49fa2a6551b5d"
+        },
+        {
+          "building": "lk_northshop02a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_northshop02a\\1F.png",
+          "extent": [
+            2274.34638922,
+            -829.00247667,
+            2326.4544623,
+            -780.6309533
+          ],
+          "floor": "1F",
+          "sha256": "5a9b2565fd2a54439ce0fa156df750a72489f157d4b9a3c2538d7647c68c35f4"
+        },
+        {
+          "building": "lk_restarea01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_restarea01\\1F.png",
+          "extent": [
+            1218.75372984,
+            -398.05617749,
+            1237.40817128,
+            -375.31527949
+          ],
+          "floor": "1F",
+          "sha256": "263207b5b57078cdfbb57beb40472ffa78e1ad6a4616b9b3457cbfee8c4d2834"
+        },
+        {
+          "building": "lk_servicestation01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_01_a_01\\1F.png",
+          "extent": [
+            902.00131426,
+            -991.20413039,
+            923.76482927,
+            -972.60936296
+          ],
+          "floor": "1F",
+          "sha256": "db2e700e8ff4e880da5aaca72ff2b5566216c1b940d71511c33177dd00dd83cf"
+        },
+        {
+          "building": "lk_servicestation01_01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_01_a_02\\1F.png",
+          "extent": [
+            882.60069517,
+            -1043.97306498,
+            893.54463414,
+            -1034.17311998
+          ],
+          "floor": "1F",
+          "sha256": "c91faf51dd3faf17d39fb1ec29457ad9bcc1479cd5a59e766db57a05b6fe202c"
+        },
+        {
+          "building": "lk_servicestation01_01_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_01_a_03\\1F.png",
+          "extent": [
+            803.38150054,
+            -1108.67783002,
+            873.27347445,
+            -1047.23971331
+          ],
+          "floor": "1F",
+          "sha256": "f73a814b721daccffb1b3754458628626463fde3f5b78eba4bd0ae594a8371e5"
+        },
+        {
+          "building": "lk_servicestation01_01_a_05",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_01_a_05\\1F.png",
+          "extent": [
+            836.21331746,
+            -979.6452209,
+            847.15725644,
+            -969.84527591
+          ],
+          "floor": "1F",
+          "sha256": "610ff39dc9ded4108e4716121d3c937758880186342b81724919d1ac976479aa"
+        },
+        {
+          "building": "lk_signalstation01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_signalstation01_a_01\\1F.png",
+          "extent": [
+            844.79436052,
+            -445.92513959,
+            874.76582976,
+            -411.87661275
+          ],
+          "floor": "1F",
+          "sha256": "d6659585d9e3603b563e02e87b3c0d6239d912da220496dea30a7dbd83ff2fc8"
+        },
+        {
+          "building": "lk_signalstation01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_signalstation01_a_02\\1F.png",
+          "extent": [
+            813.45489891,
+            -477.58650035,
+            831.61188858,
+            -457.48404907
+          ],
+          "floor": "1F",
+          "sha256": "c4c2796e8255df881e9efcd025bf92eae4253ba1a84b06fcff48be9ea5733d46"
+        },
+        {
+          "building": "lk_southbuilding01a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_southbuilding01a\\1F.png",
+          "extent": [
+            2338.76639365,
+            -1069.35240971,
+            2362.14662691,
+            -1042.33974081
+          ],
+          "floor": "1F",
+          "sha256": "55ba6c70369e27a1042dae75e3aeb3e5d4880650b16f15dd1a5b20a84eca6ed9"
+        },
+        {
+          "building": "lk_southbuilding02a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_southbuilding02a\\1F.png",
+          "extent": [
+            2382.79087544,
+            -1045.85766979,
+            2403.93257573,
+            -1023.87061371
+          ],
+          "floor": "1F",
+          "sha256": "b87860e3007dff77d684d9307bdd988972d9e93ec88744c461292c1676db4132"
+        },
+        {
+          "building": "lk_southbuilding03a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_southbuilding03a\\1F.png",
+          "extent": [
+            2359.03755334,
+            -1007.03481076,
+            2379.43307598,
+            -978.26317738
+          ],
+          "floor": "1F",
+          "sha256": "d63bc5d01d8a3f00a104a1b59c72d430bd7e5e5175c69eae56c7a80699989489"
+        },
+        {
+          "building": "lk_southbuilding04a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_southbuilding04a_01\\1F.png",
+          "extent": [
+            2220.49723495,
+            -1007.41173173,
+            2243.62874233,
+            -994.47077872
+          ],
+          "floor": "1F",
+          "sha256": "16115f612b8e9f0e767694ccbe7030f177fa7252746bcf23d0ba39e461c2df72"
+        },
+        {
+          "building": "lk_southbuilding04a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_southbuilding04a_02\\1F.png",
+          "extent": [
+            2213.03545837,
+            -1034.55004094,
+            2235.17206221,
+            -1010.9296607
+          ],
+          "floor": "1F",
+          "sha256": "937a320d9c7610dbbd43ae5f41269b52235b81a523e74adf035a44806b921ab9"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_01\\4F.png",
+          "extent": [
+            1346.47447221,
+            -309.22847093,
+            1594.32981742,
+            -134.46278517
+          ],
+          "floor": "4F",
+          "sha256": "9310f33b1b071c89f32fc0ab4d2130a257c5366ef8c36efd59c6598196804397"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_02\\1F.png",
+          "extent": [
+            1063.42441415,
+            -339.7590688,
+            1496.08309252,
+            -256.33389602
+          ],
+          "floor": "1F",
+          "sha256": "f418e8ae73a9cac1a9bedb30f890f75e6c9124241b02158706b2ae10a58077b5"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_03\\1F.png",
+          "extent": [
+            1404.05451477,
+            -322.16942394,
+            1461.38583145,
+            -291.63882607
+          ],
+          "floor": "1F",
+          "sha256": "9443dd430a02ac489a0c6ae2ce2c983cb10343c86f0fb9b6218cf743e34440ff"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_04\\1F.png",
+          "extent": [
+            1364.50709893,
+            -305.45926132,
+            1397.09018997,
+            -282.21580203
+          ],
+          "floor": "1F",
+          "sha256": "55e789cca84d7bb924410335befafa92aec6a7cbb0a5973274419b68c7a6702c"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_05",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_05\\1F.png",
+          "extent": [
+            1341.74868037,
+            -298.29776305,
+            1365.12891364,
+            -274.17482152
+          ],
+          "floor": "1F",
+          "sha256": "af6bf55282ec2edac92cdd6e7494086016dc94bcf59ff9128fa06a4a396f8521"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_06",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_06\\1F.png",
+          "extent": [
+            1312.64775173,
+            -254.70057185,
+            1343.11667275,
+            -236.6083657
+          ],
+          "floor": "1F",
+          "sha256": "d2ecb5524c487e20f7a51f272cb12840296e88cb983a7c195febe28e18e28b85"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_07",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_07\\1F.png",
+          "extent": [
+            1244.37249608,
+            -311.61563702,
+            1286.1584449,
+            -299.93108722
+          ],
+          "floor": "1F",
+          "sha256": "5a0a6f12c89fd3c42181f6e771fa303310dd2d12d97f79bccac620bd6bb09d25"
+        },
+        {
+          "building": "lk_viewingplatform02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform02_a\\1F.png",
+          "extent": [
+            1415.62026846,
+            -296.66443888,
+            1467.85270448,
+            -247.53907358
+          ],
+          "floor": "1F",
+          "sha256": "ac0b3e6d755c75dfe0090e791917ae271526374c954542e9a514ca813f564f0d"
+        },
+        {
+          "building": "lk_viewingplatform03_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform03_01_a\\1F.png",
+          "extent": [
+            1338.14215503,
+            -271.53637479,
+            1431.91181398,
+            -212.73670482
+          ],
+          "floor": "1F",
+          "sha256": "a05b2060404c6e32523b5c8aa44434233c74350c5f35bdceaf926013afc1561e"
+        },
+        {
+          "building": "lk_viewingplatform04_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform04_01_a\\1F.png",
+          "extent": [
+            1540.72938902,
+            -225.80329814,
+            1568.33796235,
+            -199.16755021
+          ],
+          "floor": "1F",
+          "sha256": "20e4e0d0f0f19f350bda684378d77583ed69a262e8985fa612e03217d5cded38"
+        },
+        {
+          "building": "lk_watchtower01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_watchtower01_a\\1F.png",
+          "extent": [
+            551.91962998,
+            -1033.41927806,
+            599.92372594,
+            -990.19900782
+          ],
+          "floor": "1F",
+          "sha256": "d1bc586d250bbde7fb8c48af7b6498341c8286d9a6b40232a264f66945bcf321"
+        },
+        {
+          "building": "pub_sentry03_b_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\pub_sentry03_b_01\\1F.png",
+          "extent": [
+            1977.98949628,
+            -869.83558082,
+            1994.77849357,
+            -852.99977788
+          ],
+          "floor": "1F",
+          "sha256": "028eba240f50f6c047a5c8f6fbe900465b885b5cec7475d400b52dbe497a0914"
+        },
+        {
+          "building": "pub_sentry03_b_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\pub_sentry03_b_02\\1F.png",
+          "extent": [
+            1941.67551695,
+            -892.57647883,
+            1977.74077039,
+            -869.83558082
+          ],
+          "floor": "1F",
+          "sha256": "2b9189362a4d4550456d07ddcea85d210e3cf1342c61fc8ea2eb3963baf751fb"
+        },
+        {
+          "building": "pub_sentry03_b_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\pub_sentry03_b_03\\1F.png",
+          "extent": [
+            1945.03331641,
+            -856.51770685,
+            1961.94667664,
+            -828.12299443
+          ],
+          "floor": "1F",
+          "sha256": "80335bafb8278beb820cc8c1f45e744ced5c270ec2550808e357c82a4b2134f7"
+        },
+        {
+          "building": "pub_sentry03_b_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\pub_sentry03_b_04\\1F.png",
+          "extent": [
+            1909.71424062,
+            -816.56408495,
+            1937.94462866,
+            -793.06934502
+          ],
+          "floor": "1F",
+          "sha256": "e6e4e467f6333652159dbec4b6725792a30bd24cd4d5f137b161209a24d2a9f3"
+        },
+        {
+          "building": "watertreatmentplant",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\watertreatmentplant\\1F.png",
+          "extent": [
+            1981.59602162,
+            -842.44599096,
+            2020.52162275,
+            -797.59239656
+          ],
+          "floor": "1F",
+          "sha256": "d505800393e3876892f738a4c0f9645061bf58cd44022240489ebb8fbb08d224"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "2F",
+      "extent": [
+        0,
+        -1663.5,
+        2727.5,
+        0
+      ],
+      "size": [
+        10910,
+        6654
+      ],
+      "png": "2F.png",
+      "sha256": "d2aaaea1a20c09cffe0bdc666bc3a03dbe6084f16297cb87a5a746cca786b374",
+      "inputs": [
+        {
+          "building": "lk_dam01_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_dam01_01_a\\2F.png",
+          "extent": [
+            1332.29709671,
+            -727.48509774,
+            1460.63965379,
+            -672.45463738
+          ],
+          "floor": "2F",
+          "sha256": "6fb8cea781374aaba145f0a0d3788aefbc61dd0dbf49a138baaaa9e8cb4537c2"
+        },
+        {
+          "building": "lk_hotel01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel01\\2F.png",
+          "extent": [
+            1433.15544341,
+            -1176.1466821,
+            1542.22174434,
+            -1124.25722975
+          ],
+          "floor": "2F",
+          "sha256": "44292c96bfb6160312d90fee4f9670c64377924806a31f0380b3eed02faf0905"
+        },
+        {
+          "building": "lk_hotel03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel03\\2F.png",
+          "extent": [
+            1358.28895178,
+            -1260.57697745,
+            1458.89857259,
+            -1200.64654459
+          ],
+          "floor": "2F",
+          "sha256": "b698e2692bd1a8c185df706320576c8ff6c17ad11eea0bd774513544944db2a1"
+        },
+        {
+          "building": "lk_servicestation01_01_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_servicestation01_01_a_03\\2F.png",
+          "extent": [
+            803.38150054,
+            -1108.67783002,
+            873.27347445,
+            -1047.23971331
+          ],
+          "floor": "2F",
+          "sha256": "822cae4c2ac1ed6fe54577d0248995c39490e5c3294616882db7f600d20ff939"
+        },
+        {
+          "building": "lk_signalstation01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_signalstation01_a_01\\2F.png",
+          "extent": [
+            844.79436052,
+            -445.92513959,
+            874.76582976,
+            -411.87661275
+          ],
+          "floor": "2F",
+          "sha256": "9cc60b032c3f6347b9bd0114cc00bdf27ac77b5ad44ae8481ed32a055a542e75"
+        },
+        {
+          "building": "lk_viewingplatform01_01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform01_01_a_01\\5F.png",
+          "extent": [
+            1346.47447221,
+            -309.22847093,
+            1594.32981742,
+            -134.46278517
+          ],
+          "floor": "5F",
+          "sha256": "53970500f3a8d170cbcb36d492371c2d944943f720d269d9fb183910137c7f2c"
+        },
+        {
+          "building": "lk_viewingplatform02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform02_a\\2F.png",
+          "extent": [
+            1415.62026846,
+            -296.66443888,
+            1467.85270448,
+            -247.53907358
+          ],
+          "floor": "2F",
+          "sha256": "a9b34869c95c1bcdee5cb0bf76a4de46b24e33f612cca12cd1d18039b68d5b82"
+        },
+        {
+          "building": "lk_viewingplatform03_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform03_01_a\\2F.png",
+          "extent": [
+            1338.14215503,
+            -271.53637479,
+            1431.91181398,
+            -212.73670482
+          ],
+          "floor": "2F",
+          "sha256": "564e9894bdfe5b0a77f3d26e3d4327bd10c9dc3df76fc5206b2d6ea02b8b752a"
+        },
+        {
+          "building": "lk_viewingplatform04_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform04_01_a\\2F.png",
+          "extent": [
+            1540.72938902,
+            -225.80329814,
+            1568.33796235,
+            -199.16755021
+          ],
+          "floor": "2F",
+          "sha256": "17389ad53a4b50bb38078312a599bc1888e0049ae0b4e55e23c3a01b6731f20a"
+        },
+        {
+          "building": "lk_watchtower01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_watchtower01_a\\2F.png",
+          "extent": [
+            551.91962998,
+            -1033.41927806,
+            599.92372594,
+            -990.19900782
+          ],
+          "floor": "2F",
+          "sha256": "0bcaf2795ec98d4af341e440bf9d99af273933220beca675b5e92307762a509c"
+        },
+        {
+          "building": "watertreatmentplant",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\watertreatmentplant\\2F.png",
+          "extent": [
+            1981.59602162,
+            -842.44599096,
+            2020.52162275,
+            -797.59239656
+          ],
+          "floor": "2F",
+          "sha256": "2bbb6a61797ad6223f2b0b6f5cf61b8fb7434bfc409725539acc13cb7b12d39c"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "3F",
+      "extent": [
+        0,
+        -1663.5,
+        2727.5,
+        0
+      ],
+      "size": [
+        10910,
+        6654
+      ],
+      "png": "3F.png",
+      "sha256": "98305943a179af2306ec06598477a3bc4df775b3e451c9daad6ce593a366b974",
+      "inputs": [
+        {
+          "building": "lk_dam01_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_dam01_01_a\\3F.png",
+          "extent": [
+            1332.29709671,
+            -727.48509774,
+            1460.63965379,
+            -672.45463738
+          ],
+          "floor": "3F",
+          "sha256": "c57fe5d720888a3f445eb461c33fcf91b52304fcc0034a44e67cd17f4774665b"
+        },
+        {
+          "building": "lk_hotel03",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_hotel03\\3F.png",
+          "extent": [
+            1358.28895178,
+            -1260.57697745,
+            1458.89857259,
+            -1200.64654459
+          ],
+          "floor": "3F",
+          "sha256": "0c429672c9c9d89ec21cea8b22940e6e843d01e9bc68786d87e74d7ce746d551"
+        },
+        {
+          "building": "lk_viewingplatform02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform02_a\\3F.png",
+          "extent": [
+            1415.62026846,
+            -296.66443888,
+            1467.85270448,
+            -247.53907358
+          ],
+          "floor": "3F",
+          "sha256": "1423f2c59b1f790a0a76cddff6ada38d326bb799deff5f12a6b844657e9da375"
+        },
+        {
+          "building": "lk_viewingplatform03_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform03_01_a\\3F.png",
+          "extent": [
+            1338.14215503,
+            -271.53637479,
+            1431.91181398,
+            -212.73670482
+          ],
+          "floor": "3F",
+          "sha256": "334594f458795d2929c9cd61642f74674ea72bd160609ac84a81dedcdbef7cb8"
+        },
+        {
+          "building": "lk_viewingplatform04_01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_viewingplatform04_01_a\\3F.png",
+          "extent": [
+            1540.72938902,
+            -225.80329814,
+            1568.33796235,
+            -199.16755021
+          ],
+          "floor": "3F",
+          "sha256": "f15bc8c5e9335971f221aea1e5db62582460a40b9e25aa4ee050638006612f7c"
+        },
+        {
+          "building": "lk_watchtower01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Lake_Main\\pak-buildings\\buildings\\lk_watchtower01_a\\3F.png",
+          "extent": [
+            551.91962998,
+            -1033.41927806,
+            599.92372594,
+            -990.19900782
+          ],
+          "floor": "3F",
+          "sha256": "7d27cc24445bdaeca21cfacdaf1e0ae152834111de47826fc817fb1929737646"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ],
+  "unmappedSourceFloors": [
+    {
+      "building": "lk_viewingplatform01_01_a_01",
+      "floor": "1F",
+      "reason": "outside reference display floors or deep structural slab"
+    }
+  ],
+  "base": {
+    "origin": [
+      -0.5,
+      0.5
+    ],
+    "extent": [
+      0,
+      -1651,
+      2707,
+      0
+    ],
+    "baseResolution": 0.25,
+    "minZoom": 2,
+    "pixelScale": 1.004
+  },
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      0,
+      -1663.5,
+      2727.5,
+      0
+    ],
+    "size": [
+      10910,
+      6654
+    ],
+    "order": [
+      "B2",
+      "B1",
+      "1F",
+      "2F",
+      "3F"
+    ]
+  }
+}

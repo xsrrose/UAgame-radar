@@ -1,0 +1,172 @@
+{
+  "source": "D:/UA/Paks",
+  "parts": [
+    {
+      "name": "Chr_M01_Head_SkinType0_V0_01_Game",
+      "package": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Head/Meshes/Chr_M01_Head_SkinType0_V0_01_game.uasset",
+      "vertices": 22017,
+      "triangles": 26458,
+      "bones": 10,
+      "min": [
+        -0.10331996530294418,
+        1.4842092990875244,
+        -0.14120319485664368
+      ],
+      "max": [
+        0.13359767198562622,
+        1.836387038230896,
+        0.14141157269477844
+      ]
+    },
+    {
+      "name": "Chr_M01_Gloves_01_Game",
+      "package": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Gloves/Meshes/LODSplit/Chr_M01_Gloves_01_Game.uasset",
+      "vertices": 18260,
+      "triangles": 29628,
+      "bones": 52,
+      "min": [
+        0.046540457755327225,
+        0.9281477332115173,
+        -0.61810302734375
+      ],
+      "max": [
+        0.24248996376991272,
+        1.1245100498199463,
+        0.61810302734375
+      ]
+    },
+    {
+      "name": "Chr_M01_Leg_V_01_INT_Game",
+      "package": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Leg/Meshes/LODSplit/Chr_M01_Leg_V_01_INT_Game.uasset",
+      "vertices": 9435,
+      "triangles": 16240,
+      "bones": 11,
+      "min": [
+        -0.1355791687965393,
+        0.06954070925712585,
+        -0.26146724820137024
+      ],
+      "max": [
+        0.1425337791442871,
+        1.1107274293899536,
+        0.2583143711090088
+      ]
+    },
+    {
+      "name": "Chr_M01_Shoes_V_01_Game",
+      "package": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Shoes/Meshes/LODSplit/Chr_M01_Shoes_V_01_Game.uasset",
+      "vertices": 4536,
+      "triangles": 7112,
+      "bones": 12,
+      "min": [
+        -0.127268984913826,
+        -0.002368554938584566,
+        -0.28978511691093445
+      ],
+      "max": [
+        0.19007593393325806,
+        0.17430098354816437,
+        0.28978511691093445
+      ]
+    },
+    {
+      "name": "Chr_M01_Torso_01_Game",
+      "package": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Torso/Meshes/LODSplit/Chr_M01_Torso_01_Game.uasset",
+      "vertices": 11483,
+      "triangles": 19439,
+      "bones": 88,
+      "min": [
+        -0.15864551067352295,
+        1.0348095893859863,
+        -0.5678985118865967
+      ],
+      "max": [
+        0.1399393379688263,
+        1.6356375217437744,
+        0.5701780319213867
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "name": "T_Chr_M01_Gloves_01_Game_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Gloves/Textures/T_Chr_M01_Gloves_01_Game_BM.uasset"
+    },
+    {
+      "name": "T_Chr_M01_Head_SkinType0_V0_01_B",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT1",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Head/Textures/T_Chr_M01_Head_SkinType0_V0_01_B.uasset"
+    },
+    {
+      "name": "T_Chr_M01_Leg_01_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Leg/Textures/T_Chr_M01_Leg_01_BM.uasset"
+    },
+    {
+      "name": "T_Chr_M01_Leg_V_01_N_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Leg/Textures/T_Chr_M01_Leg_V_01_N_BM.uasset"
+    },
+    {
+      "name": "T_Chr_M01_Shoes_V_01_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Shoes/Textures/T_Chr_M01_Shoes_V_01_BM.uasset"
+    },
+    {
+      "name": "T_Chr_M01_Torso_01_Game_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Torso/Textures/T_Chr_M01_Torso_01_Game_BM.uasset"
+    },
+    {
+      "name": "T_Chr_NPC05_Head_01_B",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT1",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Head/Textures/T_Chr_NPC05_Head_01_B.uasset"
+    },
+    {
+      "name": "T_Chr_Npc14_Gloves_01_Game_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Gloves/Textures/T_Chr_Npc14_Gloves_01_Game_BM.uasset"
+    },
+    {
+      "name": "T_Chr_Npc14_Shoes_01_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Shoes/Textures/T_Chr_Npc14_Shoes_01_BM.uasset"
+    },
+    {
+      "name": "T_Chr_Npc_Shoes_Instructor_01_BM",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT5",
+      "path": "ABInfinite/Content/ArtResourceHD/Assets/Avatar/Shoes/Textures/T_Chr_Npc_Shoes_Instructor_01_BM.uasset"
+    }
+  ],
+  "bytes": 14812860,
+  "sha256": "5b1e86371a8db25323ecbe2bd5ac414e36b4b17685e8a97ae9a4954cf39c554a",
+  "materialMode": "Original base-color textures where resolved; simplified PBR. Procedural gait, not exported game animations.",
+  "validation": [
+    "All vertex/index ranges",
+    "Section-local bone maps resolved",
+    "Top 4 skin weights normalized",
+    "Inverse bind matrices checked",
+    "UE centimeters converted to glTF meters"
+  ]
+}

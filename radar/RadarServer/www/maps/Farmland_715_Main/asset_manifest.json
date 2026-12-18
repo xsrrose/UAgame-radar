@@ -1,0 +1,718 @@
+{
+  "mapId": "Farmland_715_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "B1",
+      "extent": [
+        -6.25,
+        -1548.5,
+        3178.5,
+        3.75
+      ],
+      "size": [
+        12739,
+        6209
+      ],
+      "png": "B1.png",
+      "sha256": "3d4a1f99229267d0f38c2fd5e0a53f1dc07e9e458beff7a628515bfabb9352cf",
+      "inputs": [
+        {
+          "building": "motel",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\motel\\B1.png",
+          "extent": [
+            1321.375,
+            -1130.5,
+            1515.875,
+            -953.625
+          ],
+          "floor": "B1",
+          "sha256": "ff6808b5c46eab1622da33cec980a3eab4c22cae45a143630fc099fe38c68d0c"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "1F",
+      "extent": [
+        -6.25,
+        -1548.5,
+        3178.5,
+        3.75
+      ],
+      "size": [
+        12739,
+        6209
+      ],
+      "png": "1F.png",
+      "sha256": "587c39191b77f956a85d97d7bcfef773d5ac4f6dd60e40f602873be0461c94fb",
+      "inputs": [
+        {
+          "building": "motel",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\motel\\1F.png",
+          "extent": [
+            1321.375,
+            -1130.5,
+            1515.875,
+            -953.625
+          ],
+          "floor": "1F",
+          "sha256": "8f9f1528d9fbb4826ab5befbb2b607d52b0a9732462e0610096c41b668288cd4"
+        },
+        {
+          "building": "fml_church01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_church01_a\\1F.png",
+          "extent": [
+            1452.625,
+            -275.625,
+            1495.5,
+            -216.5
+          ],
+          "floor": "1F",
+          "sha256": "44a75bc08a54d46b22b792f68737861acc4b7f31915625681c5235b7c72ec4f4"
+        },
+        {
+          "building": "fml_privatehouse03_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_privatehouse03_a\\1F.png",
+          "extent": [
+            509.5,
+            -1246.5,
+            547.625,
+            -1203.875
+          ],
+          "floor": "1F",
+          "sha256": "9d94ca44a678f7294da02340418f35d92da6da4164fcf5f356db8a2b406bba36"
+        },
+        {
+          "building": "fml_privatehouse03_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_privatehouse03_b\\1F.png",
+          "extent": [
+            373.0,
+            -1179.75,
+            413.0,
+            -1134.25
+          ],
+          "floor": "1F",
+          "sha256": "620ed543a875eb4097c5c34062c5ba02e91b1ba8476b3f0262cc20f2d3c65d38"
+        },
+        {
+          "building": "fml_storehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse01_a\\1F.png",
+          "extent": [
+            647.625,
+            -1094.625,
+            737.75,
+            -982.75
+          ],
+          "floor": "1F",
+          "sha256": "2db479b93d7a735f8f8fa75172e38587ee3a56f61df329d41adda7d321a7f898"
+        },
+        {
+          "building": "fml_storehouse02_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse02_a_01\\1F.png",
+          "extent": [
+            469.75,
+            -882.125,
+            537.125,
+            -840.375
+          ],
+          "floor": "1F",
+          "sha256": "27ed618929e855c001620d02272d93c73d48f52eeeceb9a80208165e2f048cda"
+        },
+        {
+          "building": "fml_storehouse02_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse02_a_02\\1F.png",
+          "extent": [
+            510.25,
+            -898.625,
+            537.125,
+            -873.625
+          ],
+          "floor": "1F",
+          "sha256": "797a9782b9f5183e7ced95fe7f3d94f93ef745b9873b119010af22341d0cf7f3"
+        },
+        {
+          "building": "fml_storehouse02_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse02_a_03\\1F.png",
+          "extent": [
+            481.875,
+            -911.0,
+            509.875,
+            -885.625
+          ],
+          "floor": "1F",
+          "sha256": "bfa55bfb6ffa52c351beff5bfaaab0b4e9c6acff9b4ab866081dc3b7003f79c4"
+        },
+        {
+          "building": "fml_storehouse02_a_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse02_a_04\\1F.png",
+          "extent": [
+            622.5,
+            -958.375,
+            712.375,
+            -887.875
+          ],
+          "floor": "1F",
+          "sha256": "d26168a8083b635f1ab9b2aad2777208a2b52c6d26657aca23acb3425d4ae689"
+        },
+        {
+          "building": "fml_warehouse02_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_warehouse02_a\\1F.png",
+          "extent": [
+            1337.0,
+            -1105.25,
+            1378.75,
+            -1073.125
+          ],
+          "floor": "1F",
+          "sha256": "062afe273864cd1e680f696735d07c1297dddefeab88ac1f901741c7acc13e9a"
+        },
+        {
+          "building": "fml_warehouse03_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_warehouse03_a\\1F.png",
+          "extent": [
+            1420.625,
+            -1114.75,
+            1471.125,
+            -1061.0
+          ],
+          "floor": "1F",
+          "sha256": "051b65f9c1b2c002bf6e7e4f8327d172a2eac48d50cad9c6b6681a6646379058"
+        },
+        {
+          "building": "fml_woodhouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_woodhouse01_a\\1F.png",
+          "extent": [
+            1250.875,
+            -705.25,
+            1282.0,
+            -677.0
+          ],
+          "floor": "1F",
+          "sha256": "e1f6a2d46683ecc81600108f2241f94f2198f3b7ca8ea144872f85cf7c3b5e20"
+        },
+        {
+          "building": "fml_woodhouse01_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_woodhouse01_b\\1F.png",
+          "extent": [
+            1131.0,
+            -750.75,
+            1220.25,
+            -676.75
+          ],
+          "floor": "1F",
+          "sha256": "eb71ff38538688bfc97b8f727f37baaec218b79c2b62017e745ccbb47a778288"
+        },
+        {
+          "building": "fml_woodhouse05a_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_woodhouse05a_a\\1F.png",
+          "extent": [
+            1018.625,
+            -933.5,
+            1043.375,
+            -911.25
+          ],
+          "floor": "1F",
+          "sha256": "7059987e75c29860336703df3bd6ef9736901e5572881b752bf1e7acd0d58d47"
+        },
+        {
+          "building": "fml_woodhouse06_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_woodhouse06_a\\1F.png",
+          "extent": [
+            1028.0,
+            -1235.125,
+            1071.75,
+            -1200.125
+          ],
+          "floor": "1F",
+          "sha256": "8584d1de44db199224b9e6f3ddaa932348a8b326572efb5ffc7280cad2787eda"
+        },
+        {
+          "building": "pub_privatehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse01_a\\1F.png",
+          "extent": [
+            1792.25,
+            -735.75,
+            1821.75,
+            -695.5
+          ],
+          "floor": "1F",
+          "sha256": "3479ac885667370e48717ebd7f266200e6028b7ba0a42d20e22c0d605f54b496"
+        },
+        {
+          "building": "pub_privatehouse02_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse02_a_01\\1F.png",
+          "extent": [
+            2445.125,
+            -817.0,
+            2504.0,
+            -756.5
+          ],
+          "floor": "1F",
+          "sha256": "5d3b9c29191ab6295b7874bb0736a26103459dbd3be17359bec82f9022b62267"
+        },
+        {
+          "building": "pub_privatehouse02_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse02_a_02\\1F.png",
+          "extent": [
+            2368.0,
+            -842.375,
+            2407.125,
+            -803.25
+          ],
+          "floor": "1F",
+          "sha256": "6ed3507db6ead4c75961516fe007c347d88120cb642d78d42a9eeaa3c3bdd74a"
+        },
+        {
+          "building": "pub_privatehouse02_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse02_a_03\\1F.png",
+          "extent": [
+            2438.125,
+            -885.75,
+            2473.375,
+            -853.125
+          ],
+          "floor": "1F",
+          "sha256": "0bd8f8af2d42f4d3355571cee019cfc8299eb5018edf142c034081192b09d0a6"
+        },
+        {
+          "building": "pub_privatehouse04_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse04_a\\1F.png",
+          "extent": [
+            968.875,
+            -741.25,
+            1012.875,
+            -695.75
+          ],
+          "floor": "1F",
+          "sha256": "37fc574e6aa3d78f72fb82d778ff1cd7c34266310df81adb882cbb03413b5d7b"
+        },
+        {
+          "building": "pub_privatehouse05_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse05_a\\1F.png",
+          "extent": [
+            2140.5,
+            -443.875,
+            2166.75,
+            -417.625
+          ],
+          "floor": "1F",
+          "sha256": "70646bf86fce87e23207ffbbdfd178aacb49083413e53497850a56435c4e625d"
+        },
+        {
+          "building": "pub_privatehouse05_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse05_b\\1F.png",
+          "extent": [
+            1485.375,
+            -540.75,
+            1509.125,
+            -517.375
+          ],
+          "floor": "1F",
+          "sha256": "774e66e235d642d0dda583ae17ae4ebe9a44c845cba5b9ed8f776fd972489317"
+        },
+        {
+          "building": "pub_privatehouse09_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse09_a\\1F.png",
+          "extent": [
+            2567.125,
+            -535.125,
+            2605.375,
+            -491.375
+          ],
+          "floor": "1F",
+          "sha256": "194f68ff56ef827eb2fda2b80dcd50feb8a94c07f117ee1bf7745dee965efc5c"
+        },
+        {
+          "building": "pub_privatehouse09_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse09_b\\1F.png",
+          "extent": [
+            1187.875,
+            -538.625,
+            1228.0,
+            -494.25
+          ],
+          "floor": "1F",
+          "sha256": "27350ed39004b1178eb2fdaa21ba7dabefe55de51d2d732f8cfff4829d419887"
+        },
+        {
+          "building": "smallbuilding01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding01_a_01\\1F.png",
+          "extent": [
+            2190.5,
+            -856.125,
+            2269.0,
+            -786.625
+          ],
+          "floor": "1F",
+          "sha256": "c51ba235fffdf3e3eb7581227d9088df1fd973b19029d5bec62541e844321b8e"
+        },
+        {
+          "building": "smallbuilding01_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding01_a_02\\1F.png",
+          "extent": [
+            2049.625,
+            -938.375,
+            2089.25,
+            -903.75
+          ],
+          "floor": "1F",
+          "sha256": "301dc65db78fe2d13a4b073149dc3e4f80e9619118f43192cc12334b52ea76ba"
+        },
+        {
+          "building": "smallbuilding01_a_03",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding01_a_03\\1F.png",
+          "extent": [
+            1923.0,
+            -961.375,
+            1958.875,
+            -925.5
+          ],
+          "floor": "1F",
+          "sha256": "960da0f7fce7b6391c051eeba73fbf4066359e4bdc0f3faab3aae1c2184f613b"
+        },
+        {
+          "building": "smallbuilding01_a_04",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding01_a_04\\1F.png",
+          "extent": [
+            1955.875,
+            -999.25,
+            1994.75,
+            -970.25
+          ],
+          "floor": "1F",
+          "sha256": "8ac7e1c78544c9aef090677b983b1679e100060fca11aa21545491891d355c37"
+        },
+        {
+          "building": "smallbuilding02_b_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding02_b_01\\1F.png",
+          "extent": [
+            2652.25,
+            -730.875,
+            2685.75,
+            -691.0
+          ],
+          "floor": "1F",
+          "sha256": "d790c47430ece742cf4da8cfe9860f80b4b26dacfc5d498db5e51551ccc16e02"
+        },
+        {
+          "building": "smallbuilding02_b_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding02_b_02\\1F.png",
+          "extent": [
+            2662.5,
+            -765.375,
+            2697.25,
+            -733.875
+          ],
+          "floor": "1F",
+          "sha256": "01804df027a6facd9bb76281106da348269bc99d9bb6b2fd3cf59da01a22f50e"
+        },
+        {
+          "building": "smallbuilding08_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding08_a\\1F.png",
+          "extent": [
+            1414.75,
+            -682.625,
+            1438.5,
+            -653.375
+          ],
+          "floor": "1F",
+          "sha256": "0add8ba37c1c2b9f825a8c0d0bede759cfc15b5693810500f398a8e44cff979d"
+        },
+        {
+          "building": "smallbuilding17_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding17_a\\1F.png",
+          "extent": [
+            2707.5,
+            -897.0,
+            2731.625,
+            -873.0
+          ],
+          "floor": "1F",
+          "sha256": "f92fe12127fad4e495501dfb58e915c0249cd2f362a0c194cba42f795f6dbcb9"
+        },
+        {
+          "building": "storehouse11_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\storehouse11_a\\1F.png",
+          "extent": [
+            2404.0,
+            -491.0,
+            2496.375,
+            -422.5
+          ],
+          "floor": "1F",
+          "sha256": "250698e136b8fec0c6667a991c47f4ddf7b9e57f13819d205b8d3674a5227919"
+        },
+        {
+          "building": "storehouse11_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\storehouse11_b\\1F.png",
+          "extent": [
+            2518.5,
+            -631.25,
+            2615.125,
+            -552.375
+          ],
+          "floor": "1F",
+          "sha256": "5dff8a805b309d696e3c2cfc749e964dff7affe4553ae0468705043830b929e3"
+        },
+        {
+          "building": "woodhouse07_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\woodhouse07_a_01\\1F.png",
+          "extent": [
+            2167.125,
+            -535.125,
+            2262.375,
+            -482.25
+          ],
+          "floor": "1F",
+          "sha256": "163c48c920122c45cb28e8ed640cacd7d13b897df7ca10e8b90b5f40e8ca0b09"
+        },
+        {
+          "building": "woodhouse07_a_02",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\woodhouse07_a_02\\1F.png",
+          "extent": [
+            2153.5,
+            -577.125,
+            2181.125,
+            -540.375
+          ],
+          "floor": "1F",
+          "sha256": "08812d0e2cfbf9170f84da5c4d72edb4471b40983b8d81462309e6868fc26943"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "mode": "2F",
+      "extent": [
+        -6.25,
+        -1548.5,
+        3178.5,
+        3.75
+      ],
+      "size": [
+        12739,
+        6209
+      ],
+      "png": "2F.png",
+      "sha256": "c1875691cdfd08738430efa1274ef048d5d595e09290a1141912982f727c21ab",
+      "inputs": [
+        {
+          "building": "motel",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\motel\\2F.png",
+          "extent": [
+            1321.375,
+            -1130.5,
+            1515.875,
+            -953.625
+          ],
+          "floor": "2F",
+          "sha256": "a56ba66c1bc156889cd3db36ab64c079c917ca70003f3a78cdb2caf0b759fd72"
+        },
+        {
+          "building": "fml_privatehouse03_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_privatehouse03_a\\2F.png",
+          "extent": [
+            509.5,
+            -1246.5,
+            547.625,
+            -1203.875
+          ],
+          "floor": "2F",
+          "sha256": "0bd49b9b40c000199079f6526ccdd605e3369a9d97c2873d6d7094be756a3bc1"
+        },
+        {
+          "building": "fml_privatehouse03_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_privatehouse03_b\\2F.png",
+          "extent": [
+            373.0,
+            -1179.75,
+            413.0,
+            -1134.25
+          ],
+          "floor": "2F",
+          "sha256": "e14851f6fb62ceda3852015cdd81789b0195d9112f23ac18fbadd7fbfc291e33"
+        },
+        {
+          "building": "fml_storehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_storehouse01_a\\2F.png",
+          "extent": [
+            647.625,
+            -1094.625,
+            737.75,
+            -982.75
+          ],
+          "floor": "2F",
+          "sha256": "ce5f44735b869be0de96dee580e650e0f4d9ce7d04739cb05bec5f0283efb4f1"
+        },
+        {
+          "building": "fml_woodhouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\fml_woodhouse01_a\\2F.png",
+          "extent": [
+            1250.875,
+            -705.25,
+            1282.0,
+            -677.0
+          ],
+          "floor": "2F",
+          "sha256": "d7c053bc7bd2d872d34357d8b19789f60b180e94d5d95f4badd2dfb5fc83a9ef"
+        },
+        {
+          "building": "pub_privatehouse01_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse01_a\\2F.png",
+          "extent": [
+            1792.25,
+            -735.75,
+            1821.75,
+            -695.5
+          ],
+          "floor": "2F",
+          "sha256": "9e7d40d7c16dfd0934bfe8d4eab6baab9453ed5c6142b421662cd9a494ce75e8"
+        },
+        {
+          "building": "pub_privatehouse02_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse02_a_01\\2F.png",
+          "extent": [
+            2445.125,
+            -817.0,
+            2504.0,
+            -756.5
+          ],
+          "floor": "2F",
+          "sha256": "057f515c0441ca95e987bf32ef0fe75a063419a3504aa65f3f093d8d41d75c2e"
+        },
+        {
+          "building": "pub_privatehouse05_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse05_a\\2F.png",
+          "extent": [
+            2140.5,
+            -443.875,
+            2166.75,
+            -417.625
+          ],
+          "floor": "2F",
+          "sha256": "19af7b07d8c525f8609e4e1c4b4bffecbbfea09236521080274f7a9a713bbae1"
+        },
+        {
+          "building": "pub_privatehouse05_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse05_b\\2F.png",
+          "extent": [
+            1485.375,
+            -540.75,
+            1509.125,
+            -517.375
+          ],
+          "floor": "2F",
+          "sha256": "5db005f16df13de7d5cb57652a95864f2cb99db523291623ec1f0470123f7eca"
+        },
+        {
+          "building": "pub_privatehouse09_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse09_a\\2F.png",
+          "extent": [
+            2567.125,
+            -535.125,
+            2605.375,
+            -491.375
+          ],
+          "floor": "2F",
+          "sha256": "94bb407f60bce455a2a8d27ca9f42d4f4ce5743d3de1599ea53fde0043098f23"
+        },
+        {
+          "building": "pub_privatehouse09_b",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\pub_privatehouse09_b\\2F.png",
+          "extent": [
+            1187.875,
+            -538.625,
+            1228.0,
+            -494.25
+          ],
+          "floor": "2F",
+          "sha256": "fd7e72f4ea398564ab52f7c9b8e3905191ea484504523a2f2f73878085495365"
+        },
+        {
+          "building": "smallbuilding01_a_01",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding01_a_01\\2F.png",
+          "extent": [
+            2190.5,
+            -856.125,
+            2269.0,
+            -786.625
+          ],
+          "floor": "2F",
+          "sha256": "0dc79b54df6157a5a372fc007b326beec452c5ec8e5b5071d89587ae605e36e7"
+        },
+        {
+          "building": "smallbuilding08_a",
+          "image": "D:\\UA\\3DRadar\\Map\\Farmland_715_Main\\pak-buildings\\buildings\\smallbuilding08_a\\2F.png",
+          "extent": [
+            1414.75,
+            -682.625,
+            1438.5,
+            -653.375
+          ],
+          "floor": "2F",
+          "sha256": "e5de964f67ba1f581375ce1a1ce726d1209bdabd14a1e308f105f5b361aa6b01"
+        }
+      ],
+      "levels": null,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    }
+  ],
+  "unmappedSourceFloors": [
+    {
+      "building": "pub_privatehouse05_a",
+      "floor": "3F",
+      "reason": "outside reference display floors or deep structural slab"
+    },
+    {
+      "building": "pub_privatehouse05_b",
+      "floor": "3F",
+      "reason": "outside reference display floors or deep structural slab"
+    }
+  ],
+  "base": {
+    "origin": [
+      -6.25,
+      3.75
+    ],
+    "extent": [
+      0,
+      -1541,
+      3161,
+      0
+    ],
+    "baseResolution": 0.25,
+    "minZoom": 2,
+    "pixelScale": 1.0
+  },
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      -6.25,
+      -1548.5,
+      3178.5,
+      3.75
+    ],
+    "size": [
+      12739,
+      6209
+    ],
+    "order": [
+      "B1",
+      "1F",
+      "2F"
+    ]
+  }
+}

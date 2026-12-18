@@ -1,0 +1,151 @@
+{
+  "mapId": "TVStation_Main",
+  "source": "PAK textures and PAK LOD0 geometry only",
+  "referenceRole": "floor IDs, image layout and display bounds; no reference pixels or vector paths copied",
+  "layers": [
+    {
+      "mode": "1F",
+      "url": "1F/{z}/{x}/{y}.webp",
+      "source": "PAK native TVStation1F",
+      "png": "1F.png",
+      "extent": [
+        0,
+        -2147,
+        3817,
+        0
+      ],
+      "size": [
+        7634,
+        4294
+      ],
+      "sha256": "223422873bfb7022dcc58deb4a0cb9aca2f448bcaea34e1b2ad566b68d9e8f26"
+    },
+    {
+      "mode": "2F",
+      "url": "2F/{z}/{x}/{y}.webp",
+      "levels": [
+        {
+          "z": 4,
+          "columns": 8,
+          "rows": 5,
+          "resolution": 2.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 5,
+          "columns": 15,
+          "rows": 9,
+          "resolution": 1.0,
+          "pixelScale": 1.0
+        },
+        {
+          "z": 6,
+          "columns": 30,
+          "rows": 17,
+          "resolution": 0.5,
+          "pixelScale": 1.0
+        }
+      ],
+      "textures": [
+        {
+          "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_TVStation2F_BG3.uexp",
+          "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+          "png": "H_BigMap_TVStation2F_BG3.png",
+          "payloadSha1Verified": true,
+          "decodedSha256": "de68c7b5ad0f7fc6eca717f2367693be42a3575015dbed2631abbdc4986c5f37",
+          "pngSha256": "2e7d2ba10ee6eab4f5e43e15daf45f85f81ae5930fbc9ed92f339f418287de73",
+          "width": 4096,
+          "height": 2048,
+          "format": "PF_DXT1",
+          "mips": 13,
+          "first_mip": 0
+        },
+        {
+          "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_TVStation2F_BG1.uexp",
+          "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+          "png": "H_BigMap_TVStation2F_BG1.png",
+          "payloadSha1Verified": true,
+          "decodedSha256": "7d0317a7a97ddb5944fbf1ec39f3799d5fdaeffdbcb5a8ffa8fefa7099b47edc",
+          "pngSha256": "35ac698f40c6c204d990b0bdfe205b5d9e11c1326234a169e9e97696218db5f2",
+          "width": 4096,
+          "height": 2048,
+          "format": "PF_DXT1",
+          "mips": 13,
+          "first_mip": 0
+        },
+        {
+          "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_TVStation2F_BG4.uexp",
+          "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+          "png": "H_BigMap_TVStation2F_BG4.png",
+          "payloadSha1Verified": true,
+          "decodedSha256": "c5e052314a58648fb10dabd06048004289200db3a9eb5c7f88f79af17ca0af18",
+          "pngSha256": "c772a3e14434d2b5e0e54a3b689f9aae26d1ed96a78255af109a36f9094fa1d9",
+          "width": 4096,
+          "height": 2048,
+          "format": "PF_DXT1",
+          "mips": 13,
+          "first_mip": 0
+        },
+        {
+          "asset": "UAGame/Content/InBattle/UI/Atlas/H_BigMap/Textures/H_BigMap_TVStation2F_BG2.uexp",
+          "pak": "D:\\UA\\Paks\\pakchunk5-WindowsNoEditor.pak",
+          "png": "H_BigMap_TVStation2F_BG2.png",
+          "payloadSha1Verified": true,
+          "decodedSha256": "712a229d174a1170d73dd311516fb42eae748f5a901a970f7a8bd00c5d61f83c",
+          "pngSha256": "e73a84d93483ba29767dd3e9a0380bdbe56c89dcd608901e81b97b44010bdbf7",
+          "width": 4096,
+          "height": 2048,
+          "format": "PF_DXT1",
+          "mips": 13,
+          "first_mip": 0
+        }
+      ],
+      "png": "2F.png",
+      "extent": [
+        0,
+        -2147,
+        3817,
+        0
+      ],
+      "size": [
+        7634,
+        4294
+      ],
+      "sha256": "9c3d689ea1afae59279949c86cea83b035eeabb014548443098b0d82864b7d60"
+    }
+  ],
+  "unmappedSourceFloors": [],
+  "base": {
+    "origin": [
+      0,
+      0
+    ],
+    "extent": [
+      0,
+      -2147,
+      3817,
+      0
+    ],
+    "baseResolution": 0.5,
+    "minZoom": 4,
+    "pixelScale": 1.0
+  },
+  "combined": {
+    "file": "Combined.png",
+    "extent": [
+      0,
+      -2147,
+      3817,
+      0
+    ],
+    "size": [
+      7634,
+      4294
+    ],
+    "order": [
+      "1F",
+      "2F"
+    ],
+    "note": "Native floor rasters are opaque; all-layer composition equals the upper raster, while marker visibility is not part of image processing."
+  }
+}
