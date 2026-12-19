@@ -23,6 +23,37 @@
     return null;
   }
   const unknown = v => v == null ? '?' : v;
+  const containerLabels = new Set(['容器', '容器列表', '容器 / 尸体', '容器显示', '显示容器',
+    '容器分类设置', '容器内容筛选', '容器类型', '尸体盒子', '人机盒子', '玩家盒子',
+    'AI盒', '玩家盒', '显示容器内物品']);
+  function directText(element) {
+    return Array.from(element.childNodes).filter(node => node.nodeType === Node.TEXT_NODE)
+      .map(node => node.textContent).join(' ').replace(/\s+/g, ' ').trim();
+  }
+  function hideContainerControls(root = document) {
+    const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll('*')]
+      : [...document.querySelectorAll('*')];
+    for (const element of elements) {
+      if (!containerLabels.has(directText(element))) continue;
+      const target = element.closest('.ivu-form-item,.el-form-item,.setting-row,.settings-row,.config-field,.field,.card,.settings-card,.ivu-collapse-item,.el-collapse-item,[role="menuitem"],li,label,button') || element.parentElement;
+      if (target && target !== document.body && target.id !== 'app') target.dataset.containerUiDisabled = 'true';
+    }
+  }
+  function installContainerUiBlocker() {
+    const style = document.createElement('style');
+    style.textContent = '[data-container-ui-disabled="true"]{display:none!important}';
+    document.head.append(style);
+    const start = () => {
+      hideContainerControls();
+      new MutationObserver(records => {
+        for (const record of records) for (const node of record.addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) hideContainerControls(node);
+        }
+      }).observe(document.body, {childList: true, subtree: true});
+    };
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start, {once: true}) : start();
+  }
+  installContainerUiBlocker();
   function player(a) {
     const [x, y, z] = a.position;
     const name = a.name || `#${a.id}`;
@@ -64,15 +95,18 @@
       cfg.Transparency = 75;
       vm._offlineConfigured = true;
     }
+    cfg.item.showAibox = true; cfg.item.showPlayerBox = true;
+    const containerLayer = vm.maplayer?.Container;
+    containerLayer?.setVisible?.(true);
     const local = frame.players.find(a => a.local);
     const all = frame.players.filter(a => !a.local);
     const data = {s: 3, m: frame.map, loc: local ? player(local) : undefined,
       fList: all.filter(a => a.teammate === true).map(player),
       emList: all.filter(a => a.teammate !== true).map(player),
-      cList: frame.corpses.map(c => ({x: c.position[0], y: c.position[1], z: c.position[2] / 100,
+      cList: (frame.corpses || []).map(c => ({x: c.position[0], y: c.position[1], z: c.position[2] / 100,
         id: c.id, t: c.type === 'ai_corpse' ? 2 : c.type === 'player_corpse' ? 3 : 0,
-        n: `${c.type === 'ai_corpse' ? '人机盒' : c.type === 'player_corpse' ? '真人盒' : '类型未知盒'} #${c.id}`,
-        ciList: [], d: 0})),
+        n: `${c.type === 'ai_corpse' ? '人机尸体盒' : '玩家尸体盒'} #${c.id}`,
+        ciList: [], d: c.distance ?? 0})),
       iList: (frame.ground_items || []).map(row => ({...row.item, z: row.item.z / 100,
         actor_guid: row.actor_guid, catalog_id: row.catalog_id})), pList: [], eList: []};
     if (vm.mapName !== frame.map) vm.renderMap({s: 3, m: frame.map});
@@ -82,7 +116,7 @@
     if (typeof vm.enemyLayer?.setDeclutter === 'function') vm.enemyLayer.setDeclutter(true);
     // The original renderer treats empty arrays as incremental updates.
     if (!data.emList.length) vm.AddEnemies([]);
-    if (!data.cList.length) vm.maplayer.Container.getSource().clear(true);
+    if (!data.cList.length) containerLayer?.getSource?.().clear(true);
     if (!data.iList.length) vm.maplayer.items.getSource().clear(true);
     vm.$Message.destroy();
     if (!vm._offlineFramed && frame.players.length) {

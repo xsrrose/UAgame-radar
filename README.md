@@ -61,9 +61,26 @@ python .\uagame_radar_replay.py `
 
 Open <http://127.0.0.1:27418/replay.html>. The standard RadarWindows Node server source is under `radar/RadarServer`. Install its native `uWebSockets.js` dependency using the upstream package reference in `package.json`.
 
-The [web root](radar/RadarServer/www) includes seven current cloud 2D basemap sets in `maps/ABS6` (14,902 files, including `Cthulhu_Main`), the earlier six-map set in `maps/*` for compatibility, the Farm, Airport and TVStation 3D scenes, character and weapon models, textures, UI images and fonts. The client's active map-base URL is local (`/maps/ABS6`), so normal viewing does not fetch the remote map host. A normal Git checkout includes these files with no separate download or Git LFS step. See `maps/ABS6/README.md` for per-map counts and the 3D scene coverage boundary.
+The [web root](radar/RadarServer/www) includes seven current cloud 2D basemap sets in `maps/ABS6` (14,902 files, including `Cthulhu_Main`), the earlier six-map set in `maps/*` for compatibility, UI images and fonts. The client is 2D-only; the 3D toggle, scene bundle and model assets were removed. Its active map-base URL is local (`/maps/ABS6`), so normal viewing does not fetch the remote map host. A normal Git checkout includes these files with no separate download or Git LFS step. See `maps/ABS6/README.md` for per-map counts and the cloud 404 boundaries.
 
 The browser integration test `tools/test_radar_replay.cjs` expects local replay reports and Playwright with Microsoft Edge; it is intentionally not part of the default public-fixture pytest run.
+
+## Cloud rooms, capture and installer
+
+`cloud/` is the Arena-adapted room stack:
+
+- **Portal:** card login, a stable per-license room, room expiry, share links and recordings.
+- **Radar:** `/radar` serves the 2D client only; `cloud-live-bridge.js` connects the browser to the room WebSocket and renders live player/equipment/ground-item frames. 3D has been removed.
+- **Capture:** the OpenWrt / iStoreOS collector observes TGCP flows and allocated UDP on the router, uploads only matching copies and reports the allocated port. The original game path stays direct.
+- **Router install:** authenticated one-time commands download a verified package matching the router architecture, install the procd service and add the `服务 → Arena Radar` LuCI entry where supported.
+
+```powershell
+cd cloud
+..\.venv\Scripts\python.exe .\tools\build.py
+go test ./...
+```
+
+See [cloud/README.md](cloud/README.md) for the room API, build output and security boundaries.
 
 ## PAK/catalog mapping
 

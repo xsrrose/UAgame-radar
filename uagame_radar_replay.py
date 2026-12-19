@@ -16,14 +16,16 @@ from uagame_ownership import preceding_ownership
 
 
 class Replay:
-    def __init__(self, directory):
-        self.directory = Path(directory)
-        self.data = {name: json.loads((self.directory / (name + '.json')).read_text(encoding='utf-8'))
-                     for name in ('summary', 'identity', 'entities', 'local-movement',
-                                  'character-state', 'observations', 'extended-state',
-                                  'ammo', 'equipment', 'catalog-bindings', 'inventory', 'inventory-common',
-                                  'ground-items')}
-        self.times = {p.index: p.timestamp for p in read_pcap(Path(self.data['summary']['source']))}
+    def __init__(self, directory=None, *, documents=None, times=None, catalog=None):
+        self.directory = Path(directory) if directory is not None else None
+        names = ('summary', 'identity', 'entities', 'local-movement', 'character-state',
+                 'observations', 'extended-state', 'ammo', 'equipment', 'catalog-bindings',
+                 'inventory', 'inventory-common', 'ground-items')
+        self.data = (documents if documents is not None else
+                     {name: json.loads((self.directory / (name + '.json')).read_text(encoding='utf-8'))
+                      for name in names})
+        self.times = (dict(times) if times is not None else
+                      {p.index: p.timestamp for p in read_pcap(Path(self.data['summary']['source']))})
         self.local_id = next(r['actor_guid'] for r in self.data['identity']['links'] if r['is_local'])
         self.events = []
         self.lifetimes = {}
@@ -31,8 +33,9 @@ class Replay:
             if r.get('object_guid') is None:
                 self.lifetimes.setdefault(r['actor_guid'], []).append(r)
         self.bindings = {r['actor_guid']: r for r in self.data['catalog-bindings']['bindings']}
-        catalog_path = self.data['catalog-bindings'].get('catalog_source')
-        catalog = json.loads(Path(catalog_path).read_text(encoding='utf-8')) if catalog_path else []
+        if catalog is None:
+            catalog_path = self.data['catalog-bindings'].get('catalog_source')
+            catalog = json.loads(Path(catalog_path).read_text(encoding='utf-8')) if catalog_path else []
         catalog = catalog if isinstance(catalog, list) else catalog.get('rows', catalog.get('items', []))
         self.catalog = {int(r['id']): r for r in catalog}
         for r in self.data['entities']['remote_character_family']['characters']:

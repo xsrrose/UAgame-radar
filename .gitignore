@@ -42,3 +42,8 @@ evidence/pak-asset-mapping/blueprints.jsonl
 evidence/pak-asset-mapping/cache-source.json
 radar/RadarServer/www/js/*.map
 radar/RadarServer/www/css/*.map
+cloud/bin/
+cloud/var/
+cloud/dist/*
+!cloud/dist/manifest.json
+radar/RadarServer/www/3D/

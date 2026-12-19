@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Arena Radar 采集</title>
+  <style>
+    body{font:16px system-ui;background:#101018;color:#e5e9f3;max-width:680px;margin:40px auto;padding:20px}
+    input,select,button,a{box-sizing:border-box;display:block;margin:12px 0;padding:12px;width:100%}
+    input,select{background:#1d2030;border:1px solid #50566a;color:inherit;border-radius:6px}
+    button{background:#ff91b9;border:0;border-radius:6px;cursor:pointer}button:disabled{opacity:.55}
+    a{color:#9ecbff;overflow-wrap:anywhere}p{line-height:1.6}#error{color:#ffabb0}
+    .row{display:grid;grid-template-columns:1fr auto;gap:8px}.row button{width:auto}[hidden]{display:none!important}
+    .remember{display:flex;align-items:center;gap:8px}.remember input{width:auto;margin:0}
+  </style>
+</head>
+<body>
+  <h1>Arena Radar 软路由采集</h1>
+  <p>卡密验证临时关闭。请填写雷达控制台显示的本机房间码，让采集端加入同一个隔离房间。采集器只旁路复制 TGCP 会话和云端确认的战局 UDP 端口；原游戏流量仍直连游戏服务器。</p>
+  <p id="error"></p>
+  <form id="form">
+    <label>游戏设备<div class="row"><select id="device" required></select><button id="refresh" type="button">扫描</button></div></label>
+    <label>本机房间码<input id="card" type="password" autocomplete="off" maxlength="256" required></label>
+    <label class="remember"><input id="remember" type="checkbox">仅在此浏览器记住房间码</label>
+    <button>登录并开启采集</button>
+  </form>
+  <section id="active" hidden>
+    <p id="room"></p>
+    <a id="roomlink" target="_blank" rel="noopener">打开雷达房间</a>
+    <p id="filter">正在等待 TGCP 分配消息，UDP 暂存在本机短队列中。</p>
+    <p id="stats"></p>
+    <button id="stop">停止采集</button>
+  </section>
+  <script>
+    const $=id=>document.getElementById(id);
+    let savedAdmin='';try{savedAdmin=sessionStorage.getItem('arena_admin')||''}catch{}
+    const admin=new URLSearchParams(location.hash.slice(1)).get('admin')||savedAdmin;
+    if(admin)try{sessionStorage.setItem('arena_admin',admin)}catch{}
+    history.replaceState(null,'',location.pathname);
+    const cardKey='arena_radar_capture_card';
+    try{const saved=localStorage.getItem(cardKey);if(saved){$('card').value=saved;$('remember').checked=true}}catch{}
+    async function api(path,method='GET',data){
+      const r=await fetch(path,{method,headers:{Authorization:'Bearer '+admin,...(data?{'Content-Type':'application/json'}:{})},body:data?JSON.stringify(data):undefined});
+      if(!r.ok)throw new Error(await r.text());return r;
+    }
+    function renderDevices(data){
+      const select=$('device'),selected=select.value||data.selected;select.textContent='';
+      for(const row of data.devices){const option=document.createElement('option');option.value=row.ip;option.textContent=[row.name||'未命名设备',row.ip,row.mac].filter(Boolean).join(' · ');option.selected=row.ip===selected;select.append(option)}
+      if(!select.options.length){const option=document.createElement('option');option.textContent='未发现设备';option.value='';select.append(option)}
+    }
+    async function devices(scan=false){
+      $('refresh').disabled=true;
+      try{renderDevices(await(await api(scan?'/api/devices/scan':'/api/devices',scan?'POST':'GET')).json())}
+      catch(error){$('error').textContent=error.message}
+      finally{$('refresh').disabled=false}
+    }
+    async function update(){
+      try{
+        const state=await(await api('/api/status')).json();$('active').hidden=!state.active;$('form').hidden=state.active;$('error').textContent=state.error||'';
+        if(state.active){$('room').textContent='房间 '+state.room+' · 设备 '+state.device_ip+' · 到期 '+new Date(state.expires_at).toLocaleString();$('roomlink').href=state.room_url;$('filter').textContent=state.capture_port?'已锁定战局 UDP 端口 '+state.capture_port+'，只复制匹配流量。':'等待服务端从 TGCP 分配消息确认战局 UDP 端口。';$('stats').textContent='服务端已确认 '+state.sent+' 条事件；本地队列丢弃 '+state.dropped+' 条。'}
+      }catch(error){$('error').textContent=error.message}
+    }
+    $('refresh').onclick=()=>devices(true);
+    $('form').onsubmit=async event=>{event.preventDefault();const button=$('form').querySelector('button:not([type])'),card=$('card').value;button.disabled=true;try{const ip=$('device').value;if(!ip)throw new Error('请选择游戏设备');await api('/api/device','POST',{ip});await api('/api/login','POST',{card});try{$('remember').checked?localStorage.setItem(cardKey,card):localStorage.removeItem(cardKey)}catch{}await update()}catch(error){$('error').textContent=error.message}finally{button.disabled=false}};
+    $('stop').onclick=async()=>{await api('/api/stop','POST');await devices();await update()};
+    devices();update();setInterval(update,3000);
+  </script>
+</body>
+</html>

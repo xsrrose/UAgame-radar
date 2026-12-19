@@ -57,24 +57,15 @@ class CloudBasemapTests(unittest.TestCase):
         self.assertIn("/js/app.80c08f7a.js?v=cn3", index)
 
 
-class Existing3DAssetTests(unittest.TestCase):
-    def test_indexed_3d_scenes_are_complete(self) -> None:
-        resource_root = WWW / "3D" / "resources" / "R3D"
-        index = json.loads((resource_root / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(set(index["preloadByMap"]), {"Farm", "Airport", "TVStation"})
-        self.assertEqual(len(index["files"]), 1166)
-        checked = 0
-        for name, entry in index["files"].items():
-            path = resource_root / entry["path"]
-            self.assertTrue(path.is_file(), name)
-            self.assertEqual(path.stat().st_size, entry["bytes"], name)
-            if checked < 24 or name.endswith(".glb"):
-                self.assertEqual(
-                    hashlib.sha256(path.read_bytes()).hexdigest(),
-                    entry["sha256"],
-                    name,
-                )
-            checked += 1
+class Removed3DFeatureTests(unittest.TestCase):
+    def test_3d_scene_assets_and_toggle_are_removed(self) -> None:
+        self.assertFalse((WWW / "3D").exists())
+        self.assertFalse((WWW / "js" / "radar-3d-scene.e9e9267a.js").exists())
+        for name in ("app.340a9855.js", "app.80c08f7a.js"):
+            script = (WWW / "js" / name).read_text(encoding="utf-8")
+            self.assertIn("supportsThreeD(){return!1}", script)
+            self.assertNotIn('staticClass:"view-mode-switch"', script)
+            self.assertNotIn("radar-3d-scene.e9e9267a.js", script)
 
 
 if __name__ == "__main__":

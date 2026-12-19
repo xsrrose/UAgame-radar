@@ -1,0 +1,17 @@
+{
+  "router_profiles": {
+    "x86_64": "amd64",
+    "aarch64_generic": "arm64",
+    "aarch64_cortex-a53": "arm64",
+    "arm_cortex-a7_neon-vfpv4": "armv7",
+    "arm_cortex-a9_neon": "armv7",
+    "arm_cortex-a15_neon-vfpv4": "armv7",
+    "arm_cortex-a5_neon-vfpv4": "armv7",
+    "mipsel_24kc": "mipsle"
+  },
+  "windows_gateway": "amd64",
+  "server": [
+    "amd64",
+    "arm64"
+  ]
+}
