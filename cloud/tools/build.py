@@ -64,7 +64,7 @@ def main() -> int:
     hashes = []
     for path in sorted(archives):
         hashes.append(f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}")
-    (DIST / "checksums.sha256").write_text("\n".join(hashes) + "\n", encoding="ascii")
+    (DIST / "checksums.sha256").write_bytes(("\n".join(hashes) + "\n").encode("ascii"))
     return 0
 
 

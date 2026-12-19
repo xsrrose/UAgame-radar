@@ -34,7 +34,7 @@ file="collector-$arch.tar.gz"
 echo "识别架构：$arch，正在下载配套服务。"
 download "$ORIGIN/downloads/$file?token=$TOKEN" "$tmp/package.tar.gz"
 download "$ORIGIN/downloads/checksums.sha256?token=$TOKEN" "$tmp/checksums.sha256"
-expected=$(awk -v name="$file" '$2==name {print $1}' "$tmp/checksums.sha256")
+expected=$(awk -v name="$file" '{ sub(/\r$/, "", $2); if ($2 == name) print $1 }' "$tmp/checksums.sha256")
 actual=$(sha256sum "$tmp/package.tar.gz" | awk '{print $1}')
 [ -n "$expected" ] && [ "$actual" = "$expected" ] || { echo '校验失败，安装终止。';exit 1; }
 tar -xzf "$tmp/package.tar.gz" -C "$tmp"
