@@ -61,7 +61,7 @@ python .\uagame_radar_replay.py `
 
 Open <http://127.0.0.1:27418/replay.html>. The standard RadarWindows Node server source is under `radar/RadarServer`. Install its native `uWebSockets.js` dependency using the upstream package reference in `package.json`.
 
-The [web root](radar/RadarServer/www) includes six 2D maps (19,308 tiles), the Farm, Airport and TVStation 3D scenes, character and weapon models, textures, UI images and fonts. A normal Git checkout includes these files (about 858 MiB), with no separate download or Git LFS step. The map delivery manifest describes some intermediate images. The web client uses the packaged tiles and floor images.
+The [web root](radar/RadarServer/www) includes seven current cloud 2D basemap sets in `maps/ABS6` (14,902 files, including `Cthulhu_Main`), the earlier six-map set in `maps/*` for compatibility, the Farm, Airport and TVStation 3D scenes, character and weapon models, textures, UI images and fonts. The client's active map-base URL is local (`/maps/ABS6`), so normal viewing does not fetch the remote map host. A normal Git checkout includes these files with no separate download or Git LFS step. See `maps/ABS6/README.md` for per-map counts and the 3D scene coverage boundary.
 
 The browser integration test `tools/test_radar_replay.cjs` expects local replay reports and Playwright with Microsoft Edge; it is intentionally not part of the default public-fixture pytest run.
 
