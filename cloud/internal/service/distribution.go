@@ -101,12 +101,19 @@ func (s *Service) installScript(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "installer unavailable", 503)
 		return
 	}
-	text := strings.ReplaceAll(string(b), "@@ORIGIN@@", s.cfg.PublicURL)
+	text := unixLineEndings(string(b))
+	text = strings.ReplaceAll(text, "@@ORIGIN@@", s.cfg.PublicURL)
 	text = strings.ReplaceAll(text, "@@TOKEN@@", r.URL.Query().Get("token"))
 	w.Header().Set("Content-Type", "text/x-shellscript; charset=utf-8")
 	w.Header().Set("Cache-Control", "no-store")
 	w.Write([]byte(text))
 }
+
+func unixLineEndings(text string) string {
+	text = strings.ReplaceAll(text, "\r\n", "\n")
+	return strings.ReplaceAll(text, "\r", "")
+}
+
 func (s *Service) download(w http.ResponseWriter, r *http.Request) {
 	if !s.distributionAuth(r) {
 		http.Error(w, "installation login expired", 401)

@@ -6,3 +6,6 @@ radar/RadarServer/www/maps/** -text whitespace=cr-at-eol
 radar/RadarServer/www/3D/** -text whitespace=cr-at-eol
 radar/RadarServer/www/img/** -text whitespace=cr-at-eol
 radar/RadarServer/www/fonts/** -text whitespace=cr-at-eol
+cloud/deploy/*.sh text eol=lf
+cloud/deploy/*.init text eol=lf
+cloud/internal/service/router-bootstrap.ps1 text eol=lf

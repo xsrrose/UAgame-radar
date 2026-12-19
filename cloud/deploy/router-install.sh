@@ -1,5 +1,6 @@
 #!/bin/sh
-set -eu
+set -e
+set -u
 ORIGIN='@@ORIGIN@@'
 TOKEN='@@TOKEN@@'
 [ "$(id -u)" = 0 ] || { echo '请使用 root 执行。'; exit 1; }

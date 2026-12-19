@@ -29,7 +29,8 @@ func (s *Service) windowsInstallScript(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	endpoint := s.cfg.PublicURL + "/install/router.sh?token=" + r.URL.Query().Get("token")
-	text := strings.ReplaceAll(windowsBootstrap, "@@ROUTER_URL_BASE64@@", base64.StdEncoding.EncodeToString([]byte(endpoint)))
+	text := unixLineEndings(windowsBootstrap)
+	text = strings.ReplaceAll(text, "@@ROUTER_URL_BASE64@@", base64.StdEncoding.EncodeToString([]byte(endpoint)))
 	w.Header().Set("Content-Type", "text/plain; charset=utf-8")
 	w.Header().Set("Cache-Control", "no-store")
 	w.Header().Set("X-Content-Type-Options", "nosniff")
