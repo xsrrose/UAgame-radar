@@ -13,7 +13,7 @@ func TestRouterScriptsUseUnixLineEndings(t *testing.T) {
 	if strings.ContainsRune(windowsBootstrap, '\r') {
 		t.Fatal("embedded Windows bootstrap contains carriage returns")
 	}
-	for _, name := range []string{"router-install.sh", "valorant-capture.init"} {
+	for _, name := range []string{"router-install.sh", "arena-radar-router.init", "arena-radar-router.htm", "arena-radar-router-menu.json"} {
 		data, err := os.ReadFile(filepath.Join("..", "..", "deploy", name))
 		if err != nil {
 			t.Fatal(err)

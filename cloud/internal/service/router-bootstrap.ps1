@@ -36,7 +36,7 @@ $quotedUrl = "'" + $routerUrl.Replace("'", "'\''") + "'"
 # The generated temporary path contains no spaces; avoiding double quotes also preserves argv on Windows PowerShell 5.1.
 $remoteScript = @'
 set -eu
-tmp=$(mktemp /tmp/zero-radar-bootstrap.XXXXXX)
+tmp=$(mktemp /tmp/arena-radar-router-bootstrap.XXXXXX)
 trap 'rm -f $tmp' EXIT
 if command -v curl >/dev/null 2>&1; then
   curl -fsSL --connect-timeout 15 --max-time 180 @@ROUTER_URL@@ -o $tmp
@@ -48,31 +48,30 @@ else
 fi
 test -s $tmp
 sh $tmp
-test -x /etc/init.d/valorant-capture
-router_ip=$(uci -q get valorant-capture.main.router_ip || true)
+test -x /etc/init.d/arena-radar-router
+router_ip=$(uci -q get arena-radar-router.main.router_ip || true)
 if [ -z $router_ip ]; then
-  printf '%s\n' 'LAN IP was not detected. Configure valorant-capture.main.router_ip, then restart the service.' >&2
+  printf '%s\n' 'LAN IP was not detected. Configure arena-radar-router.main.router_ip, then restart the service.' >&2
   exit 1
 fi
-/etc/init.d/valorant-capture enable
-admin_token=$(uci -q get valorant-capture.main.admin_token || true)
-router_ip=$(uci -q get valorant-capture.main.router_ip || true)
-[ -n $admin_token ] && [ -n $router_ip ] || {
+admin_token=$(uci -q get arena-radar-router.main.admin_token || true)
+router_ip=$(uci -q get arena-radar-router.main.router_ip || true)
+ui_port=$(uci -q get arena-radar-router.main.ui_port || true)
+[ -n $admin_token ] && [ -n $router_ip ] && [ -n $ui_port ] || {
   printf '%s\n' 'Installation is missing the management address or token.' >&2
   exit 1
 }
-/etc/init.d/valorant-capture restart
 attempt=0
 while [ $attempt -lt 10 ]; do
-  if wget -q -O /dev/null http://$router_ip:17990/ 2>/dev/null || curl -fsS --max-time 2 http://$router_ip:17990/ -o /dev/null 2>/dev/null; then
+  if wget -q -O /dev/null http://$router_ip:$ui_port/ 2>/dev/null || curl -fsS --max-time 2 http://$router_ip:$ui_port/ -o /dev/null 2>/dev/null; then
     printf '\n%s\n' 'Management service started. Keep this private link; select your game device and log in with your card.'
-    printf 'http://%s:17990/#admin=%s\n' $router_ip $admin_token
+    printf 'http://%s:%s/#admin=%s\n' $router_ip $ui_port $admin_token
     exit 0
   fi
   attempt=$((attempt + 1))
   sleep 1
 done
-printf '%s\n' 'Installed, but the management service did not answer within 10 seconds. Check: /etc/init.d/valorant-capture status; logread -e valorant-capture' >&2
+printf '%s\n' 'Installed, but the management service did not answer within 10 seconds. Check: /etc/init.d/arena-radar-router status; logread -e arena-radar-router' >&2
 exit 1
 '@
 $remoteScript = $remoteScript.Replace('@@ROUTER_URL@@', $quotedUrl).Replace("`r", '')

@@ -267,12 +267,12 @@ func (c *Control) selectDevice(w http.ResponseWriter, r *http.Request) {
 	}
 	c.mu.Unlock()
 	if _, err := os.Stat("/etc/openwrt_release"); err == nil {
-		cmd := exec.Command("uci", "set", "valorant-capture.main.device_ip="+in.IP)
+		cmd := exec.Command("uci", "set", "arena-radar-router.main.device_ip="+in.IP)
 		if output, err := cmd.CombinedOutput(); err != nil {
 			http.Error(w, "保存设备失败: "+strings.TrimSpace(string(output)), 500)
 			return
 		}
-		if output, err := exec.Command("uci", "commit", "valorant-capture").CombinedOutput(); err != nil {
+		if output, err := exec.Command("uci", "commit", "arena-radar-router").CombinedOutput(); err != nil {
 			http.Error(w, "保存设备失败: "+strings.TrimSpace(string(output)), 500)
 			return
 		}

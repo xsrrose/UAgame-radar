@@ -1,0 +1,10 @@
+{
+  "admin/services/arena_radar_router": {
+    "title": "Arena Radar 路由采集",
+    "order": 61,
+    "action": {
+      "type": "template",
+      "path": "arena_radar_router/index"
+    }
+  }
+}

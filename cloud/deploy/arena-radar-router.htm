@@ -1,0 +1,27 @@
+<!-- arena-radar-router-managed-v1 -->
+<%+header%>
+<%
+local uci = require("luci.model.uci").cursor()
+local admin = uci:get("arena-radar-router", "main", "admin_token") or ""
+local port = tonumber(uci:get("arena-radar-router", "main", "ui_port")) or 17992
+if not admin:match("^[0-9a-f]+$") or #admin ~= 48 then admin = "" end
+%>
+<div class="cbi-map">
+  <h2>Arena Radar 路由采集</h2>
+  <div class="cbi-section">
+    <p><a id="arena-radar-router-link" class="btn cbi-button cbi-button-action" rel="noreferrer">打开管理页</a></p>
+    <p id="arena-radar-router-address" style="word-break:break-all"></p>
+  </div>
+</div>
+<script type="text/javascript">
+(function () {
+  var admin = '<%=admin%>';
+  var port = <%=port%>;
+  var host = window.location.hostname;
+  if (host.indexOf(':') >= 0 && host.charAt(0) !== '[') host = '[' + host + ']';
+  var target = 'http://' + host + ':' + port + '/#admin=' + admin;
+  document.getElementById('arena-radar-router-link').href = target;
+  document.getElementById('arena-radar-router-address').textContent = admin ? target : '管理令牌缺失，请重新安装。';
+}());
+</script>
+<%+footer%>

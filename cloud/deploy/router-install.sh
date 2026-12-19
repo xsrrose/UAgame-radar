@@ -11,98 +11,133 @@ case "$arch" in
  x86_64|aarch64_generic|aarch64_cortex-a53|arm_cortex-a7_neon-vfpv4|arm_cortex-a9_neon|arm_cortex-a15_neon-vfpv4|arm_cortex-a5_neon-vfpv4|mipsel_24kc) ;;
  *) case "$(uname -m)" in x86_64) arch=x86_64;;aarch64) arch=aarch64_generic;;armv7l) arch=arm_cortex-a7_neon-vfpv4;;*) echo "尚未支持此架构：$arch / $(uname -m)";exit 1;;esac;;
 esac
-for utility in tar sha256sum; do command -v "$utility" >/dev/null || { echo "缺少 $utility，请先用 opkg/apk 安装 tar coreutils-sha256sum 对应包。";exit 1; };done
-if command -v curl >/dev/null; then
- downloader=curl
-elif command -v wget >/dev/null; then
- downloader=wget
-else
- echo '缺少 HTTPS 下载工具，请先安装 curl 或 wget，以及 ca-bundle。'
- exit 1
+for utility in tar sha256sum awk tr; do command -v "$utility" >/dev/null || { echo "缺少 $utility"; exit 1; }; done
+if command -v curl >/dev/null; then downloader=curl
+elif command -v wget >/dev/null; then downloader=wget
+else echo '请先安装 curl 或 wget，以及 ca-bundle。'; exit 1
 fi
 download() {
  case "$1" in https://*) ;; *) echo '安装包必须通过 HTTPS 下载。'; return 1;; esac
  if [ "$downloader" = curl ]; then
-  curl -fsSL --proto '=https' --proto-redir '=https' "$1" -o "$2" || { echo 'HTTPS 下载失败，请检查网络、证书信任和安装命令有效期。'; return 1; }
- else
-  wget -q -O "$2" "$1" || { echo 'HTTPS 下载失败，请检查网络、证书信任和安装命令有效期。'; return 1; }
+  curl -fsSL --proto '=https' --proto-redir '=https' "$1" -o "$2"
+ else wget -q -O "$2" "$1"
  fi
 }
-tmp=$(mktemp -d /tmp/valorant-install.XXXXXX)
-trap 'rm -f "$tmp/package.tar.gz" "$tmp/checksums.sha256" "$tmp/collector" "$tmp/valorant-capture.init" "$tmp/zero-radar-menu.json" "$tmp/zero-radar.htm"; rmdir "$tmp" 2>/dev/null || true' EXIT
+tmp=$(mktemp -d /tmp/arena-radar-router.XXXXXX)
+trap 'rm -f "$tmp/package.tar.gz" "$tmp/checksums.sha256" "$tmp/collector" "$tmp/arena-radar-router.init" "$tmp/arena-radar-router-menu.json" "$tmp/arena-radar-router.htm"; rmdir "$tmp" 2>/dev/null || true' EXIT
 file="collector-$arch.tar.gz"
 echo "识别架构：$arch，正在下载配套服务。"
 download "$ORIGIN/downloads/$file?token=$TOKEN" "$tmp/package.tar.gz"
 download "$ORIGIN/downloads/checksums.sha256?token=$TOKEN" "$tmp/checksums.sha256"
 expected=$(awk -v name="$file" '{ sub(/\r$/, "", $2); if ($2 == name) print $1 }' "$tmp/checksums.sha256")
 actual=$(sha256sum "$tmp/package.tar.gz" | awk '{print $1}')
-[ -n "$expected" ] && [ "$actual" = "$expected" ] || { echo '校验失败，安装终止。';exit 1; }
+[ -n "$expected" ] && [ "$actual" = "$expected" ] || { echo '校验失败，安装终止。'; exit 1; }
 tar -xzf "$tmp/package.tar.gz" -C "$tmp"
-mkdir -p /usr/lib/valorant-capture /etc/valorant-capture
-chmod 700 /etc/valorant-capture
-if [ -x /etc/init.d/valorant-capture ]; then /etc/init.d/valorant-capture stop; fi
-if [ -f /usr/lib/valorant-capture/collector ]; then cp /usr/lib/valorant-capture/collector /usr/lib/valorant-capture/collector.previous; fi
-cp "$tmp/collector" /usr/lib/valorant-capture/collector
-cp "$tmp/valorant-capture.init" /etc/init.d/valorant-capture
-chmod 755 /usr/lib/valorant-capture/collector /etc/init.d/valorant-capture
-if ! uci -q get valorant-capture.main >/dev/null; then
- touch /etc/config/valorant-capture
- uci set valorant-capture.main=settings
- uci set valorant-capture.main.device_ip=''
+sh -n "$tmp/arena-radar-router.init"
+# Refuse to replace namespaced resources without matching ownership markers.
+if [ -e /etc/init.d/arena-radar-router ] && ! grep -q '^# arena-radar-router-managed-v1$' /etc/init.d/arena-radar-router; then
+ echo 'arena-radar-router 服务路径已被其他程序使用，未修改任何服务。'; exit 1
 fi
-uci set valorant-capture.main.server="$ORIGIN"
-router_ip=$(uci -q get valorant-capture.main.router_ip || true)
+if [ -e /usr/lib/arena-radar-router ] && [ ! -f /usr/lib/arena-radar-router/.arena-managed ]; then
+ echo 'arena-radar-router 目录归属未知，未修改任何服务。'; exit 1
+fi
+if [ -e /etc/config/arena-radar-router ] && [ "$(uci -q get arena-radar-router.main.owner || true)" != arena-radar-router-v1 ]; then
+ echo 'arena-radar-router 配置归属未知，未修改任何服务。'; exit 1
+fi
+if [ -f /usr/share/luci/menu.d/arena-radar-router.json ] && ! grep -q 'arena_radar_router/index' /usr/share/luci/menu.d/arena-radar-router.json; then
+ echo 'Arena LuCI 菜单路径归属未知，安装终止。'; exit 1
+fi
+for root in /usr/lib/lua/luci/view /usr/share/luci/view; do
+ if [ -e "$root/arena_radar_router/index.htm" ] && ! grep -q 'arena-radar-router-managed-v1' "$root/arena_radar_router/index.htm"; then
+  echo 'Arena LuCI 模板路径归属未知，安装终止。'; exit 1
+ fi
+done
+backup=/etc/arena-radar-router-backups/$(date +%Y%m%d-%H%M%S)-$$
+mkdir -p "$backup"
+chmod 700 /etc/arena-radar-router-backups "$backup"
+backup_file() {
+ [ ! -f "$1" ] || { mkdir -p "$backup/$(dirname "${1#/}")"; cp -p "$1" "$backup/${1#/}"; }
+}
+for path in /etc/init.d/valorant-capture /etc/config/valorant-capture /usr/lib/valorant-capture/collector /usr/lib/valorant-capture/collector.previous /usr/share/luci/menu.d/zero-radar.json /usr/lib/lua/luci/view/zero_radar/index.htm /usr/share/luci/view/zero_radar/index.htm /etc/init.d/arena-radar-router /etc/config/arena-radar-router /usr/lib/arena-radar-router/collector; do backup_file "$path"; done
+# Legacy migration requires both the exact previous Arena init and its cloud origin.
+old_owned=0
+if [ -f /etc/init.d/valorant-capture ]; then
+ old_hash=$(tr -d '\r' < /etc/init.d/valorant-capture | sha256sum | awk '{print $1}')
+ old_server=$(uci -q get valorant-capture.main.server || true)
+ if [ "$old_hash" = e99929beea1385923ff081d78e9ecefd5c195a5e0d4870cf1b0897ffdf930d72 ] && [ "$old_server" = "$ORIGIN" ]; then old_owned=1; fi
+fi
+if ! uci -q get arena-radar-router.main >/dev/null; then
+ if [ "$old_owned" = 1 ]; then cp /etc/config/valorant-capture /etc/config/arena-radar-router
+ else touch /etc/config/arena-radar-router; uci set arena-radar-router.main=settings; uci set arena-radar-router.main.device_ip=''
+ fi
+fi
+uci set arena-radar-router.main.owner=arena-radar-router-v1
+uci set arena-radar-router.main.server="$ORIGIN"
+router_ip=$(uci -q get arena-radar-router.main.router_ip || true)
 if [ -z "$router_ip" ] && command -v ubus >/dev/null && command -v jsonfilter >/dev/null; then
-	router_ip=$(ubus call network.interface.lan status 2>/dev/null | jsonfilter -e '@["ipv4-address"][0].address' 2>/dev/null || true)
+ router_ip=$(ubus call network.interface.lan status 2>/dev/null | jsonfilter -e '@["ipv4-address"][0].address' 2>/dev/null || true)
 fi
-if [ -z "$router_ip" ]; then
-	router_ip=$(uci -q get network.lan.ipaddr || true)
+[ -n "$router_ip" ] || router_ip=$(uci -q get network.lan.ipaddr || true)
+[ -n "$router_ip" ] || { echo '无法识别 LAN 地址。'; exit 1; }
+uci set arena-radar-router.main.router_ip="$router_ip"
+admin_token=$(uci -q get arena-radar-router.main.admin_token || true)
+if ! printf '%s' "$admin_token" | grep -Eq '^[0-9a-f]{48}$'; then
+ raw_token=$(head -c 64 /dev/urandom | sha256sum)
+ admin_token=$(printf '%.48s' "${raw_token%% *}")
+ uci set arena-radar-router.main.admin_token="$admin_token"
 fi
-[ -n "$router_ip" ] || { echo '无法识别 LAN 地址，请先在 OpenWrt 中配置 network.lan.ipaddr。'; exit 1; }
-uci set valorant-capture.main.router_ip="$router_ip"
-admin_token=$(uci -q get valorant-capture.main.admin_token || true)
-if [ "${#admin_token}" -ne 48 ]; then
-	seed="${ORIGIN}|${router_ip}|$$|$(date +%s 2>/dev/null || true)"
-	if [ -r /dev/urandom ] && command -v head >/dev/null 2>&1; then
-		raw_token=$(head -c 64 /dev/urandom 2>/dev/null | sha256sum || true)
-	else
-		raw_token=$(printf '%s' "$seed" | sha256sum || true)
-	fi
-	raw_token=${raw_token%% *}
-	admin_token=$(printf '%.48s' "$raw_token")
-	[ "${#admin_token}" -eq 48 ] || { echo '无法生成管理令牌，请确认 sha256sum 可用。'; exit 1; }
-	uci set valorant-capture.main.admin_token="$admin_token"
+if [ -x /etc/init.d/arena-radar-router ]; then /etc/init.d/arena-radar-router stop; fi
+port=$(uci -q get arena-radar-router.main.ui_port || true)
+case "$port" in ''|*[!0-9]*) port=17992;; esac
+[ "$port" -ge 17992 ] && [ "$port" -le 18020 ] || port=17992
+while [ "$port" -le 18020 ]; do
+ hex_port=$(printf '%04X' "$port")
+ listeners=/proc/net/tcp
+ [ ! -r /proc/net/tcp6 ] || listeners="$listeners /proc/net/tcp6"
+ [ -r /proc/net/tcp ] || { echo '无法读取端口监听状态，安装终止。'; exit 1; }
+ if ! awk -v port="$hex_port" '$4 == "0A" && substr($2,length($2)-3) == port { found=1 } END { exit !found }' $listeners; then break; fi
+ port=$((port + 1))
+done
+[ "$port" -le 18020 ] || { echo '管理端口均已占用，未停止其他服务。'; exit 1; }
+uci set arena-radar-router.main.ui_port="$port"
+uci commit arena-radar-router
+chmod 600 /etc/config/arena-radar-router
+mkdir -p /usr/lib/arena-radar-router
+touch /usr/lib/arena-radar-router/.arena-managed
+cp "$tmp/collector" /usr/lib/arena-radar-router/collector.new
+chmod 755 /usr/lib/arena-radar-router/collector.new
+mv /usr/lib/arena-radar-router/collector.new /usr/lib/arena-radar-router/collector
+cp "$tmp/arena-radar-router.init" /etc/init.d/arena-radar-router
+chmod 755 /etc/init.d/arena-radar-router
+if [ "$old_owned" = 1 ]; then
+ /etc/init.d/valorant-capture stop
+ /etc/init.d/valorant-capture disable
+ echo "旧 Arena 服务已迁移，旧文件备份：$backup"
 fi
-uci commit valorant-capture
 if [ -d /usr/share/luci/menu.d ]; then
-	# LuCI views live in /usr/lib/lua/luci/view on current OpenWrt; a few
-	# vendor builds still use /usr/share/luci/view. Support both layouts.
-	view_root=''
-	if [ -d /usr/lib/lua/luci/view ]; then
-		view_root=/usr/lib/lua/luci/view
-	elif [ -d /usr/share/luci/view ]; then
-		view_root=/usr/share/luci/view
-	fi
-	if [ -n "$view_root" ]; then
-		mkdir -p "$view_root/zero_radar"
-		cp "$tmp/zero-radar-menu.json" /usr/share/luci/menu.d/zero-radar.json
-		cp "$tmp/zero-radar.htm" "$view_root/zero_radar/index.htm"
-		chmod 644 /usr/share/luci/menu.d/zero-radar.json "$view_root/zero_radar/index.htm"
-		rm -f /tmp/luci-indexcache /tmp/luci-modulecache
-		echo "LuCI 页面已安装：服务 → Arena Radar"
-	else
-		echo '未检测到 LuCI 视图目录，已保留独立管理页；安装 luci-base 后重新执行本命令即可出现服务菜单。'
-	fi
+ view_root=''
+ if [ -d /usr/lib/lua/luci/view ]; then view_root=/usr/lib/lua/luci/view
+ elif [ -d /usr/share/luci/view ]; then view_root=/usr/share/luci/view
+ fi
+ if [ -n "$view_root" ]; then
+  mkdir -p "$view_root/arena_radar_router"
+  tr -d '\r' < "$tmp/arena-radar-router-menu.json" > /usr/share/luci/menu.d/arena-radar-router.json
+  tr -d '\r' < "$tmp/arena-radar-router.htm" > "$view_root/arena_radar_router/index.htm"
+  chmod 644 /usr/share/luci/menu.d/arena-radar-router.json "$view_root/arena_radar_router/index.htm"
+  # Remove only exact legacy Arena files, never a foreign replacement.
+  for root in /usr/lib/lua/luci/view /usr/share/luci/view; do
+   old="$root/zero_radar/index.htm"
+   if [ -f "$old" ] && [ "$(tr -d '\r' < "$old" | sha256sum | awk '{print $1}')" = 44883893e13932dc9facbd7c7ad77fd71a523fc6577be6493472ff3a14f58fdd ]; then rm -f "$old"; rmdir "$root/zero_radar" 2>/dev/null || true; fi
+  done
+  old=/usr/share/luci/menu.d/zero-radar.json
+  if [ -f "$old" ] && [ "$(tr -d '\r' < "$old" | sha256sum | awk '{print $1}')" = c3461a7d79a46f30729ae680bea8d7d6392e459c86e3fcecc464a2302789c8c3 ]; then rm -f "$old"; fi
+  for cache in /tmp/luci-indexcache /tmp/luci-modulecache /tmp/luci-indexcache.*; do [ ! -f "$cache" ] || rm -f "$cache"; done
+ fi
 fi
-/etc/init.d/valorant-capture enable
-/etc/init.d/valorant-capture restart
-admin_token=$(uci -q get valorant-capture.main.admin_token)
-router_ip=$(uci -q get valorant-capture.main.router_ip)
-echo '安装完成，Arena Radar 服务已启用并启动。'
-echo "管理页：http://$router_ip:17990/#admin=$admin_token"
-echo '已安装 LuCI 的设备可从“服务 → Arena Radar”进入。'
-echo '若未自动识别路由器 LAN 地址，请执行：'
-echo "uci set valorant-capture.main.router_ip='192.168.1.1'; uci commit valorant-capture"
-echo '/etc/init.d/valorant-capture status'
-echo 'logread -e valorant-capture'
-echo '打开日志中的管理链接，选择游戏设备并输入卡密。TGCP 与战局 UDP 保持直连，仅旁路上传筛选后的副本。'
+/etc/init.d/arena-radar-router enable
+/etc/init.d/arena-radar-router restart
+echo '安装完成：服务 → Arena Radar 路由采集'
+echo "管理页：http://$router_ip:$port/#admin=$admin_token"
+echo "升级前文件备份：$backup"
+echo '/etc/init.d/arena-radar-router status'
+echo 'logread -e arena-radar-router'

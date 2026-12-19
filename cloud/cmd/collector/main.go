@@ -15,8 +15,8 @@ import (
 
 func main() {
 	server := flag.String("server", "https://radar.example.com", "room server HTTPS origin")
-	ui := flag.String("ui", "127.0.0.1:17990", "management listener")
-	advertise := flag.String("advertise", "http://127.0.0.1:17990", "reachable management/subscription URL")
+	ui := flag.String("ui", "127.0.0.1:17992", "management listener")
+	advertise := flag.String("advertise", "http://127.0.0.1:17992", "reachable management/subscription URL")
 	device := flag.String("device-ip", "", "OpenWrt: capture only this game device IP")
 	captureInterface := flag.String("capture-interface", "br-lan", "OpenWrt: passive TCP/TGCP and allocated UDP capture interface")
 	dev := flag.Bool("dev-http", false, "allow local test HTTP server")
@@ -27,7 +27,6 @@ func main() {
 		log.Fatal(e)
 	}
 	c := collector.NewControl(o)
-	collector.CleanupOpenWrtRedirect()
 	defer c.Close()
 	h := &http.Server{Addr: *ui, Handler: c.Handler(), ReadHeaderTimeout: 5 * time.Second, IdleTimeout: 60 * time.Second, MaxHeaderBytes: 16384}
 	stop := make(chan os.Signal, 1)

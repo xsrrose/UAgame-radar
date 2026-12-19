@@ -8,5 +8,7 @@ radar/RadarServer/www/img/** -text whitespace=cr-at-eol
 radar/RadarServer/www/fonts/** -text whitespace=cr-at-eol
 cloud/deploy/*.sh text eol=lf
 cloud/deploy/*.init text eol=lf
+cloud/deploy/*.htm text eol=lf
+cloud/deploy/*.json text eol=lf
 cloud/internal/service/router-bootstrap.ps1 text eol=lf
 cloud/dist/checksums.sha256 text eol=lf

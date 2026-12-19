@@ -31,11 +31,11 @@ def package_router(profile: str, binary: Path) -> Path:
     with tempfile.TemporaryDirectory(prefix="arena-router-") as temporary:
         stage = Path(temporary)
         shutil.copy2(binary, stage / "collector")
-        shutil.copy2(ROOT / "deploy/valorant-capture.init", stage / "valorant-capture.init")
-        shutil.copy2(ROOT / "deploy/zero-radar-menu.json", stage / "zero-radar-menu.json")
-        shutil.copy2(ROOT / "deploy/zero-radar.htm", stage / "zero-radar.htm")
+        for name in ("arena-radar-router.init", "arena-radar-router-menu.json", "arena-radar-router.htm"):
+            data = (ROOT / "deploy" / name).read_bytes()
+            (stage / name).write_bytes(data.replace(b"\r\n", b"\n").replace(b"\r", b""))
         with tarfile.open(target, "w:gz") as archive:
-            for name in ("collector", "valorant-capture.init", "zero-radar-menu.json", "zero-radar.htm"):
+            for name in ("collector", "arena-radar-router.init", "arena-radar-router-menu.json", "arena-radar-router.htm"):
                 archive.add(stage / name, arcname=name)
     return target
 

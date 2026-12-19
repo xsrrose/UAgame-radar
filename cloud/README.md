@@ -86,6 +86,27 @@ Reference deployment layout:
 127.0.0.1:9294                      Go service (reverse proxy terminates HTTPS)
 ```
 
+## Router Installation Isolation
+
+The router service, binary directory and UCI config use `arena-radar-router`.
+The LuCI menu and template use `arena_radar_router`; the management port starts
+at 17992 and advances to an unused port through 18020. The selected port is
+stored as `arena-radar-router.main.ui_port` and used by the UI and bootstrap.
+
+Before migration, existing files are copied to a private timestamped directory
+under `/etc/arena-radar-router-backups`. A legacy `valorant-capture` service is
+stopped only when both its exact init fingerprint and cloud origin match this
+application. Foreign legacy files are preserved; unknown ownership at a new
+installation path aborts installation. The passive collector does not delete
+the shared `zero_radar` firewall table on startup.
+
+Build packaging normalizes init, menu and template assets to LF. On a Linux
+test host with BusyBox, run `python3 tools/test_router_install.py` as root to
+exercise the installer in disposable chroots. These fixtures test filesystem
+and service isolation, not capture or the physical router's LuCI runtime.
+`tools/test_luci_template.c` is a compile/render fixture for Lua 5.1 with the
+upstream LuCI `template_parser.c` and `template_utils.c`.
+
 ## Security boundaries
 
 - Card plaintext is never used as a room ID or recording path.

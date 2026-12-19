@@ -80,7 +80,7 @@ func TestWindowsRouterInstallBootstrap(t *testing.T) {
 	if !strings.Contains(body, encodedURL) || strings.Contains(body, "@@ROUTER_URL_BASE64@@") {
 		t.Fatal("missing bounded installer token")
 	}
-	if !strings.Contains(body, "admin_token") || !strings.Contains(body, ":17990/#admin=") {
+	if !strings.Contains(body, "arena-radar-router.main.ui_port") || !strings.Contains(body, "http://%s:%s/#admin=%s") {
 		t.Fatal("bootstrap does not return the persistent management UI link")
 	}
 	router := get("/install/router.sh?token="+installationToken, "", 200)
