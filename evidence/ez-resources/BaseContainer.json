@@ -1,0 +1,7489 @@
+{
+  "version": 1,
+  "boxCount": 40,
+  "entryCount": 513,
+  "boxes": [
+    {
+      "boxId": 1,
+      "radarBoxId": 1,
+      "name": "保险箱",
+      "nameEn": "Safe Box",
+      "containerSlug": "SafeBox",
+      "slugs": [
+        "safe",
+        "safebox"
+      ]
+    },
+    {
+      "boxId": 2,
+      "radarBoxId": 2,
+      "name": "机密保险箱",
+      "nameEn": "Secret Safe",
+      "containerSlug": "LockedSafe",
+      "slugs": [
+        "electronicsafe",
+        "lockedsafe",
+        "secretsafe"
+      ]
+    },
+    {
+      "boxId": 3,
+      "radarBoxId": 3,
+      "name": "物资箱",
+      "nameEn": "Supply Case",
+      "containerSlug": "AccessoriesBox",
+      "slugs": [
+        "militarysupplies",
+        "supplycanister",
+        "supplycase"
+      ]
+    },
+    {
+      "boxId": 4,
+      "radarBoxId": 4,
+      "name": "办公室抽屉",
+      "nameEn": "Office Drawer",
+      "containerSlug": "AdDrawer",
+      "slugs": [
+        "adcabinetdrawer",
+        "addrawer",
+        "officedrawer"
+      ]
+    },
+    {
+      "boxId": 5,
+      "radarBoxId": 5,
+      "name": "抽屉",
+      "nameEn": "Drawer",
+      "containerSlug": "CabinetDrawer",
+      "slugs": [
+        "cabinetdrawer",
+        "drawer"
+      ]
+    },
+    {
+      "boxId": 6,
+      "radarBoxId": 6,
+      "name": "专业急救包",
+      "nameEn": "Pro First Aid Kit",
+      "containerSlug": "AdMediKit",
+      "slugs": [
+        "professionalfirstaidkit",
+        "profirstaidkit"
+      ]
+    },
+    {
+      "boxId": 7,
+      "radarBoxId": 7,
+      "name": "家用急救包",
+      "nameEn": "Home First Aid Kit",
+      "containerSlug": "NormalMediKit",
+      "slugs": [
+        "homefirstaidkit",
+        "householdfirstaidkit",
+        "normalmedikit"
+      ]
+    },
+    {
+      "boxId": 8,
+      "radarBoxId": 8,
+      "name": "便携急救箱",
+      "nameEn": "First-Aid Case",
+      "containerSlug": "LowMediKit",
+      "slugs": [
+        "firstaidcase",
+        "firstaidkit",
+        "lowmedikit",
+        "portablefirstaidkit"
+      ]
+    },
+    {
+      "boxId": 9,
+      "radarBoxId": 9,
+      "name": "专业工具箱",
+      "nameEn": "Pro Toolbox",
+      "containerSlug": "AdToolBox",
+      "slugs": [
+        "adtoolbox",
+        "professionaltoolbox",
+        "protoolbox",
+        "toolbox",
+        "woodenweaponcase",
+        "woodenweaponcrate"
+      ]
+    },
+    {
+      "boxId": 10,
+      "radarBoxId": 10,
+      "name": "商务旅行箱",
+      "nameEn": "Business Suitcase",
+      "containerSlug": "AdTrunk",
+      "slugs": [
+        "businesssuitcase"
+      ]
+    },
+    {
+      "boxId": 11,
+      "radarBoxId": 11,
+      "name": "高级武器箱",
+      "nameEn": "Premium Weapon Case",
+      "containerSlug": "AdvanceWeaponCase",
+      "slugs": [
+        "advancedweaponcrate",
+        "advanceweaponcase",
+        "premiumweaponcase",
+        "weaponcase"
+      ]
+    },
+    {
+      "boxId": 12,
+      "radarBoxId": 12,
+      "name": "子弹箱",
+      "nameEn": "Ammo Case",
+      "containerSlug": "AmmoBox",
+      "slugs": [
+        "ammobox",
+        "ammocase",
+        "ammocrate",
+        "munitionbox"
+      ]
+    },
+    {
+      "boxId": 13,
+      "radarBoxId": 13,
+      "name": "置物箱",
+      "nameEn": "Storage Case",
+      "containerSlug": "BigMaterialCase",
+      "slugs": [
+        "storagebox",
+        "storagecase"
+      ]
+    },
+    {
+      "boxId": 14,
+      "radarBoxId": 14,
+      "name": "文件箱",
+      "nameEn": "Document Box",
+      "containerSlug": "BriefCase",
+      "slugs": [
+        "briefcase",
+        "documentbox",
+        "documentcase"
+      ]
+    },
+    {
+      "boxId": 15,
+      "radarBoxId": 15,
+      "name": "收银机",
+      "nameEn": "Cash Register",
+      "containerSlug": "CashRegister",
+      "slugs": [
+        "cashregister"
+      ]
+    },
+    {
+      "boxId": 16,
+      "radarBoxId": 16,
+      "name": "手雷箱",
+      "nameEn": "Drawer",
+      "containerSlug": "GrenadeBox",
+      "slugs": [
+        "grenadebox",
+        "grenadecase",
+        "grenadecrate"
+      ]
+    },
+    {
+      "boxId": 17,
+      "radarBoxId": 17,
+      "name": "长条武器箱",
+      "nameEn": "Long Weapon Case",
+      "containerSlug": "LongWeaponCase",
+      "slugs": [
+        "longweaponcase",
+        "longweaponcrate"
+      ]
+    },
+    {
+      "boxId": 18,
+      "radarBoxId": 18,
+      "name": "中型武器箱",
+      "nameEn": "Medium Weapon Case",
+      "containerSlug": "SquareWeaponBox",
+      "slugs": [
+        "mediumweaponcase",
+        "mediumweaponcrate",
+        "squareweaponbox"
+      ]
+    },
+    {
+      "boxId": 19,
+      "radarBoxId": 19,
+      "name": "普通外套",
+      "nameEn": "Ordinary Jacket",
+      "containerSlug": "LowCloth",
+      "slugs": [
+        "jacket",
+        "normalcloth",
+        "ordinaryjacket"
+      ]
+    },
+    {
+      "boxId": 20,
+      "radarBoxId": 20,
+      "name": "蓝领工装",
+      "nameEn": "Work Clothes",
+      "containerSlug": "NormalCloth",
+      "slugs": [
+        "lowcloth",
+        "workclothes",
+        "workwear"
+      ]
+    },
+    {
+      "boxId": 21,
+      "radarBoxId": 21,
+      "name": "防寒大衣",
+      "nameEn": "Winter Coats",
+      "containerSlug": "AdCloth",
+      "slugs": [
+        "adcloth",
+        "wintercoat",
+        "wintercoats"
+      ]
+    },
+    {
+      "boxId": 22,
+      "radarBoxId": 22,
+      "name": "家用主机",
+      "nameEn": "Home Computer",
+      "containerSlug": "OldPC",
+      "slugs": [
+        "computer",
+        "homecomputer",
+        "oldpc",
+        "pcblock",
+        "pccase"
+      ]
+    },
+    {
+      "boxId": 23,
+      "radarBoxId": 23,
+      "name": "军用主机",
+      "nameEn": "Military Computer",
+      "containerSlug": "PCBlock",
+      "slugs": [
+        "militarycomputer"
+      ]
+    },
+    {
+      "boxId": 24,
+      "radarBoxId": 24,
+      "name": "战术配件箱",
+      "nameEn": "Tactical Accessory Case",
+      "containerSlug": "Scocpbox",
+      "slugs": [
+        "accessoriesbox",
+        "tacticalaccessorycase",
+        "tacticalattachments"
+      ]
+    },
+    {
+      "boxId": 25,
+      "radarBoxId": 25,
+      "name": "运动包",
+      "nameEn": "Gym Bag",
+      "containerSlug": "SportBag",
+      "slugs": [
+        "gymbag",
+        "sportbag",
+        "sportsbag"
+      ]
+    },
+    {
+      "boxId": 26,
+      "radarBoxId": 26,
+      "name": "空投罐",
+      "nameEn": "Air Drop Container",
+      "containerSlug": "SupplyCanister",
+      "slugs": [
+        "airdrop",
+        "airdropcontainer"
+      ]
+    },
+    {
+      "boxId": 27,
+      "radarBoxId": 27,
+      "name": "家庭工具箱",
+      "nameEn": "Home Toolbox",
+      "containerSlug": "ToolBox",
+      "slugs": [
+        "hometoolbox",
+        "householdtoolbox"
+      ]
+    },
+    {
+      "boxId": 28,
+      "radarBoxId": 28,
+      "name": "旅行箱",
+      "nameEn": "Suitcase",
+      "containerSlug": "Trunk",
+      "slugs": [
+        "adtrunk",
+        "suitcase",
+        "trunk"
+      ]
+    },
+    {
+      "boxId": 29,
+      "radarBoxId": 29,
+      "name": "空投物资箱",
+      "nameEn": "Air Drop Supplies",
+      "containerSlug": "AirDrop",
+      "slugs": [
+        "airdropsupplies",
+        "largesupplycrate"
+      ]
+    },
+    {
+      "boxId": 30,
+      "radarBoxId": 30,
+      "name": "小型保险箱",
+      "nameEn": "Small Safe",
+      "containerSlug": "SmallSafe",
+      "slugs": [
+        "smallsafe"
+      ]
+    },
+    {
+      "boxId": 31,
+      "radarBoxId": 31,
+      "name": "饼干盒",
+      "nameEn": "Biscuit Box",
+      "containerSlug": "BiscuitBox",
+      "slugs": [
+        "biscuitbox",
+        "biscuittin"
+      ]
+    },
+    {
+      "boxId": 32,
+      "radarBoxId": 32,
+      "name": "垃圾桶",
+      "nameEn": "Dumpster",
+      "containerSlug": "Dumpster",
+      "slugs": [
+        "bin",
+        "dumpster"
+      ]
+    },
+    {
+      "boxId": 33,
+      "radarBoxId": 33,
+      "name": "摇奖机",
+      "nameEn": "Slot Machine",
+      "containerSlug": "SlotMachine",
+      "slugs": [
+        "lotterymachine",
+        "militarysafe",
+        "slotmachine"
+      ]
+    },
+    {
+      "boxId": 34,
+      "radarBoxId": 3,
+      "name": "战地行商",
+      "nameEn": "TruckShop",
+      "containerSlug": "AccessoriesBox",
+      "slugs": [
+        "truckshop"
+      ]
+    },
+    {
+      "boxId": 35,
+      "radarBoxId": 14,
+      "name": "夹层",
+      "nameEn": "Mezzanine",
+      "containerSlug": "BriefCase",
+      "slugs": [
+        "mezzanine"
+      ]
+    },
+    {
+      "boxId": 36,
+      "radarBoxId": 25,
+      "name": "生化收纳袋",
+      "nameEn": "Zombie Body Bag",
+      "containerSlug": "SaddleBag",
+      "slugs": [
+        "a",
+        "biohazardbag",
+        "zombiebodyba"
+      ]
+    },
+    {
+      "boxId": 37,
+      "radarBoxId": 13,
+      "name": "战利品箱",
+      "nameEn": "Loot Crate",
+      "containerSlug": "BigMaterialCase",
+      "slugs": [
+        "abandonedcrate",
+        "heritagebox",
+        "lootcrate"
+      ]
+    },
+    {
+      "boxId": 38,
+      "radarBoxId": 13,
+      "name": "大型战利品箱",
+      "nameEn": "Large Loot Crate",
+      "containerSlug": "BigMaterialCase",
+      "slugs": [
+        "bigweaponcase",
+        "largelootcrate"
+      ]
+    },
+    {
+      "boxId": 39,
+      "radarBoxId": 6,
+      "name": "大型医疗箱",
+      "nameEn": "Large Med Case",
+      "containerSlug": "AccessoriesBox",
+      "slugs": [
+        "bigmedbox",
+        "largemedcase",
+        "medbox"
+      ]
+    },
+    {
+      "boxId": 40,
+      "radarBoxId": 14,
+      "name": "重要生物样本",
+      "nameEn": "Important Bio-Sample",
+      "containerSlug": "documentsbox",
+      "slugs": [
+        "importantbiosample"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "death_box",
+      "name": "奖励盒子",
+      "nameEn": "Reward Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxBoss",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxElit",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxElit-Blackgold",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxElit-Gnesk",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxElit-Toland",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_DeathBoxWAND2",
+        "/Game/InBattle/Blueprints/Inventory/DeathBox/BP_RewardBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_DeathBoxBoss",
+        "BP_DeathBoxElit",
+        "BP_DeathBoxElit-Blackgold",
+        "BP_DeathBoxElit-Gnesk",
+        "BP_DeathBoxElit-Toland",
+        "BP_DeathBoxWAND2",
+        "BP_RewardBox",
+        "DeathBox",
+        "DeathBoxBoss",
+        "DeathBoxElit",
+        "DeathBoxElit-Blackgold",
+        "DeathBoxElit-Gnesk",
+        "DeathBoxElit-Toland",
+        "DeathBoxWAND2",
+        "RewardBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "6B02胸挂甲",
+      "nameEn": "6B02 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Siege_Defender/BP_ChestRigs_VestContainer_Siege_Defender"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Siege_Defender",
+        "ChestRigs_VestContainer_Siege_Defender"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926夜枭胸挂",
+      "nameEn": "926 Night Owl Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/UTG547/BP_Bag_VestContainer_UTG547"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_UTG547",
+        "Bag_VestContainer_UTG547"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926新型土黄色胸挂",
+      "nameEn": "B3 Universal Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Commando/BP_Bag_VestContainer_Commando"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Commando",
+        "Bag_VestContainer_Commando"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926猎手背心",
+      "nameEn": "926 Hunter Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/MPPV/BP_Bag_VestContainer_MPPV"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_MPPV",
+        "Bag_VestContainer_MPPV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926登山背包",
+      "nameEn": "RUSH Tactical Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Attack2/BP_Bag_MyContainer_Attack2"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Attack2",
+        "Bag_MyContainer_Attack2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926简易背包",
+      "nameEn": "Simple Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/ArmyBag/BP_Bag_MyContainer_ArmyBag"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_ArmyBag",
+        "Bag_MyContainer_ArmyBag"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926简易胸挂背心",
+      "nameEn": "Hunting Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/HunterVest/BP_Bag_VestContainer_HunterVest"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_HunterVest",
+        "Bag_VestContainer_HunterVest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926轻型腰部胸挂",
+      "nameEn": "ALS Carry Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/MRig/BP_Bag_VestContainer_MRig"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_MRig",
+        "Bag_VestContainer_MRig"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926野战背包",
+      "nameEn": "926 Field Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Pilgrim/BP_Bag_MyContainer_Pilgrim"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Pilgrim",
+        "Bag_MyContainer_Pilgrim"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "926高级野战胸挂",
+      "nameEn": "926 Premium Field Chest R",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Belt/BP_Bag_VestContainer_Belt"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Belt",
+        "Bag_VestContainer_Belt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AL战术弹挂甲",
+      "nameEn": "AL Tactical Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/CMAS/BP_ChestRigs_VestContainer_CMAS"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_CMAS",
+        "ChestRigs_VestContainer_CMAS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AL指挥官弹挂甲",
+      "nameEn": "AL Commander Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Kurt/BP_ChestRigs_VestContainer_Kurt"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Kurt",
+        "ChestRigs_VestContainer_Kurt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AL指挥官弹挂甲",
+      "nameEn": "PM-R Type Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Fred/BP_ChestRigs_VestContainer_Fred"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Fred",
+        "ChestRigs_VestContainer_Fred"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AL突击弹挂甲",
+      "nameEn": "AL Assault Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Rolf/BP_ChestRigs_VestContainer_Rolf"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Rolf",
+        "ChestRigs_VestContainer_Rolf"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AL突击弹挂甲",
+      "nameEn": "AL Regulation Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/RAV/BP_ChestRigs_VestContainer_RAV"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_RAV",
+        "ChestRigs_VestContainer_RAV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AR500复合防弹衣（CG用）",
+      "nameEn": "AR500 Composite Body Armor (For CG)",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/CG_OPE_C01/BP_ChestRigs_VestContainer_OPE_C01"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_OPE_C01",
+        "ChestRigs_VestContainer_OPE_C01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "AVS-T重装弹挂甲",
+      "nameEn": "AVS-T Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/TACTICUM/BP_ChestRigs_VestContainer_TACTICUM"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_TACTICUM",
+        "ChestRigs_VestContainer_TACTICUM"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "B3战术弹挂",
+      "nameEn": "B3 Tactical Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Lifchik_Patrol/BP_Bag_VestContainer_Lifchik_Patrol"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Lifchik_Patrol",
+        "Bag_VestContainer_Lifchik_Patrol"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "B3护卫弹挂",
+      "nameEn": "B3 Escort Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Lifchik_Guard/BP_Bag_VestContainer_Lifchik_Guard"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Lifchik_Guard",
+        "Bag_VestContainer_Lifchik_Guard"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "B4战术弹挂",
+      "nameEn": "B4 Tactical Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Alpha/BP_Bag_VestContainer_Alpha"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Alpha",
+        "Bag_VestContainer_Alpha"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "B6战术弹挂",
+      "nameEn": "B6 Tactical Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/MK3/BP_Bag_VestContainer_MK3"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_MK3",
+        "Bag_VestContainer_MK3"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "BH2型胸挂",
+      "nameEn": "BH2 Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/D3CRX/BP_Bag_VestContainer_D3CRX"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_D3CRX",
+        "Bag_VestContainer_D3CRX"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "BTS10重型弹挂甲",
+      "nameEn": "BTS10 Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/OTV/BP_ChestRigs_VestContainer_OTV"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_OTV",
+        "ChestRigs_VestContainer_OTV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "FA战术胸挂",
+      "nameEn": "Defender M4 Heavy Armored",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Defender2_FORT_Technology/BP_ChestRigs_VestContainer_Defender2_FORT_Technology"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Defender2_FORT_Technology",
+        "ChestRigs_VestContainer_Defender2_FORT_Technology"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "FA战术胸挂",
+      "nameEn": "H-Tac A8 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/A18/BP_ChestRigs_VestContainer_A18"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_A18",
+        "ChestRigs_VestContainer_A18"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "FA战术胸挂",
+      "nameEn": "M1955 Combat Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/M1995/BP_ChestRigs_VestContainer_M1995"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_M1995",
+        "ChestRigs_VestContainer_M1995"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "FA新式胸挂",
+      "nameEn": "6B5 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/6B3TM01M/BP_ChestRigs_VestContainer_6B3TM01M"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_6B3TM01M",
+        "ChestRigs_VestContainer_6B3TM01M"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "H-Tac 500弹挂甲",
+      "nameEn": "H-Tac 500 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/OPE_C_01/BP_ChestRigs_VestContainer_OPE_C_01"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_OPE_C_01",
+        "ChestRigs_VestContainer_OPE_C_01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "H-Tac A10弹挂甲",
+      "nameEn": "H-Tac A10 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/6094/BP_ChestRigs_VestContainer_6094"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_6094",
+        "ChestRigs_VestContainer_6094"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "LUC扩容战术背包",
+      "nameEn": "LUC Expanded Tactical Bac",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/6SH118/BP_Bag_MyContainer_6SH118"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_6SH118",
+        "Bag_MyContainer_6SH118"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "Lifchik弹挂",
+      "nameEn": "Lifchik Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/CG_Lifchik/BP_Bag_VestContainer_CG_Lifchik"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_CG_Lifchik",
+        "Bag_VestContainer_CG_Lifchik"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "Med野战背包",
+      "nameEn": "Med Field Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/DayPack/BP_Bag_MyContainer_DayPack"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_DayPack",
+        "Bag_MyContainer_DayPack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "PM-G型重装弹挂甲",
+      "nameEn": "PM-G Type Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Porrero/BP_ChestRigs_VestContainer_Porrero"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Porrero",
+        "ChestRigs_VestContainer_Porrero"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "PM-V型重装弹挂甲",
+      "nameEn": "PM-V Type Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/PICOMV/BP_ChestRigs_VestContainer_PICOMV"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_PICOMV",
+        "ChestRigs_VestContainer_PICOMV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "SEK重装弹挂甲",
+      "nameEn": "SEK Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/SEK/BP_ChestRigs_VestContainer_SEK"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_SEK",
+        "ChestRigs_VestContainer_SEK"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "SEK野战重装弹挂甲",
+      "nameEn": "SEK Field Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/S1_SpecialForces/BP_ChestRigs_VestContainer_S1_SpecialForces"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_S1_SpecialForces",
+        "ChestRigs_VestContainer_S1_SpecialForces"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "SportsCamping背包",
+      "nameEn": "Sports Camping Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/CG_SportsCamping/BP_Bag_MyContainer_CG_SportsCamping"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_CG_SportsCamping",
+        "Bag_MyContainer_CG_SportsCamping"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "TM2胸挂甲",
+      "nameEn": "TM2 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/M1/BP_ChestRigs_VestContainer_M1"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_M1",
+        "ChestRigs_VestContainer_M1"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "XA4战术背包",
+      "nameEn": "XA4 Tactical Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Mechanism/BP_Bag_MyContainer_Mechanism"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Mechanism",
+        "Bag_MyContainer_Mechanism"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "ZH-1战术胸挂",
+      "nameEn": "ZH-1 Tactical Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/LoadBearingVest/BP_Chr_M01_ChestHanging_LoadBearingVest"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "冬日登山背包",
+      "nameEn": "Winter Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/HolidayRed/BP_Bag_MyContainer_HolidayRed"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_HolidayRed",
+        "Bag_MyContainer_HolidayRed"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "冲锋手2型弹挂",
+      "nameEn": "Stormtrooper Type 2 Chest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Triton/BP_Bag_VestContainer_Triton"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Triton",
+        "Bag_VestContainer_Triton"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "冲锋手4C型战术指挥弹挂",
+      "nameEn": "Stormtrooper Type 4C TacCom Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Derwin/BP_Bag_VestContainer_Derwin"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Derwin",
+        "Bag_VestContainer_Derwin"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "加固安全箱",
+      "nameEn": "Reinforced Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000002/BP_SecureContainer_JiaxingContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_JiaxingContainer",
+        "SecureContainer_JiaxingContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "哨兵305胸挂甲",
+      "nameEn": "Sentry 305 Armored Chest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/AVS/BP_ChestRigs_VestContainer_AVS"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_AVS",
+        "ChestRigs_VestContainer_AVS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "哨兵3型胸挂甲",
+      "nameEn": "Sentry 3 Armored Chest Ri",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/M2/BP_ChestRigs_VestContainer_M2"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_M2",
+        "ChestRigs_VestContainer_M2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "国际武装重装胸挂",
+      "nameEn": "Spartan C Heavy Armored R",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/6B515/BP_ChestRigs_VestContainer_6B515"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_6B515",
+        "ChestRigs_VestContainer_6B515"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "复合安全箱",
+      "nameEn": "Composite Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000006/BP_SecureContainer_jixingContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_jixingContainer",
+        "SecureContainer_jixingContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "户外多功能背包",
+      "nameEn": "Outdoor Multipurpose Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Backpack_Gun/BP_Bag_MyContainer_Backpack_Gun"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Backpack_Gun",
+        "Bag_MyContainer_Backpack_Gun"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "户外旅行背包",
+      "nameEn": "Outdoor Travel Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/TravelBP/BP_Bag_MyContainer_TravelBP"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_TravelBP",
+        "Bag_MyContainer_TravelBP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "抗震安全箱",
+      "nameEn": "Shockproof Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000003/BP_SecureContainer_BingContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_BingContainer",
+        "SecureContainer_BingContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "无畏者3型弹挂",
+      "nameEn": "Dreadnought Type 3 Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/RatnikVest/BP_Bag_VestContainer_RatnikVest"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_RatnikVest",
+        "Bag_VestContainer_RatnikVest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "星空沙漠户外旅行包",
+      "nameEn": "Starlight Desert Travel Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/ThreeironTravelbagYellow/BP_Bag_MyContainer_ThreeironTravelbagYellow"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_ThreeironTravelbagYellow",
+        "Bag_MyContainer_ThreeironTravelbagYellow"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼双肩背包",
+      "nameEn": "Canvas Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/SFMP/BP_Bag_MyContainer_SFMP"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_SFMP",
+        "Bag_MyContainer_SFMP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼多功能胸挂",
+      "nameEn": "Service Tactical Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/FSNP/BP_Bag_VestContainer_FSNP"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_FSNP",
+        "Bag_VestContainer_FSNP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼战术背包",
+      "nameEn": "Cowhide Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Cowhide_Backpack/BP_Bag_MyContainer_Cowhide_Backpack"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Cowhide_Backpack",
+        "Bag_MyContainer_Cowhide_Backpack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼战术背包",
+      "nameEn": "Large Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/BackLight/BP_Bag_MyContainer_BackLight"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_BackLight",
+        "Bag_MyContainer_BackLight"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼战术背包",
+      "nameEn": "Retro Marching Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Tropical_Rucksack/BP_Bag_MyContainer_Tropical_Rucksack"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Tropical_Rucksack",
+        "Bag_MyContainer_Tropical_Rucksack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼扩容背包",
+      "nameEn": "AMP7 Assault Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Beta2/BP_Bag_MyContainer_Beta2"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Beta2",
+        "Bag_MyContainer_Beta2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼新型胸挂",
+      "nameEn": "FA Commander Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/BlackRock/BP_Bag_VestContainer_BlackRock"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_BlackRock",
+        "Bag_VestContainer_BlackRock"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼新型胸挂（土黄色）",
+      "nameEn": "Stormtrooper Type 4 Tacti",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Tarzan/BP_Bag_VestContainer_Tarzan"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Tarzan",
+        "Bag_VestContainer_Tarzan"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼简易挎包",
+      "nameEn": "Sling Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Sling/BP_Bag_MyContainer_Sling"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Sling",
+        "Bag_MyContainer_Sling"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "查普曼简易胸挂",
+      "nameEn": "FA Multipurpose Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/LBT1961A/BP_Bag_VestContainer_LBT1961A"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_LBT1961A",
+        "Bag_VestContainer_LBT1961A"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒多功能胸挂",
+      "nameEn": "RAP Simple Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/6sh112/BP_Bag_VestContainer_6sh112"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_6sh112",
+        "Bag_VestContainer_6sh112"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "BH Infantry Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/WTRig/BP_Bag_VestContainer_WTRig"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_WTRig",
+        "Bag_VestContainer_WTRig"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "Leather Biker Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Npc14/BP_NPC14"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "Punk Motorcycle Vest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Npc13/BP_NPC13"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒新型胸挂",
+      "nameEn": "Stormtrooper Type 3 Tacti",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/Thunderbolt/BP_Bag_VestContainer_Thunderbolt"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_Thunderbolt",
+        "Bag_VestContainer_Thunderbolt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "格勒无甲胸挂",
+      "nameEn": "926 Lightweight Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Unarmored/BankRobber/BP_Bag_VestContainer_BankRobber"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_VestContainer_BankRobber",
+        "Bag_VestContainer_BankRobber"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "欧特斯双肩背包",
+      "nameEn": "Medium Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/MBSS/BP_Bag_MyContainer_MBSS"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_MBSS",
+        "Bag_MyContainer_MBSS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "欧特斯战术胸挂",
+      "nameEn": "H-Tac A9 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/TV110/BP_ChestRigs_VestContainer_TV110"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_TV110",
+        "ChestRigs_VestContainer_TV110"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "欧特斯登山背包",
+      "nameEn": "RAL Heavy Military Backpa",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Paratus/BP_Bag_MyContainer_Paratus"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Paratus",
+        "Bag_MyContainer_Paratus"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "欧特斯简易背包",
+      "nameEn": "Lightweight Camping Backp",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Duffle/BP_Bag_MyContainer_Duffle"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Duffle",
+        "Bag_MyContainer_Duffle"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "民兵胸挂甲",
+      "nameEn": "Militia Chest Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Worker/BP_ChestRigs_VestContainer_Worker"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Worker",
+        "ChestRigs_VestContainer_Worker"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "突击弹挂甲",
+      "nameEn": "Sentry 308 Assault Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/CQBE_AVS/BP_ChestRigs_VestContainer_CQBE_AVS"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_CQBE_AVS",
+        "ChestRigs_VestContainer_CQBE_AVS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "简易安全箱",
+      "nameEn": "Simple Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000001/BP_SecureContainer_YixingContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_YixingContainer",
+        "SecureContainer_YixingContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "老旧口袋背包",
+      "nameEn": "Old Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Worker/BP_Bag_MyContainer_Worker"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Worker",
+        "Bag_MyContainer_Worker"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "装甲安全箱",
+      "nameEn": "Armored Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000007/BP_SecureContainer_GengxingContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_GengxingContainer",
+        "SecureContainer_GengxingContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "轻量化背囊",
+      "nameEn": "Lwt. Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/ALICE/Chr_M01_Backpack_ALICE"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "运动背囊",
+      "nameEn": "Sports Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Berkut/BP_Bag_MyContainer_Berkut"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Berkut",
+        "Bag_MyContainer_Berkut"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "运动背囊",
+      "nameEn": "To the Darkness Gym Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/CA_01/BP_Bag_MyContainer_CA_01"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_CA_01",
+        "Bag_MyContainer_CA_01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "运动背囊",
+      "nameEn": "Twitch Collab Medium Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Twitch/BP_Bag_MyContainer_Twitch"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Twitch",
+        "Bag_MyContainer_Twitch"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "速递双肩包",
+      "nameEn": "Courier Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Meituan/BP_Bag_MyContainer_Meituan"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Meituan",
+        "Bag_MyContainer_Meituan"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "钛金安全箱",
+      "nameEn": "Titanium Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/301090008/BP_SecureContainer_Taijin"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_Taijin",
+        "SecureContainer_Taijin"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "防卫者M3重装弹挂甲",
+      "nameEn": "Defender M3 Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/DefEmerald/BP_ChestRigs_VestContainer_DefEmerald"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_DefEmerald",
+        "ChestRigs_VestContainer_DefEmerald"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "防弹安全箱",
+      "nameEn": "Bulletproof Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000004/BP_SecureContainer_EContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_EContainer",
+        "SecureContainer_EContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "防爆安全箱",
+      "nameEn": "Blast Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/SecureContainer/3010900000005/BP_SecureContainer_KContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_SecureContainer_KContainer",
+        "SecureContainer_KContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点作战胸挂",
+      "nameEn": "TM1 Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/6B516/BP_ChestRigs_VestContainer_6B516"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_6B516",
+        "ChestRigs_VestContainer_6B516"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点战术胸挂",
+      "nameEn": "Warrior Heavy Armored Che",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/GzhelK/BP_ChestRigs_VestContainer_GzhelK"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_GzhelK",
+        "ChestRigs_VestContainer_GzhelK"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点扩容背包",
+      "nameEn": "Chapman Military Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/TriZip/BP_Bag_MyContainer_TriZip"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_TriZip",
+        "Bag_MyContainer_TriZip"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点新式胸挂",
+      "nameEn": "926 Security Armored Ches",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/PACA/BP_ChestRigs_VestContainer_PACA"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_PACA",
+        "ChestRigs_VestContainer_PACA"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点登山背包",
+      "nameEn": "Field Camping Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/Blackjack50/BP_Bag_MyContainer_Blackjack50"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_Blackjack50",
+        "Bag_MyContainer_Blackjack50"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点简易背包",
+      "nameEn": "Canvas Backpack",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/MyContainer/TBag/BP_Bag_MyContainer_TBag"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_MyContainer_TBag",
+        "Bag_MyContainer_TBag"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 25,
+      "kind": "equipment",
+      "name": "零界点重装胸挂",
+      "nameEn": "AVS Heavy Armored Rig",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/ChestRigs_Armored/Tactec/BP_ChestRigs_VestContainer_Tactec"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_ChestRigs_VestContainer_Tactec",
+        "ChestRigs_VestContainer_Tactec"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Composite Supply Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/062CompositeContainer/Inventory_062CompositeContainer"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Large Loot Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917ZombieMissionRewardBox"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Large Med Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/063CipherContainer/Inventory_063CipherContainer"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Mystery Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/064CookieBox2/Inventory_064CookieBox2"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Premium Document Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/060HighBriefCase/Inventory_060HighBriefCase"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Premium Suitcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/061HighTrunk/Inventory_061HighTrunk"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "5.45×39毫米子弹箱",
+      "nameEn": "5.45x39mm Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/035AmmoBox554x39/Inventory_035AmmoBox554x39"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "035AmmoBox554x39",
+        "035SPAmmoBox01",
+        "Inventory_035AmmoBox554x39"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "5.56×45毫米子弹箱",
+      "nameEn": "5.56x45mm Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/036AmmoBox556x45/Inventory_036AmmoBox556x45"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "036AmmoBox556x45",
+        "036SPAmmoBox02",
+        "Inventory_036AmmoBox556x45"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "6B02胸挂甲",
+      "nameEn": "6B02 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Siege_Defender"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "7.62×39毫米子弹箱",
+      "nameEn": "7.62x39mm Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/037AmmoBox762x39/Inventory_037AmmoBox762x39"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "037AmmoBox762x39",
+        "037SPAmmoBox03",
+        "Inventory_037AmmoBox762x39"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926夜枭胸挂",
+      "nameEn": "926 Night Owl Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "UTG547"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926新型土黄色胸挂",
+      "nameEn": "B3 Universal Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Commando"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926猎手背心",
+      "nameEn": "926 Hunter Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "MPPV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926登山背包",
+      "nameEn": "RUSH Tactical Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Attack2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926简易背包",
+      "nameEn": "Simple Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "ArmyBag"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926简易胸挂背心",
+      "nameEn": "Hunting Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "HunterVest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926轻型腰部胸挂",
+      "nameEn": "ALS Carry Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "MRig"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926野战背包",
+      "nameEn": "926 Field Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Pilgrim"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "926高级野战胸挂",
+      "nameEn": "926 Premium Field Chest R",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Belt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "9×19毫米子弹箱",
+      "nameEn": "9x19mm Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/038AmmoBox9x19/Inventory_038AmmoBox9x19"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "038AmmoBox9x19",
+        "038SPAmmoBox04",
+        "Inventory_038AmmoBox9x19"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AL战术弹挂甲",
+      "nameEn": "AL Tactical Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CMAS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AL指挥官弹挂甲",
+      "nameEn": "AL Commander Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Kurt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AL指挥官弹挂甲",
+      "nameEn": "PM-R Type Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Fred"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AL突击弹挂甲",
+      "nameEn": "AL Assault Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Rolf"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AL突击弹挂甲",
+      "nameEn": "AL Regulation Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "RAV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AR500复合防弹衣（CG用）",
+      "nameEn": "AR500 Composite Body Armor (For CG)",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CG_OPE_C01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "AVS-T重装弹挂甲",
+      "nameEn": "AVS-T Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "TACTICUM"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "B3战术弹挂",
+      "nameEn": "B3 Tactical Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Lifchik_Patrol"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "B3护卫弹挂",
+      "nameEn": "B3 Escort Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Lifchik_Guard"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "B4战术弹挂",
+      "nameEn": "B4 Tactical Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Alpha"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "B6战术弹挂",
+      "nameEn": "B6 Tactical Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "MK3"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "BH2型胸挂",
+      "nameEn": "BH2 Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "D3CRX"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "BTS10重型弹挂甲",
+      "nameEn": "BTS10 Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "OTV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Composite Supply Crate",
+      "nameEn": "Composite Supply Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/062CompositeContainer/Inventory_062CompositeContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "062CompositeContainer",
+        "Inventory_062CompositeContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "FA战术胸挂",
+      "nameEn": "Defender M4 Heavy Armored",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Defender2_FORT_Technology"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "FA战术胸挂",
+      "nameEn": "H-Tac A8 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "A18"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "FA战术胸挂",
+      "nameEn": "M1955 Combat Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "M1995"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "FA新式胸挂",
+      "nameEn": "6B5 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6B3TM01M"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "H-Tac 500弹挂甲",
+      "nameEn": "H-Tac 500 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "OPE_C_01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "H-Tac A10弹挂甲",
+      "nameEn": "H-Tac A10 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6094"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Important Bio-Sample",
+      "nameEn": "Important Bio-Sample",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "917OilZombie_V2",
+        "917ZombieMissionRewardBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "LUC扩容战术背包",
+      "nameEn": "LUC Expanded Tactical Bac",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6SH118"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Large Loot Crate",
+      "nameEn": "Large Loot Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917ZombieMissionRewardBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_917ZombieMissionRewardBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Large Med Case",
+      "nameEn": "Large Med Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/063CipherContainer/Inventory_063CipherContainer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "059BigMedBox",
+        "063CipherContainer",
+        "Inventory_063CipherContainer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Lifchik弹挂",
+      "nameEn": "Lifchik Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CG_Lifchik"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Loot Crate",
+      "nameEn": "Loot Crate",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "917ZombieMissionRewardBox1"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Med野战背包",
+      "nameEn": "Med Field Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "DayPack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Mystery Box",
+      "nameEn": "Mystery Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/064CookieBox2/Inventory_064CookieBox2"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "064CookieBox2",
+        "Inventory_064CookieBox2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "PM-G型重装弹挂甲",
+      "nameEn": "PM-G Type Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Porrero"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "PM-V型重装弹挂甲",
+      "nameEn": "PM-V Type Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "PICOMV"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Premium Document Box",
+      "nameEn": "Premium Document Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/060HighBriefCase/Inventory_060HighBriefCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "060HighBriefCase",
+        "Inventory_060HighBriefCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Premium Suitcase",
+      "nameEn": "Premium Suitcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/061HighTrunk/Inventory_061HighTrunk"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "061HighTrunk",
+        "Inventory_061HighTrunk"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "SEK重装弹挂甲",
+      "nameEn": "SEK Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "SEK"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "SEK野战重装弹挂甲",
+      "nameEn": "SEK Field Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "S1_SpecialForces"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Slot Machine",
+      "nameEn": "Slot Machine",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "058Gashapon"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "SportsCamping背包",
+      "nameEn": "Sports Camping Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CG_SportsCamping"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "TM2胸挂甲",
+      "nameEn": "TM2 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "M1"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "XA4战术背包",
+      "nameEn": "XA4 Tactical Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Mechanism"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "ZH-1战术胸挂",
+      "nameEn": "ZH-1 Tactical Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BP_Chr_M01_ChestHanging_LoadBearingVest",
+        "Chr_M01_ChestHanging_LoadBearingVest",
+        "LoadBearingVest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "Zombie Body Bag",
+      "nameEn": "Zombie Body Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "694_BodyBag",
+        "694bodybag",
+        "695BodyBag2",
+        "695_BodyBag2",
+        "696BodyBag3",
+        "696_BodyBag3"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "上传中",
+      "nameEn": "Uploading...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Uploading"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "上传信息",
+      "nameEn": "Upload Information",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9010107"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "专业工具箱",
+      "nameEn": "Pro Toolbox",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "009AdToolBox",
+        "9"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "专业急救包",
+      "nameEn": "Pro First Aid Kit",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "017AdMediKit",
+        "17"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "中型武器箱",
+      "nameEn": "Medium Weapon Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "005SquareWeaponBox",
+        "5"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "乔尔",
+      "nameEn": "Joel",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "NPCName.Joel"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "交付中",
+      "nameEn": "Delivering...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "delivery"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "交付信物",
+      "nameEn": "Deliver the Token.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10305012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "交付订单",
+      "nameEn": "Submit Order",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "5290701"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "交付身份牌",
+      "nameEn": "Deliver the dog tag.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10600042"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "交易武器箱",
+      "nameEn": "Trade Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/034BigWeaponCaseDoss/Inventory_034_BigWeaponCaseDoss"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "034BigWeaponCaseDoss",
+        "034_BigWeaponCaseDoss",
+        "Inventory_034_BigWeaponCaseDoss"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "仓库停车场摄像头",
+      "nameEn": "Garage Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "StorageParkingCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "仓库走廊摄像头",
+      "nameEn": "Warehouse Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "StorageHallwayCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察中",
+      "nameEn": "Scouting...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "reconnaissance"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察区域",
+      "nameEn": "Scout Area",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察地点",
+      "nameEn": "Scout Location",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1040501"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察小型工厂",
+      "nameEn": "Scout Small Factory",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10203031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察林中小屋",
+      "nameEn": "Scout the Abandoned Shack.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204261"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察避难所",
+      "nameEn": "Scout the shelter.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204081"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "侦察酒店",
+      "nameEn": "Scout the hotel.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207041",
+        "10207042",
+        "10207043"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "便携急救箱",
+      "nameEn": "First-Aid Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "018LowMediKit",
+        "18"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "保险箱",
+      "nameEn": "Safe",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "012SafeBox",
+        "040FreeSafeBox",
+        "074BioSafeBox",
+        "075BioFreeSafeBox",
+        "12"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "停止",
+      "nameEn": "Stop",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CancelAbility"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "储物盒",
+      "nameEn": "Biscuit Box",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "057CookieBox",
+        "57"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "储藏盒",
+      "nameEn": "Storage Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/024GroundCache/Inventory_024GroundCache",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/032SoundGroundCache/Inventory_032SoundGroundCache"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "024GroundCache",
+        "032SoundGroundCache",
+        "24",
+        "32",
+        "Inventory_024GroundCache",
+        "Inventory_032SoundGroundCache"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "公爵",
+      "nameEn": "Bishop",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "NPCName.Bishop"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "关闭“门”",
+      "nameEn": "Close the \"door.\"",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92712102"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "写字条中",
+      "nameEn": "Writing a note...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "InTheNote"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "军用主机",
+      "nameEn": "Military Computer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/022PCBlock/Inventory_022PCBlock_replica"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "022PCBlock",
+        "022PCBlock_replica",
+        "22",
+        "Inventory_022PCBlock_replica"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "军用保险箱",
+      "nameEn": "Strong Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/079_BioMilitarySafe/Inventory_079_BioMilitarySafe"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "052MilitarySafe",
+        "052_MilitarySafe",
+        "079_BioMilitarySafe",
+        "Inventory_079_BioMilitarySafe"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "军需物资箱",
+      "nameEn": "Military Supply Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "026MunitionBox",
+        "26"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "冬日登山背包",
+      "nameEn": "Winter Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "HolidayRed"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "冲锋手2型弹挂",
+      "nameEn": "Stormtrooper Type 2 Chest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Triton"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "冲锋手4C型战术指挥弹挂",
+      "nameEn": "Stormtrooper Type 4C TacCom Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Derwin"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "前往接取任务",
+      "nameEn": "Accept Mission Now",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "RandomMission"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "办公室抽屉",
+      "nameEn": "Office Drawer",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "030AdDrawer",
+        "030AdDrawer01",
+        "030AdDrawer02",
+        "030AdDrawer03",
+        "30"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "加固安全箱",
+      "nameEn": "Reinforced Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000002"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "医疗用品箱",
+      "nameEn": "Medical Supplies Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070200000001/BP_Container_StorageBox_MedCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070200000001",
+        "BP_Container_StorageBox_MedCase",
+        "Container_StorageBox_MedCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "发送信号",
+      "nameEn": "Send Signal",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413172"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "发送求援信号",
+      "nameEn": "Send Message for Help",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413094"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "台长办摄像头",
+      "nameEn": "Director's Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BossOfficeCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "右键停止使用",
+      "nameEn": "Right-click to stop using.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "055InterruptInteractCommon"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "右键停止开锁",
+      "nameEn": "Right-click to stop unlocking.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "056InterruptInteractUnlock"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "右键停止爆破",
+      "nameEn": "Right-click to stop explosion.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "057InterruptInteractExplosion"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "右键停止破门",
+      "nameEn": "Right-click to stop breaching.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "058InterruptInteractForceBreak"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "吊唁",
+      "nameEn": "Condolences",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413201"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "哨兵305胸挂甲",
+      "nameEn": "Sentry 305 Armored Chest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "AVS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "哨兵3型胸挂甲",
+      "nameEn": "Sentry 3 Armored Chest Ri",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "M2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "商务旅行箱",
+      "nameEn": "Business Suitcase",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "031AdTrunk",
+        "31"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "回收中",
+      "nameEn": "Retrieving...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Recycling"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "回收作战计划",
+      "nameEn": "Retrieve Combat Plan",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92613102"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "回收情报",
+      "nameEn": "Retrieve intel.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90411121"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "国际武装重装胸挂",
+      "nameEn": "Spartan C Heavy Armored R",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6B515"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "垃圾桶",
+      "nameEn": "Trash Can",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "056TrashCan",
+        "56"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "埋藏中",
+      "nameEn": "Burying...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Buried"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "埋藏武器",
+      "nameEn": "Bury the weapon.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10600032",
+        "10603023"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "埋藏物品",
+      "nameEn": "Bury the item.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207143",
+        "10207144"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "埋藏装置",
+      "nameEn": "Bury the device.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10600031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "处理中",
+      "nameEn": "Disposing...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Processing"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "复合安全箱",
+      "nameEn": "Composite Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000006"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "多斯的手提箱",
+      "nameEn": "Doss' Suitcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/033BriefCaseDoss/Inventory_033BriefCaseDoss"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "033BriefCaseDoss",
+        "Inventory_033BriefCaseDoss"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型扩展箱",
+      "nameEn": "Large EBox",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070800000001/BP_Container_StorageBox_THICCItem"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070800000001",
+        "BP_Container_StorageBox_THICCItem",
+        "Container_StorageBox_THICCItem"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型杂物箱",
+      "nameEn": "Large Misc. Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070400000002/BP_Container_StorageBox_ICase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070400000002",
+        "BP_Container_StorageBox_ICase",
+        "Container_StorageBox_ICase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型杂物箱",
+      "nameEn": "Small Misc. Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/407040003/BP_Container_StorageBox_sCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "407040003",
+        "BP_Container_StorageBox_sCase",
+        "Container_StorageBox_sCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型枪械存储箱",
+      "nameEn": "Large Weapon Storage Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070100000002/BP_Container_StorageBox_THICCWeapon"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070100000002",
+        "BP_Container_StorageBox_THICCWeapon",
+        "Container_StorageBox_THICCWeapon"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型武器箱",
+      "nameEn": "Large Weapon Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "001BigWeaponCase",
+        "001_BigWeaponCase",
+        "1"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型物料箱",
+      "nameEn": "Large Materials Crate",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "039BigMaterialCase",
+        "039_BigMaterialCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大型物资箱",
+      "nameEn": "Large Crate",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "053BigBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "大堂摄像头",
+      "nameEn": "Lobby Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "LobbyCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "子弹存储箱",
+      "nameEn": "Ammo Storage Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070600000001/BP_Container_StorageBox_AmmoCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070600000001",
+        "BP_Container_StorageBox_AmmoCase",
+        "Container_StorageBox_AmmoCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "子弹箱",
+      "nameEn": "Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/007AmmoBox/Inventory_007AmmoBox_Individual"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "007AmmoBox",
+        "007AmmoBox_Individual",
+        "7",
+        "Inventory_007AmmoBox_Individual"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "安装中",
+      "nameEn": "Installing...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Install"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "安装摄像头",
+      "nameEn": "Install the camera.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1040109",
+        "10401092"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "家庭工具箱",
+      "nameEn": "Home Toolbox",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "008ToolBox",
+        "8"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "家用主机",
+      "nameEn": "Home Computer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/023OldPC/Inventory_023OldPC_Aline",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/023OldPC/Inventory_023OldPC_repica"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "023OldPC",
+        "023OldPC_Aline",
+        "023OldPC_repica",
+        "23",
+        "Inventory_023OldPC_Aline",
+        "Inventory_023OldPC_repica"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "家用急救包",
+      "nameEn": "Home First Aid Kit",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "014NormalMediKit",
+        "14"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "寻找物品",
+      "nameEn": "Find Items",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "小型保险箱",
+      "nameEn": "Small Safe",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "055SmallSafe",
+        "077BioSmallSafe",
+        "55"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "小型枪械存储箱",
+      "nameEn": "Small Weapon Storage Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070100000003/BP_Container_CasePistol"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070100000003",
+        "BP_Container_CasePistol",
+        "Container_CasePistol"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "布置中",
+      "nameEn": "Setting up...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Arrange"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "布置信标",
+      "nameEn": "Place Beacon",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90313083"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "布置摄录仪",
+      "nameEn": "Place Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9051203"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "布置营地",
+      "nameEn": "Set Up Camp",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "布置观察哨",
+      "nameEn": "Set up an observation point.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90411131"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "弹匣存储箱",
+      "nameEn": "Magazine Storage Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070500000001/BP_Container_StorageBox_MagBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070500000001",
+        "BP_Container_StorageBox_MagBox",
+        "Container_StorageBox_MagBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "恢复中",
+      "nameEn": "Restoring...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Repairing"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "恢复通讯",
+      "nameEn": "Restore Comms",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90201031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "战术配件箱",
+      "nameEn": "Tactical Attachments Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "028AccessoriesBox",
+        "28"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "户外多功能背包",
+      "nameEn": "Outdoor Multipurpose Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Backpack_Gun"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "户外旅行背包",
+      "nameEn": "Outdoor Travel Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "TravelBP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "手雷箱",
+      "nameEn": "Grenade Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070900000001/BP_Container_StorageBox_CaseGrenade"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "006GrenadeBox",
+        "4070900000001",
+        "6",
+        "BP_Container_StorageBox_CaseGrenade",
+        "Container_StorageBox_CaseGrenade"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "抗震安全箱",
+      "nameEn": "Shockproof Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000003"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "抽屉",
+      "nameEn": "Drawer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/013Drawer/Inventory_013Drawer"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "013CabinetDrawer01",
+        "013CabinetDrawer02",
+        "013CabinetDrawer03",
+        "013CabinetDrawer04",
+        "013Drawer",
+        "13",
+        "Inventory_013Drawer"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "拍摄中",
+      "nameEn": "Taking a photo...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Shooting"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "拍摄线索",
+      "nameEn": "Take a photo of the clues.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207131"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "拷贝中",
+      "nameEn": "Copying...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Copy"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "接取任务",
+      "nameEn": "Accept Mission",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "AcceptQuest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "搜寻中",
+      "nameEn": "Searching...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Searching"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "搜寻线索",
+      "nameEn": "Look for Clues",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50403101"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "操作电脑",
+      "nameEn": "Use the computer.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10402013"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收银机",
+      "nameEn": "Cash Register",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/010CashRegister/06_CashBox01_wallet"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "010CashRegister",
+        "06_CashBox01_wallet",
+        "10"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集中",
+      "nameEn": "Collecting...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Collecting"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集信息",
+      "nameEn": "Collect Information",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10203032"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集弹壳",
+      "nameEn": "Collect shells.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207082"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集情报",
+      "nameEn": "Collect intelligence.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207101",
+        "10207102",
+        "10207103"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集证据",
+      "nameEn": "Collect Proof",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90101071"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "收集零件",
+      "nameEn": "Collect Parts",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9281204"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放下报酬",
+      "nameEn": "Put down the payment.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置",
+      "nameEn": "Place",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50303121",
+        "50303131",
+        "50303141",
+        "50303151"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置丙烷罐",
+      "nameEn": "Place Propane Tank",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "19900052"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置中",
+      "nameEn": "Placing...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Placing"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置信号接收器",
+      "nameEn": "Place Receiver",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1040602"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置信封",
+      "nameEn": "Place the envelope.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置包裹",
+      "nameEn": "Place Package",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10204012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置山泉水",
+      "nameEn": "Place the spring water.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10205021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置干粮",
+      "nameEn": "Place the field ration.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10205022",
+        "90101032"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置弹挂甲",
+      "nameEn": "Place Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90201022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置手术袋",
+      "nameEn": "Place the surgical pack.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10205023"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置报酬",
+      "nameEn": "Place the payment.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10501051"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置接收器",
+      "nameEn": "Place the receiver.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207053"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置文件",
+      "nameEn": "Place Document",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9031205"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置望远镜",
+      "nameEn": "Place Binoculars",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90201023"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置杂物盒",
+      "nameEn": "Place miscellaneous box.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10205011",
+        "10205012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置样品",
+      "nameEn": "Place Samples",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90313141"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置油桶",
+      "nameEn": "Place the oil drum.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10603022",
+        "19900053"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置火药",
+      "nameEn": "Place Gunpowder",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "19900054"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置物资",
+      "nameEn": "Place Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90101034"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置电台",
+      "nameEn": "Place Radio",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9041201"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置药品",
+      "nameEn": "Place Medicine",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90202051"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置补充剂",
+      "nameEn": "Place Drink",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90201021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置装备",
+      "nameEn": "Place the equipment.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10305023"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置计划书",
+      "nameEn": "Place Plan",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413132"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置谢礼",
+      "nameEn": "Place Gifts",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92613072"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "放置货物",
+      "nameEn": "Place Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "19900012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "文件包",
+      "nameEn": "Briefcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/specialContainer/4090100000001/BP_CaseDocs"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4090100000001",
+        "BP_CaseDocs",
+        "CaseDocs"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "文件箱",
+      "nameEn": "Document Box",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "027BriefCase",
+        "27"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "旅行箱",
+      "nameEn": "Suitcase",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "016Trunk",
+        "16"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "无畏者3型弹挂",
+      "nameEn": "Dreadnought Type 3 Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "RatnikVest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "星空沙漠户外旅行包",
+      "nameEn": "Starlight Desert Travel Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "ThreeironTravelbagYellow"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "显示任务",
+      "nameEn": "Missions",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "DisplayQuest"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "普通外套",
+      "nameEn": "Ordinary Jacket",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/020NormalCloth/13_Jacket01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/021LowCloth/13_Jacket01Temp"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "020NormalCloth",
+        "021LowCloth",
+        "13_Jacket01",
+        "13_Jacket01Temp",
+        "20"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "木制武器箱",
+      "nameEn": "Wooden Weapon Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "004WoodenWeaponCase",
+        "4",
+        "616BRWoodenWeaponCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "机密保险箱",
+      "nameEn": "Encrypted Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/618LockedSafeBox_secret/Inventory_618LockedSafe_secret"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "043LockedSafe",
+        "043LockedSafeBox",
+        "054LockedSafe",
+        "076BioLockedSafe",
+        "617LockedSafeBox",
+        "618LockedSafeBox_secret",
+        "618LockedSafe_secret",
+        "Inventory_618LockedSafe_secret"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "机密空投箱",
+      "nameEn": "",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/604LockedAirdropbox01/Inventory_604_LockedAirDropBox01"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "604LockedAirdropbox01",
+        "604_LockedAirDropBox01",
+        "Inventory_604_LockedAirDropBox01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼双肩背包",
+      "nameEn": "Canvas Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "SFMP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼多功能胸挂",
+      "nameEn": "Service Tactical Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "FSNP"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼战术背包",
+      "nameEn": "Cowhide Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Cowhide_Backpack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼战术背包",
+      "nameEn": "Large Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BackLight"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼战术背包",
+      "nameEn": "Retro Marching Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Tropical_Rucksack"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼扩容背包",
+      "nameEn": "AMP7 Assault Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Beta2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼新型胸挂",
+      "nameEn": "FA Commander Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BlackRock"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼新型胸挂（土黄色）",
+      "nameEn": "Stormtrooper Type 4 Tacti",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Tarzan"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼简易挎包",
+      "nameEn": "Sling Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Sling"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "查普曼简易胸挂",
+      "nameEn": "FA Multipurpose Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "LBT1961A"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "柯恩币箱",
+      "nameEn": "Koen Chest",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070700000001/BP_Container_StorageBox_MCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070700000001",
+        "BP_Container_StorageBox_MCase",
+        "Container_StorageBox_MCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "标准口袋",
+      "nameEn": "Standard Pocket",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/Pocket/PocketDefault/BP_Bag_Pocket_Default"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Bag_Pocket_Default",
+        "Bag_Pocket_Default",
+        "PocketDefault"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "标准杂物箱",
+      "nameEn": "Standard Misc. Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070400000001/BP_Container_StorageBox_LuckyWANDJunkbox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070400000001",
+        "BP_Container_StorageBox_LuckyWANDJunkbox",
+        "Container_StorageBox_LuckyWANDJunkbox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "标准枪械存储箱",
+      "nameEn": "Standard Weapon Storage Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070100000001/BP_Container_StorageBox_WCase"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070100000001",
+        "BP_Container_StorageBox_WCase",
+        "Container_StorageBox_WCase"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "标记中",
+      "nameEn": "Marking...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "InTag"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒多功能胸挂",
+      "nameEn": "RAP Simple Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6sh112"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "BH Infantry Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "WTRig"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "Leather Biker Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BP_NPC14",
+        "NPC14",
+        "Npc14"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒帆布简易胸挂",
+      "nameEn": "Punk Motorcycle Vest",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BP_NPC13",
+        "NPC13",
+        "Npc13"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒新型胸挂",
+      "nameEn": "Stormtrooper Type 3 Tacti",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Thunderbolt"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "格勒无甲胸挂",
+      "nameEn": "926 Lightweight Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BankRobber"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查中",
+      "nameEn": "Checking...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "UnderInspection"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查保险箱",
+      "nameEn": "Examine the safe.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204071"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查倒塌的门",
+      "nameEn": "Examine the collapsed door.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207072"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查停泊处",
+      "nameEn": "Check the helipad.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10603021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查哨塔",
+      "nameEn": "Examine Sentry Tower",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10305021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查哨站",
+      "nameEn": "Examine Outpost",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10305022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查垃圾",
+      "nameEn": "Examine the trash.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207111",
+        "10207112"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查塌方处",
+      "nameEn": "Examine the landslide.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207073"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查外墙",
+      "nameEn": "Examine the outer wall.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207081"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查工具箱",
+      "nameEn": "Examine the toolbox.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204041"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查房间",
+      "nameEn": "Examine the room.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207071"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查旅行箱",
+      "nameEn": "Examine the suitcase.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204101"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查档案柜",
+      "nameEn": "Examine the file cabinet.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10402012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查物资",
+      "nameEn": "Examine the supplies.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50204011"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查痕迹",
+      "nameEn": "Check for traces.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10206023",
+        "10206031",
+        "10206032",
+        "10206033",
+        "10207121",
+        "10207122",
+        "10207123"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查货车",
+      "nameEn": "Examine the truck.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10206021",
+        "10206022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "检查车辆",
+      "nameEn": "Examine the vehicle.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207124",
+        "10402011",
+        "10603011"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "欧特斯双肩背包",
+      "nameEn": "Medium Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "MBSS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "欧特斯战术胸挂",
+      "nameEn": "H-Tac A9 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "TV110"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "欧特斯登山背包",
+      "nameEn": "RAL Heavy Military Backpa",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Paratus"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "欧特斯简易背包",
+      "nameEn": "Lightweight Camping Backp",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Duffle"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "正在放置",
+      "nameEn": "Placing...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "BeingPlaced"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "民兵胸挂甲",
+      "nameEn": "Militia Chest Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Worker"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "测试用扩展口袋",
+      "nameEn": "扩展口袋",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/Pocket/PocketAdvanced/BP_Container_Pocket_Advanced"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Container_Pocket_Advanced",
+        "Container_Pocket_Advanced",
+        "PocketAdvanced"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "添加中",
+      "nameEn": "Filling...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Adding"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "清点中",
+      "nameEn": "Checking...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "check"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "清点物资",
+      "nameEn": "Check Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10303011",
+        "10303012",
+        "10303013"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "清除中",
+      "nameEn": "Removing...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Clearing"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "清除痕迹",
+      "nameEn": "Covering Your Tracks",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10602061",
+        "10602062"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "物资回收装置",
+      "nameEn": "Supplies Retrieval Device",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/FultonRecovery/FultonRecovery"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "FultonRecovery"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "电子保险箱",
+      "nameEn": "Electronic Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/073BioElectronicSafe/Inventory_073BioElectronicSafe"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "011ElectronicSafe",
+        "073BioElectronicSafe",
+        "11",
+        "Inventory_073BioElectronicSafe"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "电梯走廊摄像头",
+      "nameEn": "Elevator Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "ElevatorCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "留下字条",
+      "nameEn": "Leave a note.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10207051"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "留下清单",
+      "nameEn": "Leave a list",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9031207"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏中",
+      "nameEn": "Sabotaging...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Destruction"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏水塔",
+      "nameEn": "Destroy Water Tower",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏物资",
+      "nameEn": "Destroy Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102062"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏电脑",
+      "nameEn": "Destroy Computer",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10203022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏电路面板",
+      "nameEn": "Bypass",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90210162"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏硬盘",
+      "nameEn": "Sabotage the hard drive.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10602031",
+        "10602032"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "破坏车辆",
+      "nameEn": "Destroy Vehicle",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102061"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认中",
+      "nameEn": "Confirming...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Confirming"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认任务地点",
+      "nameEn": "Confirm the mission location",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50104011"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认地道安全",
+      "nameEn": "Secure the Tunnel",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90312091"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认并销毁照片中",
+      "nameEn": "Mission confirmed, destroying the photo...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "50104012"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认路径",
+      "nameEn": "Confirm Route",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102072"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "确认车辆准备",
+      "nameEn": "Confirm that the vehicle is ready.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90312092"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "空",
+      "nameEn": "Empty",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "KeyNone"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "空投物资箱",
+      "nameEn": "Air Drop Supplies",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/610BRAirDropBoxlow/Inventory_610_BRAirDropBoxlow01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/610BRAirDropBoxlow/Inventory_611_BRAirDropBoxlow02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/610BRAirDropBoxlow/Inventory_612_BRAirDropBoxlow03",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/613BRAirDropBoxhigh/Inventory_613_BRAirDropBoxhigh01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/613BRAirDropBoxhigh/Inventory_614_BRAirDropBoxhigh02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/613BRAirDropBoxhigh/Inventory_615_BRAirDropBoxhigh03",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/621SpecialAirdrop/Inventory_621_SpecialAirdrop"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "045AirDropBox01",
+        "046AirDropBox02",
+        "047AirDropBox03",
+        "45_AirDropBox01",
+        "46_AirDropBox02",
+        "47_AirDropBox03",
+        "604AirDropBox01",
+        "604_AirDropBox01",
+        "605AirDropBox02",
+        "605_AirDropBox02",
+        "606AirDropBox03",
+        "606_AirDropBox03",
+        "610BRAirDropBox01",
+        "610BRAirDropBoxlow",
+        "610_BRAirDropBoxlow01",
+        "611_BRAirDropBoxlow02",
+        "612_BRAirDropBoxlow03",
+        "613BRAirDropBoxhigh",
+        "613_BRAirDropBoxhigh01",
+        "614_BRAirDropBoxhigh02",
+        "615_BRAirDropBoxhigh03",
+        "621MiniAirdrop",
+        "621SpecialAirdrop",
+        "621_SpecialAirdrop",
+        "Inventory_610_BRAirDropBoxlow01",
+        "Inventory_611_BRAirDropBoxlow02",
+        "Inventory_612_BRAirDropBoxlow03",
+        "Inventory_613_BRAirDropBoxhigh01",
+        "Inventory_614_BRAirDropBoxhigh02",
+        "Inventory_615_BRAirDropBoxhigh03",
+        "Inventory_621_SpecialAirdrop"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "空投罐",
+      "nameEn": "Air Drop Container",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/025SupplyCanister/Inventory_025SupplyCanister"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "025SupplyCanister",
+        "025SupplyCanister_02",
+        "25",
+        "Inventory_025SupplyCanister"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "突击弹挂甲",
+      "nameEn": "Sentry 308 Assault Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CQBE_AVS"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "简易安全箱",
+      "nameEn": "Simple Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000001"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "综合办摄像头",
+      "nameEn": "Office Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "GeneralOfficeCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "综合办走廊摄像头",
+      "nameEn": "Corridor Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "GeneralOfficeHallwayCamera"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "置物箱",
+      "nameEn": "Storage Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "029StorageBox",
+        "29"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "老式保险箱",
+      "nameEn": "Retro Safe",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "044StrongBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取中",
+      "nameEn": "Obtaining...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Getting"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取信件",
+      "nameEn": "Get Letter",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92613151"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取情报",
+      "nameEn": "Obtain Intel",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9041119"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取报酬",
+      "nameEn": "Obtain Reward",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92613091"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取样品",
+      "nameEn": "Obtain Samples",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90313131"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取炸药",
+      "nameEn": "Obtain Explosives",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413121"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取物资",
+      "nameEn": "Obtain Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90411101"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取计划书",
+      "nameEn": "Obtain Plan",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413131"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取货物",
+      "nameEn": "Obtain Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1030803"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "获取资料",
+      "nameEn": "Obtain information.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10305031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "蓝领工装",
+      "nameEn": "Work Clothes",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "021LowCloth_02",
+        "21"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "藏起炸药",
+      "nameEn": "Hide Explosives",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413122"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "装甲安全箱",
+      "nameEn": "Armored Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000007"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "观察船只",
+      "nameEn": "Observe Ships",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413182"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "设置观察设备",
+      "nameEn": "Set Up Observation Equipment",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92613051"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查中",
+      "nameEn": "Investigating...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "UnderInvestigation"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查包裹",
+      "nameEn": "Investigate Package",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "19900021"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查区域",
+      "nameEn": "Investigate the area.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "9051113"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查吉普车",
+      "nameEn": "Investigate the jeep.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401072"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查垃圾桶",
+      "nameEn": "Investigate the trash can.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401082"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查奇怪的门",
+      "nameEn": "Investigate Strange Door",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90201061"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查小艇",
+      "nameEn": "Investigate Boat",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "92413192"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查房屋",
+      "nameEn": "Investigate the house.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401041"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查档案柜",
+      "nameEn": "Investigate the file cabinet.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401022"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查残骸",
+      "nameEn": "Investigate the wreckage.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10101031",
+        "10401071"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查港口",
+      "nameEn": "Investigate the Port",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1990003"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查现场",
+      "nameEn": "Investigate the scene.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1040107"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查电脑",
+      "nameEn": "Investigate the computer.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401042",
+        "10401081"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查痕迹",
+      "nameEn": "Investigate Tracks",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90202041"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查装甲车",
+      "nameEn": "Investigate the armored vehicle.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401083"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查观察点",
+      "nameEn": "Investigate the observation point.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10501061"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查计划板",
+      "nameEn": "Investigate Planning Board",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90102011"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查货物",
+      "nameEn": "Investigate Supplies",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "19900011"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查路口",
+      "nameEn": "Investigate the intersection.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10401091",
+        "10401093"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查踪迹",
+      "nameEn": "Investigate the traces.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10501041",
+        "10501042",
+        "10501043",
+        "10501071",
+        "10501072"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查车库",
+      "nameEn": "Investigate Garage",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90202031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查车辆",
+      "nameEn": "Investigate Vehicle",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10508031"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查防空导弹",
+      "nameEn": "Investigate Anti-Aircraft Missile",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90313082"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "调查驻点",
+      "nameEn": "Investigate the garrison.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "1050601"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "身份牌包",
+      "nameEn": "Dog Tag Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/specialContainer/4090200000001/BP_Case_Dogtags"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4090200000001",
+        "BP_Case_Dogtags",
+        "Case_Dogtags"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "轻量化背囊",
+      "nameEn": "Lwt. Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "ALICE",
+        "Chr_M01_Backpack_ALICE"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "运动包",
+      "nameEn": "Gym Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "015SportBag",
+        "15"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "运动背囊",
+      "nameEn": "Sports Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Berkut"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "运动背囊",
+      "nameEn": "To the Darkness Gym Bag",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "CA_01"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "运动背囊",
+      "nameEn": "Twitch Collab Medium Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Twitch"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "递送中",
+      "nameEn": "Delivering...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "DeliverLetters"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "递送联络信",
+      "nameEn": "Deliver the letter.",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "90411111"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "速递双肩包",
+      "nameEn": "Courier Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Meituan"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "遗留箱",
+      "nameEn": "Abandoned Crate",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "851HeritageBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "金兔物资箱",
+      "nameEn": "Gold Rabbit Supplies",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/607RedAirDropBox01/Inventory_607_RedAirDropBox01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/608RedAirDropBox02/Inventory_608_RedAirDropBox02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/609RedAirDropBox03/Inventory_609_RedAirDropBox03"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "607RedAirDropBox01",
+        "607_RedAirDropBox01",
+        "608RedAirDropBox02",
+        "608_RedAirDropBox02",
+        "609RedAirDropBox03",
+        "609_RedAirDropBox03",
+        "Inventory_607_RedAirDropBox01",
+        "Inventory_608_RedAirDropBox02",
+        "Inventory_609_RedAirDropBox03"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "钛金安全箱",
+      "nameEn": "Titanium Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "301090008"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "钥匙链",
+      "nameEn": "",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/specialContainer/4090300000001/BP_CaseKeytool"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4090300000001",
+        "BP_CaseKeytool",
+        "CaseKeytool"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "销毁中",
+      "nameEn": "Destroying...",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Destroying"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "销毁证据",
+      "nameEn": "Destroying Evidence",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "10602071"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "长条武器箱",
+      "nameEn": "Long Weapon Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "003LongWeaponCase",
+        "3"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "防化服",
+      "nameEn": "Chemical Warfare Suit",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "041AntiChemicalCloth",
+        "042AntiChemicalCloth"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "防卫者M3重装弹挂甲",
+      "nameEn": "Defender M3 Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "DefEmerald"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "防寒大衣",
+      "nameEn": "Winter Coats",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "019AdCloth",
+        "019AdCloth_02",
+        "19"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "防弹安全箱",
+      "nameEn": "Bulletproof Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000004"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "防爆安全箱",
+      "nameEn": "Blast Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "3010900000005"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点作战胸挂",
+      "nameEn": "TM1 Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "6B516"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点战术胸挂",
+      "nameEn": "Warrior Heavy Armored Che",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "GzhelK"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点扩容背包",
+      "nameEn": "Chapman Military Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "TriZip"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点新式胸挂",
+      "nameEn": "926 Security Armored Ches",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "PACA"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点登山背包",
+      "nameEn": "Field Camping Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Blackjack50"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点简易背包",
+      "nameEn": "Canvas Backpack",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "TBag"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "零界点重装胸挂",
+      "nameEn": "AVS Heavy Armored Rig",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "Tactec"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "食品保鲜箱",
+      "nameEn": "Food Preservation Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/4070300000001/BP_Container_StorageBox_Holodilnick"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "4070300000001",
+        "BP_Container_StorageBox_Holodilnick",
+        "Container_StorageBox_Holodilnick"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "食品保鲜箱",
+      "nameEn": "Small Armor Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Inventory/Container/StorageBox/BP_Container_StorageBox_CaseArmorCase_Small"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "BP_Container_StorageBox_CaseArmorCase_Small",
+        "Container_StorageBox_CaseArmorCase_Small",
+        "StorageBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "骑士",
+      "nameEn": "Knight",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "NPCName.Knight"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "高级手雷箱",
+      "nameEn": "Premium Grenade Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/601RedGrenadeBox/Inventory_601RedGrenadeBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "601RedGrenadeBox",
+        "Inventory_601RedGrenadeBox",
+        "RedGrenadeBox"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "高级武器箱",
+      "nameEn": "Premium Weapon Case",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "002AdvanceWeaponCase",
+        "2"
+      ]
+    },
+    {
+      "boxId": 0,
+      "radarBoxId": 0,
+      "kind": "map_container",
+      "name": "默认摄像头",
+      "nameEn": "Default Camera",
+      "packages": [],
+      "classNames": [],
+      "locKeys": [
+        "DefaultCamera"
+      ]
+    },
+    {
+      "boxId": 1,
+      "radarBoxId": 1,
+      "kind": "map_container",
+      "name": "保险箱",
+      "nameEn": "Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/012SafeBox/Inventory_012SafeBox",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/040FreeSafeBox/Inventory_040FreeSafeBox",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/074BioSafeBox/Inventory_074BioSafeBox",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/075BioFreeSafeBox/Inventory_075BioFreeSafeBox"
+      ],
+      "classNames": [
+        "Inventory_012SafeBox",
+        "Inventory_040FreeSafeBox",
+        "Inventory_075BioFreeSafeBox",
+        "Inventory_074BioSafeBox"
+      ],
+      "locKeys": [
+        "Inventory_012SafeBox",
+        "Inventory_040FreeSafeBox",
+        "Inventory_074BioSafeBox",
+        "Inventory_075BioFreeSafeBox"
+      ]
+    },
+    {
+      "boxId": 1,
+      "radarBoxId": 1,
+      "kind": "map_container",
+      "name": "电子保险箱",
+      "nameEn": "Electronic Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/011ElectronicSafe/Inventory_011ElectronicSafe"
+      ],
+      "classNames": [
+        "Inventory_011ElectronicSafe"
+      ],
+      "locKeys": [
+        "Inventory_011ElectronicSafe"
+      ]
+    },
+    {
+      "boxId": 1,
+      "radarBoxId": 1,
+      "kind": "map_container",
+      "name": "老式保险箱",
+      "nameEn": "Retro Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/044StrongBox/Inventory_044StrongBox"
+      ],
+      "classNames": [
+        "Inventory_044StrongBox"
+      ],
+      "locKeys": [
+        "Inventory_044StrongBox"
+      ]
+    },
+    {
+      "boxId": 2,
+      "radarBoxId": 2,
+      "kind": "map_container",
+      "name": "军用保险箱",
+      "nameEn": "Strong Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/052MilitarySafe/Inventory_052_MilitarySafe"
+      ],
+      "classNames": [
+        "Inventory_052_MilitarySafe",
+        "Inventory_052MilitarySafe"
+      ],
+      "locKeys": [
+        "Inventory_052_MilitarySafe"
+      ]
+    },
+    {
+      "boxId": 2,
+      "radarBoxId": 2,
+      "kind": "map_container",
+      "name": "机密保险箱",
+      "nameEn": "Encrypted Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/043LockedSafe/Inventory_043LockedSafe",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/054LockedSafe/Inventory_054LockedSafe",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/076BioLockedSafe/Inventory_076BioLockedSafe",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/617LockedSafeBox/Inventory_617LockedSafeBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_043LockedSafe",
+        "Inventory_054LockedSafe",
+        "Inventory_076BioLockedSafe",
+        "Inventory_617LockedSafeBox"
+      ]
+    },
+    {
+      "boxId": 2,
+      "radarBoxId": 2,
+      "kind": "map_container",
+      "name": "机密保险箱",
+      "nameEn": "Secret Safe",
+      "packages": [],
+      "classNames": [
+        "Inventory_043LockedSafe",
+        "Inventory_076BioLockedSafe",
+        "Inventory_618LockedSafe",
+        "Inventory_617LockedSafeBox",
+        "Inventory_054LockedSafe",
+        "Inventory_043LockedSafeBox"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 3,
+      "radarBoxId": 3,
+      "kind": "map_container",
+      "name": "军需物资箱",
+      "nameEn": "Military Supply Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/026MunitionBox/Inventory_026MunitionBox"
+      ],
+      "classNames": [
+        "Inventory_026MunitionBox"
+      ],
+      "locKeys": [
+        "Inventory_026MunitionBox"
+      ]
+    },
+    {
+      "boxId": 3,
+      "radarBoxId": 3,
+      "kind": "map_container",
+      "name": "遗留箱",
+      "nameEn": "Abandoned Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/851HeritageBox/Inventory_851HeritageBox"
+      ],
+      "classNames": [
+        "Inventory_851HeritageBox"
+      ],
+      "locKeys": [
+        "Inventory_851HeritageBox"
+      ]
+    },
+    {
+      "boxId": 4,
+      "radarBoxId": 4,
+      "kind": "map_container",
+      "name": "办公室抽屉",
+      "nameEn": "Office Drawer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/030AdDrawer/Inventory_030AdDrawer01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/030AdDrawer/Inventory_030AdDrawer02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/030AdDrawer/Inventory_030AdDrawer03"
+      ],
+      "classNames": [
+        "Inventory_030AdDrawer01",
+        "Inventory_030AdDrawer02",
+        "Inventory_030AdDrawer03"
+      ],
+      "locKeys": [
+        "Inventory_030AdDrawer01",
+        "Inventory_030AdDrawer02",
+        "Inventory_030AdDrawer03"
+      ]
+    },
+    {
+      "boxId": 5,
+      "radarBoxId": 5,
+      "kind": "map_container",
+      "name": "抽屉",
+      "nameEn": "Drawer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/013Drawer/Inventory_013CabinetDrawer01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/013Drawer/Inventory_013CabinetDrawer02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/013Drawer/Inventory_013CabinetDrawer03",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/013Drawer/Inventory_013CabinetDrawer04"
+      ],
+      "classNames": [
+        "Inventory_013CabinetDrawer01",
+        "Inventory_013CabinetDrawer02",
+        "Inventory_013CabinetDrawer03",
+        "Inventory_013CabinetDrawer04"
+      ],
+      "locKeys": [
+        "Inventory_013CabinetDrawer01",
+        "Inventory_013CabinetDrawer02",
+        "Inventory_013CabinetDrawer03",
+        "Inventory_013CabinetDrawer04"
+      ]
+    },
+    {
+      "boxId": 6,
+      "radarBoxId": 6,
+      "kind": "map_container",
+      "name": "专业急救包",
+      "nameEn": "Pro First Aid Kit",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/017AdMediKit/Inventory_017AdMediKit"
+      ],
+      "classNames": [
+        "Inventory_017AdMediKit"
+      ],
+      "locKeys": [
+        "Inventory_017AdMediKit"
+      ]
+    },
+    {
+      "boxId": 7,
+      "radarBoxId": 7,
+      "kind": "map_container",
+      "name": "家用急救包",
+      "nameEn": "Home First Aid Kit",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/014NormalMediKit/Inventory_014NormalMediKit"
+      ],
+      "classNames": [
+        "Inventory_014NormalMediKit"
+      ],
+      "locKeys": [
+        "Inventory_014NormalMediKit"
+      ]
+    },
+    {
+      "boxId": 8,
+      "radarBoxId": 8,
+      "kind": "map_container",
+      "name": "便携急救箱",
+      "nameEn": "First-Aid Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/018LowMediKit/Inventory_018LowMediKit"
+      ],
+      "classNames": [
+        "Inventory_018LowMediKit"
+      ],
+      "locKeys": [
+        "Inventory_018LowMediKit"
+      ]
+    },
+    {
+      "boxId": 9,
+      "radarBoxId": 9,
+      "kind": "map_container",
+      "name": "专业工具箱",
+      "nameEn": "Pro Toolbox",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/009AdToolBox/Inventory_009AdToolBox"
+      ],
+      "classNames": [
+        "Inventory_009AdToolBox"
+      ],
+      "locKeys": [
+        "Inventory_009AdToolBox"
+      ]
+    },
+    {
+      "boxId": 10,
+      "radarBoxId": 10,
+      "kind": "map_container",
+      "name": "商务旅行箱",
+      "nameEn": "Business Suitcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/031AdTrunk/Inventory_031AdTrunk"
+      ],
+      "classNames": [
+        "Inventory_031AdTrunk"
+      ],
+      "locKeys": [
+        "Inventory_031AdTrunk"
+      ]
+    },
+    {
+      "boxId": 11,
+      "radarBoxId": 11,
+      "kind": "map_container",
+      "name": "大型武器箱",
+      "nameEn": "Large Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/001BigWeaponCase/Inventory_001_BigWeaponCase"
+      ],
+      "classNames": [
+        "Inventory_001_BigWeaponCase"
+      ],
+      "locKeys": [
+        "Inventory_001_BigWeaponCase"
+      ]
+    },
+    {
+      "boxId": 11,
+      "radarBoxId": 11,
+      "kind": "map_container",
+      "name": "高级武器箱",
+      "nameEn": "Premium Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/002AdvanceWeaponCase/Inventory_002AdvanceWeaponCase"
+      ],
+      "classNames": [
+        "Inventory_002AdvanceWeaponCase"
+      ],
+      "locKeys": [
+        "Inventory_002AdvanceWeaponCase"
+      ]
+    },
+    {
+      "boxId": 12,
+      "radarBoxId": 12,
+      "kind": "map_container",
+      "name": "子弹箱",
+      "nameEn": "Ammo Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/007AmmoBox/Inventory_007AmmoBox"
+      ],
+      "classNames": [
+        "Inventory_007AmmoBox"
+      ],
+      "locKeys": [
+        "Inventory_007AmmoBox"
+      ]
+    },
+    {
+      "boxId": 13,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "大型物料箱",
+      "nameEn": "Large Materials Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/039BigMaterialCase/Inventory_039_BigMaterialCase"
+      ],
+      "classNames": [
+        "Inventory_039_BigMaterialCase"
+      ],
+      "locKeys": [
+        "Inventory_039_BigMaterialCase"
+      ]
+    },
+    {
+      "boxId": 13,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "大型物资箱",
+      "nameEn": "Large Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/053BigBox/Inventory_053BigBox"
+      ],
+      "classNames": [
+        "Inventory_053BigBox"
+      ],
+      "locKeys": [
+        "Inventory_053BigBox"
+      ]
+    },
+    {
+      "boxId": 13,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "置物箱",
+      "nameEn": "Storage Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/029StorageBox/Inventory_029StorageBox"
+      ],
+      "classNames": [
+        "Inventory_029StorageBox"
+      ],
+      "locKeys": [
+        "Inventory_029StorageBox"
+      ]
+    },
+    {
+      "boxId": 14,
+      "radarBoxId": 14,
+      "kind": "map_container",
+      "name": "文件箱",
+      "nameEn": "Document Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/027BriefCase/Inventory_027BriefCase"
+      ],
+      "classNames": [
+        "Inventory_027BriefCase"
+      ],
+      "locKeys": [
+        "Inventory_027BriefCase"
+      ]
+    },
+    {
+      "boxId": 15,
+      "radarBoxId": 15,
+      "kind": "map_container",
+      "name": "收银机",
+      "nameEn": "Cash Register",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/010CashRegister/Inventory_010CashRegister"
+      ],
+      "classNames": [
+        "Inventory_010CashRegister"
+      ],
+      "locKeys": [
+        "Inventory_010CashRegister"
+      ]
+    },
+    {
+      "boxId": 16,
+      "radarBoxId": 16,
+      "kind": "map_container",
+      "name": "手雷箱",
+      "nameEn": "Grenade Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/006GrenadeBox/Inventory_006GrenadeBox"
+      ],
+      "classNames": [
+        "Inventory_006GrenadeBox"
+      ],
+      "locKeys": [
+        "Inventory_006GrenadeBox"
+      ]
+    },
+    {
+      "boxId": 17,
+      "radarBoxId": 17,
+      "kind": "map_container",
+      "name": "木制武器箱",
+      "nameEn": "Wooden Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/004WoodenWeaponCase/Inventory_004WoodenWeaponCase",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/616BRWoodenWeaponCase/Inventory_616BRWoodenWeaponCase"
+      ],
+      "classNames": [
+        "Inventory_004WoodenWeaponCase",
+        "Inventory_616BRWoodenWeaponCase"
+      ],
+      "locKeys": [
+        "Inventory_004WoodenWeaponCase",
+        "Inventory_616BRWoodenWeaponCase"
+      ]
+    },
+    {
+      "boxId": 17,
+      "radarBoxId": 17,
+      "kind": "map_container",
+      "name": "长条武器箱",
+      "nameEn": "Long Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/003LongWeaponCase/Inventory_003LongWeaponCase"
+      ],
+      "classNames": [
+        "Inventory_003LongWeaponCase"
+      ],
+      "locKeys": [
+        "Inventory_003LongWeaponCase"
+      ]
+    },
+    {
+      "boxId": 18,
+      "radarBoxId": 18,
+      "kind": "map_container",
+      "name": "中型武器箱",
+      "nameEn": "Medium Weapon Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/005SquareWeaponBox/Inventory_005SquareWeaponBox"
+      ],
+      "classNames": [
+        "Inventory_005SquareWeaponBox"
+      ],
+      "locKeys": [
+        "Inventory_005SquareWeaponBox"
+      ]
+    },
+    {
+      "boxId": 19,
+      "radarBoxId": 19,
+      "kind": "map_container",
+      "name": "普通外套",
+      "nameEn": "Ordinary Jacket",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/020NormalCloth/Inventory_020NormalCloth"
+      ],
+      "classNames": [
+        "Inventory_020NormalCloth"
+      ],
+      "locKeys": [
+        "Inventory_020NormalCloth"
+      ]
+    },
+    {
+      "boxId": 20,
+      "radarBoxId": 20,
+      "kind": "map_container",
+      "name": "蓝领工装",
+      "nameEn": "Work Clothes",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/021LowCloth/Inventory_021LowCloth",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/021LowCloth/Inventory_021LowCloth_02"
+      ],
+      "classNames": [
+        "Inventory_021LowCloth_02",
+        "Inventory_021LowCloth"
+      ],
+      "locKeys": [
+        "Inventory_021LowCloth",
+        "Inventory_021LowCloth_02"
+      ]
+    },
+    {
+      "boxId": 20,
+      "radarBoxId": 20,
+      "kind": "map_container",
+      "name": "防化服",
+      "nameEn": "Chemical Warfare Suit",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/041AntiChemicalCloth/Inventory_041AntiChemicalCloth",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/041AntiChemicalCloth/Inventory_042AntiChemicalCloth"
+      ],
+      "classNames": [
+        "Inventory_041AntiChemicalCloth",
+        "Inventory_042AntiChemicalCloth"
+      ],
+      "locKeys": [
+        "Inventory_041AntiChemicalCloth",
+        "Inventory_042AntiChemicalCloth"
+      ]
+    },
+    {
+      "boxId": 21,
+      "radarBoxId": 21,
+      "kind": "map_container",
+      "name": "防寒大衣",
+      "nameEn": "Winter Coats",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/019AdCloth/Inventory_019AdCloth",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/019AdCloth/Inventory_019AdCloth_02"
+      ],
+      "classNames": [
+        "Inventory_019AdCloth_02",
+        "Inventory_019AdCloth"
+      ],
+      "locKeys": [
+        "Inventory_019AdCloth",
+        "Inventory_019AdCloth_02"
+      ]
+    },
+    {
+      "boxId": 22,
+      "radarBoxId": 22,
+      "kind": "map_container",
+      "name": "家用主机",
+      "nameEn": "Home Computer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/023OldPC/Inventory_023OldPC"
+      ],
+      "classNames": [
+        "Inventory_023OldPC"
+      ],
+      "locKeys": [
+        "Inventory_023OldPC"
+      ]
+    },
+    {
+      "boxId": 23,
+      "radarBoxId": 23,
+      "kind": "map_container",
+      "name": "军用主机",
+      "nameEn": "Military Computer",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/022PCBlock/Inventory_022PCBlock"
+      ],
+      "classNames": [
+        "Inventory_022PCBlock"
+      ],
+      "locKeys": [
+        "Inventory_022PCBlock"
+      ]
+    },
+    {
+      "boxId": 24,
+      "radarBoxId": 24,
+      "kind": "map_container",
+      "name": "战术配件箱",
+      "nameEn": "Tactical Attachments Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/028AccessoriesBox/Inventory_028AccessoriesBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_028AccessoriesBox"
+      ]
+    },
+    {
+      "boxId": 24,
+      "radarBoxId": 24,
+      "kind": "map_container",
+      "name": "战术配件箱",
+      "nameEn": "actical Accessory Case",
+      "packages": [],
+      "classNames": [
+        "Inventory_028AccessoriesBox"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 25,
+      "radarBoxId": 25,
+      "kind": "map_container",
+      "name": "运动包",
+      "nameEn": "Gym Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/015SportBag/Inventory_015SportBag"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_015SportBag"
+      ]
+    },
+    {
+      "boxId": 25,
+      "radarBoxId": 25,
+      "kind": "map_container",
+      "name": "运动包",
+      "nameEn": "SportBag",
+      "packages": [],
+      "classNames": [
+        "Inventory_015SportBag"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 26,
+      "radarBoxId": 26,
+      "kind": "map_container",
+      "name": "空投罐",
+      "nameEn": "Air Drop Container",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/025SupplyCanister/Inventory_025SupplyCanister_02"
+      ],
+      "classNames": [
+        "Inventory_025SupplyCanister_02"
+      ],
+      "locKeys": [
+        "Inventory_025SupplyCanister_02"
+      ]
+    },
+    {
+      "boxId": 27,
+      "radarBoxId": 27,
+      "kind": "map_container",
+      "name": "家庭工具箱",
+      "nameEn": "Home Toolbox",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/008ToolBox/Inventory_008ToolBox"
+      ],
+      "classNames": [
+        "Inventory_008ToolBox"
+      ],
+      "locKeys": [
+        "Inventory_008ToolBox"
+      ]
+    },
+    {
+      "boxId": 28,
+      "radarBoxId": 28,
+      "kind": "map_container",
+      "name": "旅行箱",
+      "nameEn": "Suitcase",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/016Trunk/Inventory_016Trunk"
+      ],
+      "classNames": [
+        "Inventory_016Trunk"
+      ],
+      "locKeys": [
+        "Inventory_016Trunk"
+      ]
+    },
+    {
+      "boxId": 29,
+      "radarBoxId": 29,
+      "kind": "map_container",
+      "name": "空投物资箱",
+      "nameEn": "Air Drop Supplies",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/045AirDropBox01/Inventory_45_AirDropBox01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/046AirDropBox02/Inventory_46_AirDropBox02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/047AirDropBox03/Inventory_47_AirDropBox03",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/604AirDropBox01/Inventory_604_AirDropBox01",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/605AirDropBox02/Inventory_605_AirDropBox02",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/606AirDropBox03/Inventory_606_AirDropBox03"
+      ],
+      "classNames": [
+        "Inventory_45_AirDropBox01",
+        "Inventory_46_AirDropBox02",
+        "Inventory_47_AirDropBox03",
+        "Inventory_605_AirDropBox02",
+        "Inventory_604_AirDropBox01",
+        "Inventory_606_AirDropBox03"
+      ],
+      "locKeys": [
+        "Inventory_45_AirDropBox01",
+        "Inventory_46_AirDropBox02",
+        "Inventory_47_AirDropBox03",
+        "Inventory_604_AirDropBox01",
+        "Inventory_605_AirDropBox02",
+        "Inventory_606_AirDropBox03"
+      ]
+    },
+    {
+      "boxId": 30,
+      "radarBoxId": 30,
+      "kind": "map_container",
+      "name": "小型保险箱",
+      "nameEn": "Small Safe",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/055SmallSafe/Inventory_055SmallSafe",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/077BioSmallSafe/Inventory_077BioSmallSafe"
+      ],
+      "classNames": [
+        "Inventory_055SmallSafe",
+        "Inventory_077BioSmallSafe"
+      ],
+      "locKeys": [
+        "Inventory_055SmallSafe",
+        "Inventory_077BioSmallSafe"
+      ]
+    },
+    {
+      "boxId": 31,
+      "radarBoxId": 31,
+      "kind": "map_container",
+      "name": "储物盒",
+      "nameEn": "Biscuit Box",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/057CookieBox/Inventory_057CookieBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_057CookieBox"
+      ]
+    },
+    {
+      "boxId": 31,
+      "radarBoxId": 31,
+      "kind": "map_container",
+      "name": "饼干盒",
+      "nameEn": "Biscuit Box",
+      "packages": [],
+      "classNames": [
+        "Inventory_057CookieBox"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 32,
+      "radarBoxId": 32,
+      "kind": "map_container",
+      "name": "垃圾桶",
+      "nameEn": "Dumpster",
+      "packages": [],
+      "classNames": [
+        "Inventory_056TrashCan"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 32,
+      "radarBoxId": 32,
+      "kind": "map_container",
+      "name": "垃圾桶",
+      "nameEn": "Trash Can",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/056TrashCan/Inventory_056TrashCan"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_056TrashCan"
+      ]
+    },
+    {
+      "boxId": 33,
+      "radarBoxId": 33,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Slot Machine",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/058Gashapon/Inventory_058Gashapon"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 33,
+      "radarBoxId": 33,
+      "kind": "map_container",
+      "name": "Slot Machine",
+      "nameEn": "Slot Machine",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/058Gashapon/Inventory_058Gashapon"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_058Gashapon"
+      ]
+    },
+    {
+      "boxId": 33,
+      "radarBoxId": 33,
+      "kind": "map_container",
+      "name": "摇奖机",
+      "nameEn": "Slot Machine",
+      "packages": [],
+      "classNames": [
+        "Inventory_058Gashapon"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 34,
+      "radarBoxId": 3,
+      "kind": "map_container",
+      "name": "战地行商",
+      "nameEn": "TruckShop",
+      "packages": [],
+      "classNames": [
+        "TruckShopShelfInventory"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 35,
+      "radarBoxId": 14,
+      "kind": "map_container",
+      "name": "夹层",
+      "nameEn": "Mezzanine",
+      "packages": [],
+      "classNames": [
+        "Mezzanine"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 36,
+      "radarBoxId": 25,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Zombie Body Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/694bodybag/Inventory_694_BodyBag",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/695BodyBag2/Inventory_695_BodyBag2",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/696BodyBag3/Inventory_696_BodyBag3"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 36,
+      "radarBoxId": 25,
+      "kind": "map_container",
+      "name": "Zombie Body Bag",
+      "nameEn": "Zombie Body Bag",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/694bodybag/Inventory_694_BodyBag",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/695BodyBag2/Inventory_695_BodyBag2",
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/696BodyBag3/Inventory_696_BodyBag3"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_694_BodyBag",
+        "Inventory_695_BodyBag2",
+        "Inventory_696_BodyBag3"
+      ]
+    },
+    {
+      "boxId": 36,
+      "radarBoxId": 25,
+      "kind": "map_container",
+      "name": "生化收纳袋",
+      "nameEn": "Zombie Body Bag",
+      "packages": [],
+      "classNames": [
+        "Inventory_695_BodyBag2",
+        "Inventory_694_BodyBag",
+        "Inventory_696_BodyBag3"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 37,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Loot Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917ZombieMissionRewardBox1"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 37,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "Loot Crate",
+      "nameEn": "Loot Crate",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917ZombieMissionRewardBox1"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_917ZombieMissionRewardBox1"
+      ]
+    },
+    {
+      "boxId": 37,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "战利品箱",
+      "nameEn": "Loot Crate",
+      "packages": [],
+      "classNames": [
+        "Inventory_917ZombieMissionRewardBox1"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 38,
+      "radarBoxId": 13,
+      "kind": "map_container",
+      "name": "大型战利品箱",
+      "nameEn": "Important Bio-Sample",
+      "packages": [],
+      "classNames": [
+        "Inventory_081ZombieMissionRewardBox"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 39,
+      "radarBoxId": 6,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Large Med Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/059BigMedBox/Inventory_059BigMedBox"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 39,
+      "radarBoxId": 6,
+      "kind": "map_container",
+      "name": "Large Med Case",
+      "nameEn": "Large Med Case",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/059BigMedBox/Inventory_059BigMedBox"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_059BigMedBox"
+      ]
+    },
+    {
+      "boxId": 39,
+      "radarBoxId": 6,
+      "kind": "map_container",
+      "name": "大型医疗箱",
+      "nameEn": "Large Med Case",
+      "packages": [],
+      "classNames": [
+        "Inventory_059BigMedBox"
+      ],
+      "locKeys": []
+    },
+    {
+      "boxId": 40,
+      "radarBoxId": 14,
+      "kind": "map_container",
+      "name": "",
+      "nameEn": "Important Bio-Sample",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917OilZombie_V2"
+      ],
+      "classNames": [],
+      "locKeys": []
+    },
+    {
+      "boxId": 40,
+      "radarBoxId": 14,
+      "kind": "map_container",
+      "name": "Important Bio-Sample",
+      "nameEn": "Important Bio-Sample",
+      "packages": [
+        "/Game/InBattle/Blueprints/Loot/InventoryStore/Inventory/917ZombieMissionRewardBox/Inventory_917OilZombie_V2"
+      ],
+      "classNames": [],
+      "locKeys": [
+        "Inventory_917OilZombie_V2"
+      ]
+    },
+    {
+      "boxId": 40,
+      "radarBoxId": 14,
+      "kind": "map_container",
+      "name": "重要生物样本",
+      "nameEn": "Important Bio-Sample",
+      "packages": [],
+      "classNames": [
+        "Inventory_917OilZombie_V2"
+      ],
+      "locKeys": []
+    }
+  ]
+}

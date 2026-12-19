@@ -31,6 +31,7 @@ from uagame_armor_table import load_table as load_armor_table, apply_table as ap
 from uagame_ownership import preceding_ownership
 from uagame_runtime_ids import load_jsonl
 from uagame_udp_probe import probe_packet
+from radar_ezdata_bridge import build_timeline as build_ezdata_timeline
 
 
 def join_ammo_ownership(ammo_events, grid_events, lifecycle=()):
@@ -44,21 +45,76 @@ def join_ammo_ownership(ammo_events, grid_events, lifecycle=()):
     return result
 
 
+def write_ezdata_artifacts(
+    report_dir,
+    ezdata_dir,
+    *,
+    timing_capture=None,
+    raw_packets=(),
+    binding=None,
+):
+    """Emit the Ezdata protobuf timeline after all state reports are written."""
+    if binding is None:
+        (report_dir / "catalog-bindings.json").write_text(
+            json.dumps(
+                {
+                    "bindings": [],
+                    "errors": [],
+                    "catalog_source": None,
+                    "policy": "no catalog or original capture supplied",
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+            + "\n",
+            encoding="utf-8",
+        )
+    return build_ezdata_timeline(
+        report_dir,
+        ezdata_dir,
+        timing_capture=timing_capture,
+        raw_packets=raw_packets,
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--pcap", type=Path)
     source.add_argument("--udp", type=Path, help="existing authenticated JSONL")
+    parser.add_argument(
+        "--capture",
+        type=Path,
+        help="original capture supplying TCP catalog identities with --udp",
+    )
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--player-name")
     parser.add_argument("--local-team", type=int, help="override local Team actor NetGUID; otherwise use unique verified session identity")
-    parser.add_argument("--catalog", type=Path, help="optional item catalog; requires --pcap for TCP/UDP InstId joins")
+    parser.add_argument("--catalog", type=Path, help="optional item catalog; requires --pcap or --udp with --capture")
     parser.add_argument('--armor-table', type=Path, help='optional explicit UAArmorDetailConfTable JSON; requires --catalog')
     parser.add_argument('--asset-registry', type=Path, help='reusable asset fingerprint registry; defaults to evidence/audited-asset-registry.json with --catalog')
     parser.add_argument('--pak-mapping', type=Path, help='installed PAK asset mapping; auto-detected with --catalog')
+    parser.add_argument(
+        "--ezdata-dir",
+        type=Path,
+        help="project the completed state report into Ezdata protobuf frames in this directory",
+    )
+    parser.add_argument(
+        "--ezdata-raw-packet",
+        type=int,
+        action="append",
+        default=[],
+        help="also write snapshots/ezdata-PACKET.ez for this packet; repeatable",
+    )
     args = parser.parse_args()
-    if args.catalog and not args.pcap:
-        parser.error("--catalog requires --pcap, not UDP-only input")
+    if args.capture and not args.udp:
+        parser.error("--capture requires --udp")
+    catalog_capture = args.pcap or args.capture
+    default_catalog = Path(__file__).resolve().parent / "evidence" / "items.json"
+    if args.catalog is None and catalog_capture and default_catalog.exists():
+        args.catalog = default_catalog
+    if args.catalog and not catalog_capture:
+        parser.error("--catalog requires --pcap or --udp with --capture")
     if args.armor_table and not args.catalog:
         parser.error('--armor-table requires --catalog for exact identity joins')
     if args.asset_registry and not args.catalog:
@@ -73,12 +129,23 @@ def main():
             args.asset_registry = default_registry
     armor_table = load_armor_table(args.armor_table) if args.armor_table else None
     out = args.output_dir
+    if args.ezdata_dir and args.ezdata_dir.resolve() == out.resolve():
+        parser.error("--ezdata-dir must differ from --output-dir")
     out.mkdir(parents=True, exist_ok=True)
     udp = args.udp
     if args.pcap:
         udp = out / "udp.jsonl"
-        subprocess.run([sys.executable, str(Path(__file__).with_name("ue4_aesgcm_decrypt.py")),
-                        str(args.pcap), "--output", str(udp)], check=True)
+        subprocess.run(
+            [
+                sys.executable,
+                str(Path(__file__).with_name("ue4_session.py")),
+                str(args.pcap),
+                "--output-jsonl",
+                str(udp),
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
     exports = out / "exports.jsonl"
     content = out / "content.jsonl"
     client_content = out / "client-content.jsonl"
@@ -95,7 +162,7 @@ def main():
     common = common_report(load_jsonl(exports), load_jsonl(content))
     drops = drop_report(load_jsonl(exports), load_jsonl(content), inventory["events"], inventory['lifecycle'])
     extended = extended_report(load_jsonl(exports), load_jsonl(content))
-    binding = (catalog_report(args.pcap, load_jsonl(exports), load_jsonl(content), args.catalog, extended)
+    binding = (catalog_report(catalog_capture, load_jsonl(exports), load_jsonl(content), args.catalog, extended)
                if args.catalog else None)
     if args.asset_registry:
         registry = json.loads(args.asset_registry.read_text(encoding='utf-8'))
@@ -177,6 +244,9 @@ def main():
         "excluded": coverage['excluded'],
         "policy": "annotations are not used to fill missing wire values",
     }
+    if args.capture:
+        summary["tcp_catalog_capture"] = str(args.capture)
+        summary["tcp_catalog_capture_sha256"] = hashlib.sha256(args.capture.read_bytes()).hexdigest()
     for name, document in (("ammo.json", ammo), ("inventory.json", inventory),
                            ("inventory-common.json", common),
                            ("drops.json", drops),
@@ -195,6 +265,25 @@ def main():
     if binding is not None:
         (out / "catalog-bindings.json").write_text(
             json.dumps(binding, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    ezdata_manifest = None
+    if args.ezdata_dir:
+        ezdata_manifest = write_ezdata_artifacts(
+            out,
+            args.ezdata_dir,
+            timing_capture=catalog_capture,
+            raw_packets=args.ezdata_raw_packet,
+            binding=binding,
+        )
+        summary["ezdata_timeline"] = {
+            "output": str(args.ezdata_dir),
+            "frameCount": ezdata_manifest["frameCount"],
+            "timingSource": ezdata_manifest["timingSource"],
+            "ezstreamSha256": ezdata_manifest["artifacts"]["ezstreamSha256"],
+        }
+        (out / "summary.json").write_text(
+            json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
     print(json.dumps({"output": str(out), "framing": framing,
                       "content": content_stats, "ammo_events": len(ammo["events"]),
                       "client_content": client_stats,
@@ -203,6 +292,7 @@ def main():
                       "common_inventory_events": len(common["events"]),
                       "drop_events": len(drops["events"]),
                       "catalog_bindings": len(binding["bindings"]) if binding else None,
+                      "ezdata_frames": ezdata_manifest["frameCount"] if ezdata_manifest else None,
                       "schema_errors": sum(len(report["errors"]) for report in
                                            (ammo, inventory, common, drops, entities, extended, movement, weapon_rpc, helmet_switch))
                                        + len(client_stats['errors'])

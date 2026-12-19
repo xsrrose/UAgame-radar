@@ -46,6 +46,14 @@ python tools/build_asset_registry.py output/copy-a output/copy-b --output output
 
 ## 回放
 
+完整状态报告可同时生成 Ezdata protobuf 时间线：
+
+```powershell
+python uagame_state_replay.py --pcap C:/captures/new.pcap `
+  --catalog evidence/items.json --output-dir output/new-match `
+  --ezdata-dir output/new-match-ezdata --ezdata-raw-packet PACKET
+```
+
 ```powershell
 python uagame_radar_replay.py --www radar/RadarServer/www --capture new=output/new-match --port 27418
 ```
@@ -55,3 +63,5 @@ python uagame_radar_replay.py --www radar/RadarServer/www --capture new=output/n
 验证 JSON → API → UI 三层。坐标使用厘米，bridge 按原渲染器要求转换高度；ground `item.id=5` 是绘制类别，真实物品 ID 是 `catalog_id`。真人/AI 分类用已验证枚举，AI 队伍不判。无头甲引用显示“未观测”，明确零引用才是空槽。热成像 UI 现有“按未装处理”是展示策略，不能声称由网络证明。
 
 雷达浏览器端目前是导出的 JS bundle，未包含原 Vue 工程；优先修改可读的 replay/bridge 代码。缺底图/模型资源和字段解析失败分别报告。
+
+源码级恢复模块直接在仓库根目录：`ue4_session.py`、`udp_protocol.py`、`replication_packets.py`、`replication_content.py`、`replication_layout.py`、`replication_position.py`、`repl_parser.py`、`state_projection.py`、`replication_pipeline.py`、`resource_mapping.py`、`path_catalog.py`、`ezdata_schema.py`、`radar_ezdata_bridge.py`。物品/容器目录默认在 `evidence/ez-resources/`；`BaseItem.json` 的 `itemId` 是目录 ID，`catalog` 才提供展示品质/价值，`rarity` 不能替代品质或护甲等级；`boxId` 与 `radarBoxId`、`InstId`、actor NetGUID 分别保留。更新资源目录后先运行 `resource_mapping.py item/container` 和全量测试，再用一份实包做 `uagame_state_replay.py --pcap ... --ezdata-dir ...` 验收。

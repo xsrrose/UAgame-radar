@@ -1,0 +1,98 @@
+syntax = "proto3";
+
+package Ezdata;
+
+message player {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  float e = 4;
+  string n = 5;
+  uint32 st = 6;
+  float h = 7;
+  uint32 t = 8;
+  uint32 d = 9;
+  string w = 10;
+  bool aim = 11;
+  bool ae = 12;
+  uint32 al = 13;
+  uint32 an = 14;
+  uint32 am = 15;
+  uint32 kill = 16;
+  bool ai = 17;
+  bool bs = 18;
+  uint32 hl = 19;
+  uint32 bl = 20;
+  float hh = 21;
+  float bh = 22;
+  float mhh = 23;
+  float mbh = 24;
+  uint32 c = 25;
+  bool t7 = 26;
+  bool tm = 27;
+  uint32 id = 28;
+}
+
+message item {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  uint32 l = 4;
+  string n = 5;
+  uint32 v = 6;
+  uint32 d = 7;
+  uint32 id = 8;
+}
+
+message child {
+  uint32 l = 1;
+  string n = 2;
+  uint32 v = 3;
+}
+
+message con {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  string n = 4;
+  uint32 d = 5;
+  bool o = 6;
+  uint32 t = 7;
+  uint32 id = 8;
+  repeated child ci = 9;
+}
+
+message exit {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  string n = 4;
+  string p = 5;
+  uint32 s = 6;
+  uint32 t = 7;
+  uint32 d = 8;
+  uint32 id = 9;
+}
+
+message pro {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+  string n = 4;
+  uint32 d = 5;
+  float t = 6;
+  float f = 7;
+  uint32 id = 8;
+}
+
+message ez {
+  uint32 s = 1;
+  string m = 2;
+  player loc = 3;
+  repeated player f = 4;
+  repeated player em = 5;
+  repeated con c = 6;
+  repeated item i = 7;
+  repeated exit e = 8;
+  repeated pro p = 9;
+}

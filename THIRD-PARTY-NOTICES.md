@@ -6,7 +6,7 @@
 
 ## Item catalogs and armor references
 
-`evidence/items.json`, `evidence/containers.json`, and the tables under `evidence/pak-asset-mapping/` are derived from game/catalog resources. They are data, not original parser code; retain upstream attribution. The public armor reference includes its source URLs and qualifications in `evidence/armor-reference.json`.
+`evidence/items.json`, `evidence/containers.json`, the tables under `evidence/pak-asset-mapping/`, and `evidence/ez-resources/` (decoded item/container catalogs, path catalog and compressed source packs) are derived from game/catalog resources or the Ez_ABINetanalyze export. They are data, not original parser code; retain upstream attribution. The public armor reference includes its source URLs and qualifications in `evidence/armor-reference.json`.
 
 ## Dependencies
 

@@ -8,10 +8,11 @@ Offline protocol research tools and the associated RadarWindows web server/clien
 
 ## What is included
 
-- **Capture and decryption:** Npcap capture utility, classic PCAP reader, TCP stream reassembly, TGCP session decryption, UE4 AES-GCM datagram decryption, UDP bitstream reader, and replay entry point.
+- **Capture and decryption:** Npcap capture utility, classic PCAP reader, TCP stream reassembly, TGCP session decryption, Lobby-key and allocation discovery in `ue4_session.py`, authenticated UE4 AES-GCM datagram decryption, UDP bitstream reader, and replay entry point.
 - **Game protocol parsing:** Unreal exports and replication fields; session identity and teams; character type (player/AI), movement, health, weapons, ammunition, equipment and armor, thermal-device observations, inventory ownership, containers, ground drops, corpse classification, catalog/asset identity joins, and coverage reports.
+- **Recovered source-level parser:** `replication_packets.py`, `replication_content.py`, `replication_layout.py`, `replication_position.py`, `repl_parser.py`, `state_projection.py`, `replication_pipeline.py`, `resource_mapping.py`, `path_catalog.py`, `ezdata_schema.py`, and `radar_ezdata_bridge.py`. `evidence/ezgame.proto` documents the radar output message; `uagame_state_replay.py --ezdata-dir` emits the protobuf timeline directly from a capture.
 - **Radar:** RadarWindows Node/uWebSockets server, its browser client bundles, and the offline PCAP replay page/bridge used to draw parsed frames in the radar renderer.
-- **Support data:** item/container catalogs, armor references, schemas/checksums, reusable asset fingerprints and the full 151,611-row PAK asset map (JSON whitespace removed, no rows removed).
+- **Support data:** item/container catalogs, armor references, schemas/checksums, reusable asset fingerprints and the full 151,611-row PAK asset map (JSON whitespace removed, no rows removed). `evidence/ez-resources/` adds the 4,121-record recovered item index (4,090 distinct IDs), 40 container boxes/513 entries, and 17,108 path records; see its README for ID and coverage boundaries.
 - **Tests and regeneration tools:** unit tests, PAK table and asset mapping builders, SDK/schema auditors, and a Playwright browser replay test.
 
 ## Quick start
@@ -33,16 +34,19 @@ python .\uagame_state_replay.py `
   --output-dir .\output\match
 ```
 
-For cross-protocol inventory/catalog identity joins, supply a catalog JSON:
+For cross-protocol inventory/catalog identity joins, supply a catalog JSON. When a
+capture is supplied, `evidence/items.json` is selected automatically if the option is
+omitted; include an Ezdata timeline in the same run with `--ezdata-dir`:
 
 ```powershell
 python .\uagame_state_replay.py `
   --pcap "C:\path\to\capture.pcap" `
   --catalog .\evidence\items.json `
-  --output-dir .\output\match
+  --output-dir .\output\match `
+  --ezdata-dir .\output\match-ezdata
 ```
 
-When a TGCP PCAP is unavailable, an already authenticated UDP JSONL can be supplied with `--udp`; catalog joins requiring TCP evidence are then unavailable. The output directory contains separate JSON/JSONL observations (for example `summary.json`, `coverage.json`, `entities.json`, `character-state.json`, `ammo.json`, `equipment.json`, `ground-items.json`, and `catalog-bindings.json`). Unknown or unobserved fields remain unknown; successful packet decoding is not a claim that every game property has been recovered.
+When a TGCP PCAP is unavailable, an already authenticated UDP JSONL can be supplied with `--udp`; `--capture` supplies TCP catalog identities, and catalog joins are unavailable without it. The output directory contains separate JSON/JSONL observations (for example `summary.json`, `coverage.json`, `entities.json`, `character-state.json`, `ammo.json`, `equipment.json`, `ground-items.json`, and `catalog-bindings.json`). The Ezdata directory contains `ezdata.ezstream`, `frames.jsonl`, optional raw `.ez` snapshots, and `manifest.json`. Ground-item catalog IDs are preserved in `details.ground_item_identity`; `ezdata.i.id=5` remains the radar draw kind. Unknown or unobserved fields remain unknown; successful packet decoding is not a claim that every game property has been recovered. Detailed recovered implementation notes are in [docs/EZ-NETANALYZE.md](docs/EZ-NETANALYZE.md).
 
 ## Replay in RadarWindows
 

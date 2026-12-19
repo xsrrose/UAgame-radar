@@ -7,7 +7,7 @@
 | 层 | 当前源码依据 | 失败时检查 |
 | --- | --- | --- |
 | TCP/TGCP | `tgcp_kind2_decrypt.py` 重组 TCP，从当前捕获的 `0x1002 ServerHello` 获取 TGCP 会话材料，并校验业务帧结构 | 是否包含握手、TCP 重传/缺段、TGCP 端口、消息版本与同局流选择 |
-| UE4 UDP | `ue4_aesgcm_decrypt.py` 从 TGCP `0x4013` 战局分配消息取得 DS 端口和 `AesKeyStr`，派生密钥后验证 GCM 标签 | 是否有分配消息、UDP 端口/方向/会话一致、是否混合多局、认证计数 |
+| UE4 UDP | `ue4_session.py` 从 Lobby `0x1002`、TGCP `0x4013` 战局分配消息取得 DS 端口和 `AesKeyStr`，派生密钥后验证 GCM 标签 | 是否有分配消息、UDP 端口/方向/会话一致、是否混合多局、认证计数 |
 | 固定算法参数 | `derive_key` 和包格式实现中的常量 | 固定盐、位偏移与序列化规则不是用户会话 key；有版本证据才修改 |
 
 现有自动发现流程不需要网上找网络 key，也不使用上一局的 key。数字消息类型和派生算法是当前实现，未来版本必须重新验证。密钥由用户在本地提供时，不在回复、日志、提交中输出明文，不使用 `--show-aes-key` / `--show-derived-key` 做日常诊断。需要手动 `--port` 和 `--aes-key-str` 的场景，先查看帮助；命令行参数可能进入历史或进程参数，优先修复抓包自动发现路径。
@@ -21,7 +21,7 @@ python -m pip install -r requirements.txt
 python uagame_state_replay.py --pcap C:/captures/new-match.pcap --catalog evidence/items.json --output-dir output/new-match
 ```
 
-入口顺序：`ue4_aesgcm_decrypt.py` → `uagame_exports.py` → server/client content → 组件状态 → 归属与目录关联 → JSON 报告。`--catalog` 会自动使用存在的 `evidence/pak-asset-mapping/assets.json` 和 `evidence/audited-asset-registry.json`；这里只读取已有映射，不解包。
+入口顺序：`ue4_session.py` → `uagame_exports.py` → server/client content → 组件状态 → 归属与目录关联 → JSON 报告 → 可选 `--ezdata-dir` protobuf 时间线。`--catalog` 自动使用存在的 `evidence/pak-asset-mapping/assets.json` 和 `evidence/audited-asset-registry.json`；这里只读取已有映射，不解包。`ue4_aesgcm_decrypt.py` 保留为手工提供候选的调试入口。
 
 分层定位时：
 
